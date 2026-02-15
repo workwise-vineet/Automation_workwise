@@ -1,0 +1,24 @@
+[    2654ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://letsworkwise.com/favicon.ico:0
+[   18490ms] [ERROR] Attestation check for Attribution Reporting on https://www.google-analytics.com failed. @ https://letsworkwise.com/:0
+[   18738ms] [ERROR] Attestation check for Attribution Reporting on https://www.google-analytics.com failed. @ https://letsworkwise.com/:0
+[   26338ms] [ERROR] Attestation check for Attribution Reporting on https://www.google-analytics.com failed. @ https://letsworkwise.com/:0
+[   26698ms] [ERROR] Attestation check for Attribution Reporting on https://www.google-analytics.com failed. @ https://letsworkwise.com/:0
+[   26699ms] [ERROR] Attestation check for Attribution Reporting on https://www.google-analytics.com failed. @ https://letsworkwise.com/:0
+[   53843ms] [ERROR] Attestation check for Attribution Reporting on https://www.google-analytics.com failed. @ https://letsworkwise.com/:0
+[   54119ms] [ERROR] Attestation check for Attribution Reporting on https://www.google-analytics.com failed. @ https://letsworkwise.com/:0
+[   54119ms] [ERROR] Attestation check for Attribution Reporting on https://www.google-analytics.com failed. @ https://letsworkwise.com/:0
+[   97091ms] [ERROR] Attestation check for Attribution Reporting on https://www.google-analytics.com failed. @ https://letsworkwise.com/:0
+[   97327ms] [ERROR] Attestation check for Attribution Reporting on https://www.google-analytics.com failed. @ https://letsworkwise.com/:0
+[   97327ms] [ERROR] Attestation check for Attribution Reporting on https://www.google-analytics.com failed. @ https://letsworkwise.com/:0
+[  130044ms] Registration failed - permission denied
+[  143500ms] [ERROR] Attestation check for Attribution Reporting on https://www.google-analytics.com failed. @ https://letsworkwise.com/:0
+[  143519ms] [ERROR] Attestation check for Attribution Reporting on https://www.google-analytics.com failed. @ https://letsworkwise.com/:0
+[  143746ms] [ERROR] Attestation check for Attribution Reporting on https://www.google-analytics.com failed. @ https://letsworkwise.com/:0
+[  177622ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://api.letsworkwise.com/api/v1/users/login?conform=false:0
+[  177728ms] [ERROR] Attestation check for Attribution Reporting on https://www.google-analytics.com failed. @ https://letsworkwise.com/:0
+[  177968ms] [ERROR] Attestation check for Attribution Reporting on https://www.google-analytics.com failed. @ https://letsworkwise.com/:0
+[  177971ms] [ERROR] Attestation check for Attribution Reporting on https://www.google-analytics.com failed. @ https://letsworkwise.com/:0
+[  200603ms] [ERROR] Attestation check for Attribution Reporting on https://www.google-analytics.com failed. @ https://letsworkwise.com/:0
+[  200967ms] [ERROR] Attestation check for Attribution Reporting on https://www.google-analytics.com failed. @ https://letsworkwise.com/:0
+[  200968ms] [ERROR] Attestation check for Attribution Reporting on https://www.google-analytics.com failed. @ https://letsworkwise.com/:0
+[  201440ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://letsworkwise.com/_next/data/ziwmjLBQbZGtT80ziGk4E/vendor/plant-instrument-air-compressor-package.json?slug=plant-instrument-air-compressor-package:0

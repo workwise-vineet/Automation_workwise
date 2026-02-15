@@ -1,0 +1,9787 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - region "Notifications Alt+T"
+    - generic [ref=e3]:
+      - banner [ref=e4]:
+        - link "Workwise" [ref=e8] [cursor=pointer]:
+          - /url: /dashboard/buyer
+          - img "Workwise" [ref=e9]
+      - main [ref=e15]:
+        - region "header" [ref=e16]:
+          - generic [ref=e17]:
+            - heading "Discover Verified Vendors for Industrial Procurement" [level=1] [ref=e18]
+            - link "> Generate RFQ from BOQ" [ref=e20] [cursor=pointer]:
+              - /url: /dashboard/buyer/boq-automation
+              - text: ">"
+              - img [ref=e21]
+              - text: Generate RFQ from BOQ
+        - region "search-box" [ref=e23]:
+          - generic [ref=e30]:
+            - img [ref=e32]
+            - textbox "Ex. Flanges" [ref=e34]: FLANGES
+        - region "product-categories-section" [ref=e35]:
+          - generic [ref=e36]:
+            - generic [ref=e38]:
+              - heading "All Categories" [level=2] [ref=e39]
+              - generic [ref=e136]:
+                - button "Electrical" [ref=e138] [cursor=pointer]:
+                  - heading "Electrical" [level=5] [ref=e139]
+                - button "IT" [ref=e141] [cursor=pointer]:
+                  - heading "IT" [level=5] [ref=e142]
+                - button "Fire Engineering" [ref=e144] [cursor=pointer]:
+                  - heading "Fire Engineering" [level=5] [ref=e145]
+                - button "Mechanical" [ref=e147] [cursor=pointer]:
+                  - heading "Mechanical" [level=5] [ref=e148]
+                - button "Civil" [ref=e150] [cursor=pointer]:
+                  - heading "Civil" [level=5] [ref=e151]
+                - button "Instrumentation" [ref=e153] [cursor=pointer]:
+                  - heading "Instrumentation" [level=5] [ref=e154]
+                - button "Electronics & Communication" [ref=e156] [cursor=pointer]:
+                  - heading "Electronics & Communication" [level=5] [ref=e157]
+                - button "Services" [ref=e159] [cursor=pointer]:
+                  - heading "Services" [level=5] [ref=e160]
+                - button "Environmental Engineering" [ref=e162] [cursor=pointer]:
+                  - heading "Environmental Engineering" [level=5] [ref=e163]
+                - button "Chemical" [ref=e165] [cursor=pointer]:
+                  - heading "Chemical" [level=5] [ref=e166]
+                - button "Automobiles" [ref=e168] [cursor=pointer]:
+                  - heading "Automobiles" [level=5] [ref=e169]
+                - button "Safety & Security" [ref=e171] [cursor=pointer]:
+                  - heading "Safety & Security" [level=5] [ref=e172]
+              - generic [ref=e173]:
+                - heading "Related Categories" [level=5] [ref=e174]: Related Categories
+                - generic [ref=e175]:
+                  - heading "Electrical" [level=6] [ref=e177] [cursor=pointer]
+                  - heading "IT" [level=6] [ref=e179] [cursor=pointer]
+                  - heading "Fire Engineering" [level=6] [ref=e181] [cursor=pointer]
+                  - heading "Mechanical" [level=6] [ref=e183] [cursor=pointer]
+                  - heading "Civil" [level=6] [ref=e185] [cursor=pointer]
+                  - heading "Instrumentation" [level=6] [ref=e187] [cursor=pointer]
+                  - heading "Electronics & Communication" [level=6] [ref=e189] [cursor=pointer]
+                  - heading "Services" [level=6] [ref=e191] [cursor=pointer]
+                  - heading "Environmental Engineering" [level=6] [ref=e193] [cursor=pointer]
+                  - heading "Chemical" [level=6] [ref=e195] [cursor=pointer]
+                  - heading "Automobiles" [level=6] [ref=e197] [cursor=pointer]
+                  - heading "Safety & Security" [level=6] [ref=e199] [cursor=pointer]
+            - generic [ref=e200]:
+              - complementary [ref=e202]:
+                - heading "Filters" [level=4] [ref=e203]
+                - generic [ref=e206]:
+                  - radio "Premium" [ref=e207]
+                  - generic [ref=e208]:
+                    - generic [ref=e209]: Premium
+                    - generic [ref=e210]: (guaranteed response in 48hrs)
+                - generic [ref=e212]:
+                  - radio "Show only Verified vendors" [ref=e213]
+                  - generic [ref=e215]: Show only Verified vendors
+                - textbox "Search vendors" [ref=e217]
+                - generic [ref=e218]:
+                  - paragraph [ref=e219]: Product Make
+                  - combobox [ref=e221]:
+                    - option "Select Product Makes" [selected]
+                    - option "ABB"
+                    - option "Bafna Metal"
+                    - option "CARTSTAHL"
+                    - option "EL-O-MATIC"
+                    - option "Emcor Engineering India LLP"
+                    - option "ENERPAC"
+                    - option "FISCHER INDIA"
+                    - option "GEDORE TOOL"
+                    - option "HI-FORCE HYDRAULIC"
+                    - option "HOLMATRO"
+                    - option "INTERVALVE"
+                    - option "JSW"
+                    - option "KEI"
+                    - option "KSB"
+                    - option "L&T"
+                    - option "MD DRUCKLUFTTECHNIK"
+                    - option "MGI"
+                    - option "new"
+                    - option "SCHULZ"
+                    - option "SPECIAL FLANGES"
+                    - option "SUMITOMO"
+                    - option "TRITORC"
+                    - option "TROUVAY & CAUVIN"
+                    - option "VEER ENTERPRISE (MUMBAI)"
+                - generic [ref=e222]:
+                  - paragraph [ref=e223]: My Vendors
+                  - combobox [ref=e225]:
+                    - option "Select All Vendors" [selected]
+                    - option "My Private Vendor"
+                    - option "My Public Vendor"
+                    - option "Both"
+                - generic [ref=e226]:
+                  - paragraph [ref=e227]: Location
+                  - generic [ref=e229]:
+                    - textbox "Select or type a country" [ref=e231]
+                    - textbox "Select or type a state" [disabled] [ref=e233]
+                    - textbox "Select or type a city" [disabled] [ref=e235]
+                - generic [ref=e236]:
+                  - paragraph [ref=e237]: Vendor Type
+                  - textbox "Search vendor types..." [ref=e239]
+                - generic [ref=e240]:
+                  - paragraph [ref=e241]: Previously Worked With
+                  - combobox [ref=e243]:
+                    - option "Select Vendor Condition" [selected]
+                    - option "Previously Finalized Vendors"
+                    - option "Sent RFQ at least once"
+                    - option "Received quote at least once"
+                - generic [ref=e244]:
+                  - paragraph [ref=e245]: Vendor Approved By
+                  - textbox "Search Approved Vendors" [ref=e247]
+              - generic [ref=e250]:
+                - heading "Available Vendors for FLANGES" [level=2] [ref=e251]
+                - generic [ref=e252]:
+                  - generic [ref=e254]:
+                    - checkbox "Select all vendors" [ref=e255]
+                    - text: Select all vendors
+                  - link "> View My Drafts" [ref=e258] [cursor=pointer]:
+                    - /url: /dashboard/buyer/rfq-management?tab=draft-rfq
+                - separator [ref=e259]
+                - generic [ref=e262]:
+                  - generic [ref=e263]:
+                    - generic [ref=e265]:
+                      - checkbox "By M. S. Fittings Manufacturing Co. Pvt. Ltd" [ref=e266]
+                      - text: By M. S. Fittings Manufacturing Co. Pvt. Ltd
+                    - generic [ref=e268]:
+                      - generic [ref=e269]:
+                        - heading "M. S. Fittings Manufacturing Co. Pvt. Ltd Premium Vendor" [level=4] [ref=e270]:
+                          - generic [ref=e271]:
+                            - generic [ref=e272]: M. S. Fittings Manufacturing Co. Pvt. Ltd
+                            - generic [ref=e273]:
+                              - img [ref=e274]
+                              - text: Premium Vendor
+                        - generic [ref=e276]:
+                          - paragraph [ref=e277]: "Location : Kolkata, West Bengal"
+                          - paragraph [ref=e278]: "About : M.S.FITTINGS MANUFACTURING CO.PVT.LTD is an ISO 9001:2015; ISO 45001; PED EN10201:2004, certified company. Apart from being approved by EIL and IBR for the manufacture of IBR Pipe Fittings and Flanges."
+                          - listitem [ref=e279]: "Quote Recevied : 1"
+                      - generic [ref=e280]:
+                        - link "> View Details" [ref=e281] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=190
+                        - link "> Contact Info" [ref=e282] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e283]:
+                    - generic [ref=e285]:
+                      - checkbox "By Triveni Refractories Pvt. Ltd." [ref=e286]
+                      - text: By Triveni Refractories Pvt. Ltd.
+                    - generic [ref=e288]:
+                      - generic [ref=e289]:
+                        - heading "Triveni Refractories Pvt. Ltd. Premium Vendor" [level=4] [ref=e290]:
+                          - generic [ref=e291]:
+                            - generic [ref=e292]: Triveni Refractories Pvt. Ltd.
+                            - generic [ref=e293]:
+                              - img [ref=e294]
+                              - text: Premium Vendor
+                        - generic [ref=e296]:
+                          - paragraph [ref=e297]: "Location : Uttar Pradesh"
+                          - paragraph [ref=e298]: "About : Triveni Refractories Pvt. Ltd. (An ISO 9001:2015, ISO 14001: 2015 & ISO 45001:2018 Certified Unit) was incorporated in 1981 (Diversified in Steel Forgings In 2010) approved by EIL, BHEL, IOCL, BPCL, CPCL, MRPL is one of the leading manufacturer & supplier of Flanges, Rings, Gears, Shafts and other Industrial products in north india. Their products are made as per Customer’s requirement in carbon, Alloy & stainless steel and are being successfully used in Oil & Refinery Industry, large and Small engineering, automobiles, steel, cement and core industries."
+                      - generic [ref=e299]:
+                        - link "> View Details" [ref=e300] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=605
+                        - link "> Contact Info" [ref=e301] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e302]:
+                    - generic [ref=e304]:
+                      - checkbox "By Umbrella Pvt Ltd." [ref=e305]
+                      - text: By Umbrella Pvt Ltd.
+                    - generic [ref=e307]:
+                      - generic [ref=e308]:
+                        - heading "Umbrella Pvt Ltd. Premium Vendor Verified" [level=4] [ref=e309]:
+                          - generic [ref=e310]:
+                            - generic [ref=e311]: Umbrella Pvt Ltd.
+                            - generic [ref=e312]:
+                              - img [ref=e313]
+                              - text: Premium Vendor
+                            - generic [ref=e315]:
+                              - img [ref=e316]
+                              - text: Verified
+                        - generic [ref=e318]:
+                          - paragraph [ref=e319]: "Location : New Delhi, Delhi | New Delhi, Delhi | Bengaluru, Karnataka"
+                          - paragraph [ref=e320]: "About : Umbrella Private Limited is a pioneer and global leader in manufacturing a variety of Fire Equipments and Quality Forgings meeting to the requirement of International Standards and specification. Since its inception, Umbrella has systematically grown into a large-scale manufacturer of fire equipments. Using state-of the Art equipment and advanced technology, the craftsmanship of forging metal is a tradition at umbrella group where each customer's specification is carefully transformed into a cost-efficient reality."
+                          - listitem [ref=e321]: "Quotes Recevied : 4"
+                      - generic [ref=e322]:
+                        - link "> View Details" [ref=e323] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=10337
+                        - link "> Contact Info" [ref=e324] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e325]:
+                    - generic [ref=e327]:
+                      - checkbox "By D.S. Ductofab Systems Pvt. Ltd" [ref=e328]
+                      - text: By D.S. Ductofab Systems Pvt. Ltd
+                    - generic [ref=e330]:
+                      - generic [ref=e331]:
+                        - heading "D.S. Ductofab Systems Pvt. Ltd" [level=4] [ref=e332]:
+                          - generic [ref=e334]: D.S. Ductofab Systems Pvt. Ltd
+                        - generic [ref=e335]:
+                          - paragraph [ref=e336]: "Location : New Delhi, Delhi"
+                          - paragraph [ref=e337]: "About : D.S. Ductofab Systems Pvt. Ltd., is a company pioneer in manufacturing Factory Fabricated, Rectangular, Spiral Round & Spiral Oval (Elliptical) ducts."
+                      - generic [ref=e338]:
+                        - link "> View Details" [ref=e339] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4110
+                        - link "> Contact Info" [ref=e340] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e341]:
+                    - generic [ref=e343]:
+                      - checkbox "By ORIENTAL FERRO ALLOYS PVT. LTD." [ref=e344]
+                      - text: By ORIENTAL FERRO ALLOYS PVT. LTD.
+                    - generic [ref=e346]:
+                      - generic [ref=e347]:
+                        - heading "ORIENTAL FERRO ALLOYS PVT. LTD." [level=4] [ref=e348]:
+                          - generic [ref=e350]: ORIENTAL FERRO ALLOYS PVT. LTD.
+                        - generic [ref=e351]:
+                          - paragraph [ref=e352]: "Location : New Delhi, Delhi"
+                          - paragraph [ref=e353]: "About : Oriental Ferro Alloys Pvt. Ltd. is a company based in New Delhi, India, specializing in the production and trading of ferroalloys. Ferroalloys are essential components in the manufacturing of steel and other alloys, providing specific properties such as strength, durability, and resistance to corrosion."
+                      - generic [ref=e354]:
+                        - link "> View Details" [ref=e355] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4037
+                        - link "> Contact Info" [ref=e356] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e357]:
+                    - generic [ref=e359]:
+                      - checkbox "By Abco Steel International Pvt. Ltd." [ref=e360]
+                      - text: By Abco Steel International Pvt. Ltd.
+                    - generic [ref=e362]:
+                      - generic [ref=e363]:
+                        - heading "Abco Steel International Pvt. Ltd." [level=4] [ref=e364]:
+                          - generic [ref=e366]: Abco Steel International Pvt. Ltd.
+                        - generic [ref=e367]:
+                          - paragraph [ref=e368]: "Location : Udupi, Karnataka"
+                          - paragraph [ref=e369]: "About : ABCO Steel International Pvt. Ltd. is one of the leading steel trading companies in India.The company deals in all kinds of steel products starting from the smallest steel pipes to massive structural beams and thick steel sheets, etc."
+                      - generic [ref=e370]:
+                        - link "> View Details" [ref=e371] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3968
+                        - link "> Contact Info" [ref=e372] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e373]:
+                    - generic [ref=e375]:
+                      - checkbox "By Ginni Steels Pvt Ltd." [ref=e376]
+                      - text: By Ginni Steels Pvt Ltd.
+                    - generic [ref=e378]:
+                      - generic [ref=e379]:
+                        - heading "Ginni Steels Pvt Ltd." [level=4] [ref=e380]:
+                          - generic [ref=e382]: Ginni Steels Pvt Ltd.
+                        - generic [ref=e383]:
+                          - paragraph [ref=e384]: "Location : Hyderabad, Telangana"
+                          - paragraph [ref=e385]: "About : Ginni Steels Pvt. Ltd., a pioneering force in the steel industry since our establishment in 1996. Founded by Mr. S.P Gupta (IRTS) and Mr. Tarun Gupta ."
+                      - generic [ref=e386]:
+                        - link "> View Details" [ref=e387] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4029
+                        - link "> Contact Info" [ref=e388] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e389]:
+                    - generic [ref=e391]:
+                      - checkbox "By MM Steel Traders" [ref=e392]
+                      - text: By MM Steel Traders
+                    - generic [ref=e394]:
+                      - generic [ref=e395]:
+                        - heading "MM Steel Traders" [level=4] [ref=e396]:
+                          - generic [ref=e398]: MM Steel Traders
+                        - generic [ref=e399]:
+                          - paragraph [ref=e400]: "Location : Hyderabad, Telangana"
+                          - paragraph [ref=e401]: "About : MM Steel Traders, They pride ourselves on delivering world-class products that power construction, manufacturing, and engineering industries globally. With a commitment to sustainability, innovation, and quality,they stand at the forefront of manufacturing."
+                      - generic [ref=e402]:
+                        - link "> View Details" [ref=e403] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4047
+                        - link "> Contact Info" [ref=e404] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e405]:
+                    - generic [ref=e407]:
+                      - checkbox "By Sri Ganapathy Infrastructure Pvt. Ltd." [ref=e408]
+                      - text: By Sri Ganapathy Infrastructure Pvt. Ltd.
+                    - generic [ref=e410]:
+                      - generic [ref=e411]:
+                        - heading "Sri Ganapathy Infrastructure Pvt. Ltd." [level=4] [ref=e412]:
+                          - generic [ref=e414]: Sri Ganapathy Infrastructure Pvt. Ltd.
+                        - generic [ref=e415]:
+                          - paragraph [ref=e416]: "Location : Chennai, Tamil Nadu"
+                          - paragraph [ref=e417]: "About : Sri Ganapathy Infrastructure Pvt. Ltd. provide expert builder services, delivering high-quality infrastructure projects with dedication, integrity, and real value in growing areas."
+                      - generic [ref=e418]:
+                        - link "> View Details" [ref=e419] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4039
+                        - link "> Contact Info" [ref=e420] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e421]:
+                    - generic [ref=e423]:
+                      - checkbox "By Bhagwandas Metals & Steels" [ref=e424]
+                      - text: By Bhagwandas Metals & Steels
+                    - generic [ref=e426]:
+                      - generic [ref=e427]:
+                        - heading "Bhagwandas Metals & Steels" [level=4] [ref=e428]:
+                          - generic [ref=e430]: Bhagwandas Metals & Steels
+                        - generic [ref=e431]:
+                          - paragraph [ref=e432]: "Location : Chennai, Tamil Nadu"
+                          - paragraph [ref=e433]: "About : Bhagwandas Metals & Steels are one of the leading steel trading companies based in Chennai. They have a rich experience in international trade and are regular importer and exporter of steel products."
+                      - generic [ref=e434]:
+                        - link "> View Details" [ref=e435] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3987
+                        - link "> Contact Info" [ref=e436] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e437]:
+                    - generic [ref=e439]:
+                      - checkbox "By Shankaraacharya Kashmir Traders" [ref=e440]
+                      - text: By Shankaraacharya Kashmir Traders
+                    - generic [ref=e442]:
+                      - generic [ref=e443]:
+                        - heading "Shankaraacharya Kashmir Traders" [level=4] [ref=e444]:
+                          - generic [ref=e446]: Shankaraacharya Kashmir Traders
+                        - generic [ref=e447]:
+                          - paragraph [ref=e448]: "Location : Jammu, Jammu and Kashmir"
+                          - paragraph [ref=e449]: "About : Shankaraacharya Kashmir Traders is a leading construction materials trading company based in Jammu, Jammu and Kashmir.They specialize in supplying high-quality construction materials for projects of all sizes."
+                      - generic [ref=e450]:
+                        - link "> View Details" [ref=e451] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4056
+                        - link "> Contact Info" [ref=e452] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e453]:
+                    - generic [ref=e455]:
+                      - checkbox "By Om Serma Enterprises" [ref=e456]
+                      - text: By Om Serma Enterprises
+                    - generic [ref=e458]:
+                      - generic [ref=e459]:
+                        - heading "Om Serma Enterprises" [level=4] [ref=e460]:
+                          - generic [ref=e462]: Om Serma Enterprises
+                        - generic [ref=e463]:
+                          - paragraph [ref=e464]: "Location : Chennai, Tamil Nadu"
+                          - paragraph [ref=e465]: "About : Om Serma Enterprises is one of the leading suppliers and distributors of Cement, Steels, Bricks, Paints, Sand, PVC Pipes, Tiles, Sanitary Wares, Bathroom Fittings, SS Sinks & all other hardware items etc."
+                      - generic [ref=e466]:
+                        - link "> View Details" [ref=e467] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4016
+                        - link "> Contact Info" [ref=e468] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e469]:
+                    - generic [ref=e471]:
+                      - checkbox "By Dinesh Ispat P Ltd" [ref=e472]
+                      - text: By Dinesh Ispat P Ltd
+                    - generic [ref=e474]:
+                      - generic [ref=e475]:
+                        - heading "Dinesh Ispat P Ltd" [level=4] [ref=e476]:
+                          - generic [ref=e478]: Dinesh Ispat P Ltd
+                        - generic [ref=e479]:
+                          - paragraph [ref=e480]: "Location : Bhilai, Chhattisgarh"
+                          - paragraph [ref=e481]: "About : Dinesh Ispat Pvt. Ltd. specializes in investment castings (Lost-Wax Process), sand castings, alloy iron castings, and heavy equipment fabrication."
+                      - generic [ref=e482]:
+                        - link "> View Details" [ref=e483] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4003
+                        - link "> Contact Info" [ref=e484] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e485]:
+                    - generic [ref=e487]:
+                      - checkbox "By Subhas and Co" [ref=e488]
+                      - text: By Subhas and Co
+                    - generic [ref=e490]:
+                      - generic [ref=e491]:
+                        - heading "Subhas and Co" [level=4] [ref=e492]:
+                          - generic [ref=e494]: Subhas and Co
+                        - generic [ref=e495]:
+                          - paragraph [ref=e496]: "Location : Virudhunagar, Tamil Nadu"
+                          - paragraph [ref=e497]: "About : Subhas & Co. is a prominent supplier of construction materials. The company partners with Jindal Panther to offer high-quality TMT bars."
+                      - generic [ref=e498]:
+                        - link "> View Details" [ref=e499] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4075
+                        - link "> Contact Info" [ref=e500] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e501]:
+                    - generic [ref=e503]:
+                      - checkbox "By Sri Amman Steels" [ref=e504]
+                      - text: By Sri Amman Steels
+                    - generic [ref=e506]:
+                      - generic [ref=e507]:
+                        - heading "Sri Amman Steels" [level=4] [ref=e508]:
+                          - generic [ref=e510]: Sri Amman Steels
+                        - generic [ref=e511]:
+                          - paragraph [ref=e512]: "Location : Chennai, Tamil Nadu"
+                          - paragraph [ref=e513]: "About : Sri Amman Steels established in 2008, their product range includes GP Sheets and Coils, GC Sheets, Colour Coated Profile Sheets (PPGL/PPGI), Colour Coated Coils, CR Sheets and Coils, HR Sheets and Coils, MS Plates, MS Angles, MS Channels, RS Joists, MS Flats, TMT Bars and MS Pipes."
+                      - generic [ref=e514]:
+                        - link "> View Details" [ref=e515] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4071
+                        - link "> Contact Info" [ref=e516] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e517]:
+                    - generic [ref=e519]:
+                      - checkbox "By SHAKTHI SHAMIKSHAA CORPORATION" [ref=e520]
+                      - text: By SHAKTHI SHAMIKSHAA CORPORATION
+                    - generic [ref=e522]:
+                      - generic [ref=e523]:
+                        - heading "SHAKTHI SHAMIKSHAA CORPORATION" [level=4] [ref=e524]:
+                          - generic [ref=e526]: SHAKTHI SHAMIKSHAA CORPORATION
+                        - generic [ref=e527]:
+                          - paragraph [ref=e528]: "Location : Madurai, Tamil Nadu"
+                          - paragraph [ref=e529]: "About : Shakthi Shamikshaa Corporation, with over a decade of experience, is a trusted supplier of high-quality construction materials. They offer a comprehensive range of products, including TMT Bars, Cement, MS Pipes, Roofing Sheets, Construction Chemicals etc."
+                      - generic [ref=e530]:
+                        - link "> View Details" [ref=e531] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4079
+                        - link "> Contact Info" [ref=e532] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e533]:
+                    - generic [ref=e535]:
+                      - checkbox "By S. Krishna Steels" [ref=e536]
+                      - text: By S. Krishna Steels
+                    - generic [ref=e538]:
+                      - generic [ref=e539]:
+                        - heading "S. Krishna Steels" [level=4] [ref=e540]:
+                          - generic [ref=e542]: S. Krishna Steels
+                        - generic [ref=e543]:
+                          - paragraph [ref=e544]: "Location : Madurai, Tamil Nadu"
+                          - paragraph [ref=e545]: "About : S. Krishna Steels was founded in 2016 and has since become a leading supplier of high-quality construction materials. They provide TMT steel bars (Vizag, Kiscol, Sumangala, Kamachi), cement brands (ACC, UltraTech, Dalmia), Asian Paints, and Bostik waterproofing solutions."
+                      - generic [ref=e546]:
+                        - link "> View Details" [ref=e547] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4077
+                        - link "> Contact Info" [ref=e548] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e549]:
+                    - generic [ref=e551]:
+                      - checkbox "By POWER STEELS" [ref=e552]
+                      - text: By POWER STEELS
+                    - generic [ref=e554]:
+                      - generic [ref=e555]:
+                        - heading "POWER STEELS" [level=4] [ref=e556]:
+                          - generic [ref=e558]: POWER STEELS
+                        - generic [ref=e559]:
+                          - paragraph [ref=e560]: "Location : Coimbatore, Tamil Nadu"
+                          - paragraph [ref=e561]: "About : POWER STEELS leading suppling and treading company. Their Product Ranges From TMT Bars, 550 Grade ISI TMT, MS Angle & MS Rods, MS Flat & MS Channels, MS Squares & Plates, MS Pipes etc."
+                      - generic [ref=e562]:
+                        - link "> View Details" [ref=e563] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4127
+                        - link "> Contact Info" [ref=e564] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e565]:
+                    - generic [ref=e567]:
+                      - checkbox "By LUCKNOW IRON AND STEEL CO." [ref=e568]
+                      - text: By LUCKNOW IRON AND STEEL CO.
+                    - generic [ref=e570]:
+                      - generic [ref=e571]:
+                        - heading "LUCKNOW IRON AND STEEL CO." [level=4] [ref=e572]:
+                          - generic [ref=e574]: LUCKNOW IRON AND STEEL CO.
+                        - generic [ref=e575]:
+                          - paragraph [ref=e576]: "Location : Lucknow, Uttar Pradesh"
+                          - paragraph [ref=e577]: "About : Lucknow Iron And Steel Co. in Gb Marg, Lucknow is a renowned supplier of high-quality ball bearings, offering a wide range of products for industrial and mechanical applications. Located in a prime area of Lucknow, the company serves clients across various industries."
+                      - generic [ref=e578]:
+                        - link "> View Details" [ref=e579] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4115
+                        - link "> Contact Info" [ref=e580] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e581]:
+                    - generic [ref=e583]:
+                      - checkbox "By Mangalore Metal House" [ref=e584]
+                      - text: By Mangalore Metal House
+                    - generic [ref=e586]:
+                      - generic [ref=e587]:
+                        - heading "Mangalore Metal House" [level=4] [ref=e588]:
+                          - generic [ref=e590]: Mangalore Metal House
+                        - generic [ref=e591]:
+                          - paragraph [ref=e592]: "Location : Mangaluru, Karnataka"
+                          - paragraph [ref=e593]: "About : Mangalore Metal House is a retailer in building materials, hardware, paints, sanitary ware, and steel bars. Established in 1947, they are known for quality and reliability."
+                      - generic [ref=e594]:
+                        - link "> View Details" [ref=e595] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4100
+                        - link "> Contact Info" [ref=e596] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e597]:
+                    - generic [ref=e599]:
+                      - checkbox "By Sree Shivani Company" [ref=e600]
+                      - text: By Sree Shivani Company
+                    - generic [ref=e602]:
+                      - generic [ref=e603]:
+                        - heading "Sree Shivani Company" [level=4] [ref=e604]:
+                          - generic [ref=e606]: Sree Shivani Company
+                        - generic [ref=e607]:
+                          - paragraph [ref=e608]: "Location : Chennai, Tamil Nadu"
+                          - paragraph [ref=e609]: "About : Sree shivani & company started is trading since 2007 they deal with all sizes of TMT, EQR, CRS, in all sizes of plates, Beam, channels, angels and flats they are the authorized district dealer for steel authority India."
+                      - generic [ref=e610]:
+                        - link "> View Details" [ref=e611] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3984
+                        - link "> Contact Info" [ref=e612] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e613]:
+                    - generic [ref=e615]:
+                      - checkbox "By Dolly Sales Corporation" [ref=e616]
+                      - text: By Dolly Sales Corporation
+                    - generic [ref=e618]:
+                      - generic [ref=e619]:
+                        - heading "Dolly Sales Corporation" [level=4] [ref=e620]:
+                          - generic [ref=e622]: Dolly Sales Corporation
+                        - generic [ref=e623]:
+                          - paragraph [ref=e624]: "Location : Patna, Bihar"
+                          - paragraph [ref=e625]: "About : Dolly Sales Corporation slowly and diligently have built up a reputation of supplying any Quantity and any Quality of iron and steel product Bihar & Jharkhand."
+                      - generic [ref=e626]:
+                        - link "> View Details" [ref=e627] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4026
+                        - link "> Contact Info" [ref=e628] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e629]:
+                    - generic [ref=e631]:
+                      - checkbox "By PRIMIER STEEL CORPORATION" [ref=e632]
+                      - text: By PRIMIER STEEL CORPORATION
+                    - generic [ref=e634]:
+                      - generic [ref=e635]:
+                        - heading "PRIMIER STEEL CORPORATION" [level=4] [ref=e636]:
+                          - generic [ref=e638]: PRIMIER STEEL CORPORATION
+                        - generic [ref=e639]:
+                          - paragraph [ref=e640]: "Location : Tiruppur, Tamil Nadu"
+                          - paragraph [ref=e641]: "About : Premier Steel Corporation, located in Tiruppur, Tamil Nadu, supplies high-quality steel products."
+                      - generic [ref=e642]:
+                        - link "> View Details" [ref=e643] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4117
+                        - link "> Contact Info" [ref=e644] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e645]:
+                    - generic [ref=e647]:
+                      - checkbox "By Indian Steels" [ref=e648]
+                      - text: By Indian Steels
+                    - generic [ref=e650]:
+                      - generic [ref=e651]:
+                        - heading "Indian Steels" [level=4] [ref=e652]:
+                          - generic [ref=e654]: Indian Steels
+                        - generic [ref=e655]:
+                          - paragraph [ref=e656]: "Location : Madurai, Tamil Nadu"
+                          - paragraph [ref=e657]: "About : Indian Steels is a trusted supplier of TMT bars, cement, and building materials in Madurai."
+                      - generic [ref=e658]:
+                        - link "> View Details" [ref=e659] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4089
+                        - link "> Contact Info" [ref=e660] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e661]:
+                    - generic [ref=e663]:
+                      - checkbox "By Arasan Steels" [ref=e664]
+                      - text: By Arasan Steels
+                    - generic [ref=e666]:
+                      - generic [ref=e667]:
+                        - heading "Arasan Steels" [level=4] [ref=e668]:
+                          - generic [ref=e670]: Arasan Steels
+                        - generic [ref=e671]:
+                          - paragraph [ref=e672]: "Location : Coimbatore, Tamil Nadu"
+                          - paragraph [ref=e673]: "About : Arasan Steels are manufacturers of M.S. wires, and H.B.Wires, Straight Rods,Bright Bars and supply all steel products like M.S. wires, and H.B.Wires, Straight Rods, Bright Bars."
+                      - generic [ref=e674]:
+                        - link "> View Details" [ref=e675] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4093
+                        - link "> Contact Info" [ref=e676] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e677]:
+                    - generic [ref=e679]:
+                      - checkbox "By Sri Vinayaka Steel &cement" [ref=e680]
+                      - text: By Sri Vinayaka Steel &cement
+                    - generic [ref=e682]:
+                      - generic [ref=e683]:
+                        - heading "Sri Vinayaka Steel &cement" [level=4] [ref=e684]:
+                          - generic [ref=e686]: Sri Vinayaka Steel &cement
+                        - generic [ref=e687]:
+                          - paragraph [ref=e688]: "Location : Hyderabad, Telangana"
+                          - paragraph [ref=e689]: "About : Sri Vinayaka Steel & Cement specialize in supplying a wide range of steel and cement products."
+                      - generic [ref=e690]:
+                        - link "> View Details" [ref=e691] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4044
+                        - link "> Contact Info" [ref=e692] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e693]:
+                    - generic [ref=e695]:
+                      - checkbox "By AGARWAL ENTERPRISE" [ref=e696]
+                      - text: By AGARWAL ENTERPRISE
+                    - generic [ref=e698]:
+                      - generic [ref=e699]:
+                        - heading "AGARWAL ENTERPRISE" [level=4] [ref=e700]:
+                          - generic [ref=e702]: AGARWAL ENTERPRISE
+                        - generic [ref=e703]:
+                          - paragraph [ref=e704]: "Location : Ahmedabad, Gujarat"
+                          - paragraph [ref=e705]: "About : AGARWAL ENTERPRISE is a dealer of Lakshya Powertech Limited."
+                      - generic [ref=e706]:
+                        - link "> View Details" [ref=e707] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=10877
+                        - link "> Contact Info" [ref=e708] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e709]:
+                    - generic [ref=e711]:
+                      - checkbox "By SRI NIRAIPANDI AGENCIES" [ref=e712]
+                      - text: By SRI NIRAIPANDI AGENCIES
+                    - generic [ref=e714]:
+                      - generic [ref=e715]:
+                        - heading "SRI NIRAIPANDI AGENCIES" [level=4] [ref=e716]:
+                          - generic [ref=e718]: SRI NIRAIPANDI AGENCIES
+                        - generic [ref=e719]:
+                          - paragraph [ref=e720]: "Location : Virudhunagar, Tamil Nadu"
+                          - paragraph [ref=e721]: "About : Sri Niraipandi Agencies, located in Virudhunagar, Tamil Nadu, is a reputable supplier of plumbing tools and supplies."
+                      - generic [ref=e722]:
+                        - link "> View Details" [ref=e723] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4081
+                        - link "> Contact Info" [ref=e724] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e725]:
+                    - generic [ref=e727]:
+                      - checkbox "By SHRI RAM TRADING" [ref=e728]
+                      - text: By SHRI RAM TRADING
+                    - generic [ref=e730]:
+                      - generic [ref=e731]:
+                        - heading "SHRI RAM TRADING" [level=4] [ref=e732]:
+                          - generic [ref=e734]: SHRI RAM TRADING
+                        - generic [ref=e735]:
+                          - paragraph [ref=e736]: "Location : Ramgarh, Jharkhand"
+                          - paragraph [ref=e737]: "About : Shri Ram Trading operates in Jharkhand, focusing on the distribution and trading of various construction and industrial materials."
+                      - generic [ref=e738]:
+                        - link "> View Details" [ref=e739] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3966
+                        - link "> Contact Info" [ref=e740] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e741]:
+                    - generic [ref=e743]:
+                      - checkbox "By CHAUDHRY HAMMER WORKS PVT. LTD. / CHW Forge Private Limited" [ref=e744]
+                      - text: By CHAUDHRY HAMMER WORKS PVT. LTD. / CHW Forge Private Limited
+                    - generic [ref=e746]:
+                      - generic [ref=e747]:
+                        - heading "CHAUDHRY HAMMER WORKS PVT. LTD. / CHW Forge Private Limited" [level=4] [ref=e748]:
+                          - generic [ref=e750]: CHAUDHRY HAMMER WORKS PVT. LTD. / CHW Forge Private Limited
+                        - generic [ref=e751]:
+                          - paragraph [ref=e752]: "Location : Uttar Pradesh"
+                          - paragraph [ref=e753]: "About : CHW Forge, formerly known as Chaudhry Hammer Works, was established in 1956. They manufacture high-quality forgings of carbon steel, alloy steel, stainless steel, and aluminum alloy."
+                      - generic [ref=e754]:
+                        - link "> View Details" [ref=e755] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=643
+                        - link "> Contact Info" [ref=e756] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e757]:
+                    - generic [ref=e759]:
+                      - checkbox "By ECHJAY FORGINGS PVT. LTD." [ref=e760]
+                      - text: By ECHJAY FORGINGS PVT. LTD.
+                    - generic [ref=e762]:
+                      - generic [ref=e763]:
+                        - heading "ECHJAY FORGINGS PVT. LTD." [level=4] [ref=e764]:
+                          - generic [ref=e766]: ECHJAY FORGINGS PVT. LTD.
+                        - generic [ref=e767]:
+                          - paragraph [ref=e768]: "Location : Mumbai, Maharashtra"
+                          - paragraph [ref=e769]: "About : ECHJAY FORGINGS PVT. LTD was founded in 1960. They produces a variety of components, including drop-forged, open-forged, hollow-forged, extruded, machined, and assembled parts."
+                      - generic [ref=e770]:
+                        - link "> View Details" [ref=e771] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=279
+                        - link "> Contact Info" [ref=e772] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e773]:
+                    - generic [ref=e775]:
+                      - checkbox "By Alphaoverseas/AOS (MUMBAI)" [ref=e776]
+                      - text: By Alphaoverseas/AOS (MUMBAI)
+                    - generic [ref=e778]:
+                      - generic [ref=e779]:
+                        - heading "Alphaoverseas/AOS (MUMBAI)" [level=4] [ref=e780]:
+                          - generic [ref=e782]: Alphaoverseas/AOS (MUMBAI)
+                        - generic [ref=e783]:
+                          - paragraph [ref=e784]: "Location : Mumbai, Maharashtra"
+                          - paragraph [ref=e785]: "About : Alphaoverseas (AOS) Established in the year 1981.are on of the prominent supplier and manufacturer of Pipes, Tubes, Flanges, Fittings and Fasteners in Various Ferrous and Non Ferrous grade of carbon steel Stainless Steel and High Nickel Alloys."
+                          - paragraph [ref=e786]: "Website : www.alphanickel.com"
+                      - generic [ref=e787]:
+                        - link "> View Details" [ref=e788] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=14655
+                        - link "> Contact Info" [ref=e789] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e790]:
+                    - generic [ref=e792]:
+                      - checkbox "By Krishna Iron and Steel Company (KISCO)" [ref=e793]
+                      - text: By Krishna Iron and Steel Company (KISCO)
+                    - generic [ref=e795]:
+                      - generic [ref=e796]:
+                        - heading "Krishna Iron and Steel Company (KISCO)" [level=4] [ref=e797]:
+                          - generic [ref=e799]: Krishna Iron and Steel Company (KISCO)
+                        - generic [ref=e800]:
+                          - paragraph [ref=e801]: "Location : Coimbatore, Tamil Nadu"
+                          - paragraph [ref=e802]: "About : KISCO Group of companies founded in 2002. KISCO is the largest stockist of SAIL and they also deal with premium brands like TATA, JSW, VIZAG, APOLLO, AMNS and UTTAM."
+                      - generic [ref=e803]:
+                        - link "> View Details" [ref=e804] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4107
+                        - link "> Contact Info" [ref=e805] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e806]:
+                    - generic [ref=e808]:
+                      - checkbox "By J.L. ENTERPRISES" [ref=e809]
+                      - text: By J.L. ENTERPRISES
+                    - generic [ref=e811]:
+                      - generic [ref=e812]:
+                        - heading "J.L. ENTERPRISES" [level=4] [ref=e813]:
+                          - generic [ref=e815]: J.L. ENTERPRISES
+                        - generic [ref=e816]:
+                          - paragraph [ref=e817]: "Location : Kolkata, West Bengal"
+                          - paragraph [ref=e818]: "About : They are one of the most genuine Mild Steel Dealer, Supplier and Distributor in Kolkata. They provide unmatched quality of Iron and Steel products all over India since 1974."
+                      - generic [ref=e819]:
+                        - link "> View Details" [ref=e820] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=210
+                        - link "> Contact Info" [ref=e821] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e822]:
+                    - generic [ref=e824]:
+                      - checkbox "By Harini Commercial Corporation" [ref=e825]
+                      - text: By Harini Commercial Corporation
+                    - generic [ref=e827]:
+                      - generic [ref=e828]:
+                        - heading "Harini Commercial Corporation" [level=4] [ref=e829]:
+                          - generic [ref=e831]: Harini Commercial Corporation
+                        - generic [ref=e832]:
+                          - paragraph [ref=e833]: "Location : Visakhapatnam, Andhra Pradesh"
+                          - paragraph [ref=e834]: "About : Harini Commercial Corporation are involved in the wholesale trade of construction materials and hardware. The company is known for its commitment to providing high-quality products and services to its customers ."
+                      - generic [ref=e835]:
+                        - link "> View Details" [ref=e836] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4055
+                        - link "> Contact Info" [ref=e837] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e838]:
+                    - generic [ref=e840]:
+                      - checkbox "By ECHJAY INDUSTRIES PVT LTD. (RAJKOT)" [ref=e841]
+                      - text: By ECHJAY INDUSTRIES PVT LTD. (RAJKOT)
+                    - generic [ref=e843]:
+                      - generic [ref=e844]:
+                        - heading "ECHJAY INDUSTRIES PVT LTD. (RAJKOT)" [level=4] [ref=e845]:
+                          - generic [ref=e847]: ECHJAY INDUSTRIES PVT LTD. (RAJKOT)
+                        - generic [ref=e848]:
+                          - paragraph [ref=e849]: "Location : Mumbai, Maharashtra"
+                          - paragraph [ref=e850]: "About : Echjay Industries Private Limited is a pioneer and global leader in manufacturing a variety of Quality Forgings meeting to the requirement of International Standards and specification.Since its inception, Echjay has systematically grown into a large-scale manufacturer of steel forgings. Using state-of the Art equipment and advanced technology, the craftsmanship of forging metal is a tradition at Echjay where each customer's specification is carefully transformed into a cost-efficient reality."
+                      - generic [ref=e851]:
+                        - link "> View Details" [ref=e852] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=524
+                        - link "> Contact Info" [ref=e853] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e854]:
+                    - generic [ref=e856]:
+                      - checkbox "By SRI VENKATESHWARA ENGINEERING ENTERPRISES" [ref=e857]
+                      - text: By SRI VENKATESHWARA ENGINEERING ENTERPRISES
+                    - generic [ref=e859]:
+                      - generic [ref=e860]:
+                        - heading "SRI VENKATESHWARA ENGINEERING ENTERPRISES" [level=4] [ref=e861]:
+                          - generic [ref=e863]: SRI VENKATESHWARA ENGINEERING ENTERPRISES
+                        - generic [ref=e864]:
+                          - paragraph [ref=e865]: "Location : East Godavari, Andhra Pradesh"
+                          - paragraph [ref=e866]: "About : SRI VENKATESHWARA ENGINEERING ENTERPRISES is a dealer of LAKSHYA POWERTECH LTD."
+                      - generic [ref=e867]:
+                        - link "> View Details" [ref=e868] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=11352
+                        - link "> Contact Info" [ref=e869] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e870]:
+                    - generic [ref=e872]:
+                      - checkbox "By Indian Steel Trading Corporation" [ref=e873]
+                      - text: By Indian Steel Trading Corporation
+                    - generic [ref=e875]:
+                      - generic [ref=e876]:
+                        - heading "Indian Steel Trading Corporation" [level=4] [ref=e877]:
+                          - generic [ref=e879]: Indian Steel Trading Corporation
+                        - generic [ref=e880]:
+                          - paragraph [ref=e881]: "Location : Madurai, Tamil Nadu"
+                          - paragraph [ref=e882]: "About : Indian Steel Trading Corporation, now recognized as ISTC, established in 1978 has been offering supreme quality TMT bars, Cements, Steel Doors and Fence."
+                      - generic [ref=e883]:
+                        - link "> View Details" [ref=e884] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4074
+                        - link "> Contact Info" [ref=e885] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e886]:
+                    - generic [ref=e888]:
+                      - checkbox "By Priya Agencies" [ref=e889]
+                      - text: By Priya Agencies
+                    - generic [ref=e891]:
+                      - generic [ref=e892]:
+                        - heading "Priya Agencies" [level=4] [ref=e893]:
+                          - generic [ref=e895]: Priya Agencies
+                        - generic [ref=e896]:
+                          - paragraph [ref=e897]: "Location : Madurai, Tamil Nadu"
+                          - paragraph [ref=e898]: "About : Priya Agencies, a leading cement and steel wholesaler in Tamil Nadu, is an authorized dealer of India Cements, TATA Tiscon, and Agni TMT Bars, also offering Dr. Fixit, GoDry, and Terminator products."
+                      - generic [ref=e899]:
+                        - link "> View Details" [ref=e900] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4085
+                        - link "> Contact Info" [ref=e901] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e902]:
+                    - generic [ref=e904]:
+                      - checkbox "By MANNESMANN, GERMANY" [ref=e905]
+                      - text: By MANNESMANN, GERMANY
+                    - generic [ref=e907]:
+                      - generic [ref=e908]:
+                        - heading "MANNESMANN, GERMANY" [level=4] [ref=e909]:
+                          - generic [ref=e911]: MANNESMANN, GERMANY
+                        - paragraph [ref=e913]: "About : The companies specialize in different steel tube products and are each among the leaders in their own markets. With the manufacture of highest-quality steel tube and pipe for a wide range of applications and top service for their customers around the globe, they underpin the reputation of Salzgitter and Mannesmann as trade names for one of the most distinguished industrial brands."
+                      - generic [ref=e914]:
+                        - link "> View Details" [ref=e915] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=459
+                        - link "> Contact Info" [ref=e916] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e917]:
+                    - generic [ref=e919]:
+                      - checkbox "By Lal Metal Forge Pvt. Ltd." [ref=e920]
+                      - text: By Lal Metal Forge Pvt. Ltd.
+                    - generic [ref=e922]:
+                      - generic [ref=e923]:
+                        - heading "Lal Metal Forge Pvt. Ltd." [level=4] [ref=e924]:
+                          - generic [ref=e926]: Lal Metal Forge Pvt. Ltd.
+                        - generic [ref=e927]:
+                          - paragraph [ref=e928]: "Location : Ghaziabad, Uttar Pradesh"
+                          - paragraph [ref=e929]: "About : Lal Metal Forge was established as a leading manufacturer and supplier of carbon and alloy steel forgings. They specialize in producing sweepolets, forged flanges and rings, stainless steel forgings, close die forgings, and open die forgings."
+                      - generic [ref=e930]:
+                        - link "> View Details" [ref=e931] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=807
+                        - link "> Contact Info" [ref=e932] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e933]:
+                    - generic [ref=e935]:
+                      - checkbox "By Precision Auto Fasteners (LUDHIANA)" [ref=e936]
+                      - text: By Precision Auto Fasteners (LUDHIANA)
+                    - generic [ref=e938]:
+                      - generic [ref=e939]:
+                        - heading "Precision Auto Fasteners (LUDHIANA)" [level=4] [ref=e940]:
+                          - generic [ref=e942]: Precision Auto Fasteners (LUDHIANA)
+                        - generic [ref=e943]:
+                          - paragraph [ref=e944]: "Location : Ludhiana, Punjab"
+                          - paragraph [ref=e945]: "About : Precision Auto Fasteners, established in 1995, is an ISO 9001:2015 certified manufacturer of cold and hot forged fasteners, delivering customized, high-quality solutions with advanced technology and exceptional customer service."
+                      - generic [ref=e946]:
+                        - link "> View Details" [ref=e947] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=9133
+                        - link "> Contact Info" [ref=e948] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e949]:
+                    - generic [ref=e951]:
+                      - checkbox "By PRAKASH STEELAGE LTD" [ref=e952]
+                      - text: By PRAKASH STEELAGE LTD
+                    - generic [ref=e954]:
+                      - generic [ref=e955]:
+                        - heading "PRAKASH STEELAGE LTD" [level=4] [ref=e956]:
+                          - generic [ref=e958]: PRAKASH STEELAGE LTD
+                        - generic [ref=e959]:
+                          - paragraph [ref=e960]: "Location : Silvassa"
+                          - paragraph [ref=e961]: "About : Prakash Steelage Ltd is a global leader in stainless steel solutions, offering high-quality pipes and tubes. Known for precision engineering and innovative manufacturing, it upholds excellence and corporate social responsibility."
+                      - generic [ref=e962]:
+                        - link "> View Details" [ref=e963] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=1930
+                        - link "> Contact Info" [ref=e964] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e965]:
+                    - generic [ref=e967]:
+                      - checkbox "By VILMAR SA" [ref=e968]
+                      - text: By VILMAR SA
+                    - generic [ref=e970]:
+                      - generic [ref=e971]:
+                        - heading "VILMAR SA" [level=4] [ref=e972]:
+                          - generic [ref=e974]: VILMAR SA
+                        - paragraph [ref=e976]: "About : VILMAR SA established in 1971.Leader in manufacturing forged components for industries such as oil & gas, nuclear, and petrochemical, providing high-quality products and services to meet complex project demands."
+                      - generic [ref=e977]:
+                        - link "> View Details" [ref=e978] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=1789
+                        - link "> Contact Info" [ref=e979] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e980]:
+                    - generic [ref=e982]:
+                      - checkbox "By Hex India Fasteners" [ref=e983]
+                      - text: By Hex India Fasteners
+                    - generic [ref=e985]:
+                      - generic [ref=e986]:
+                        - heading "Hex India Fasteners" [level=4] [ref=e987]:
+                          - generic [ref=e989]: Hex India Fasteners
+                        - generic [ref=e990]:
+                          - paragraph [ref=e991]: "Location : Mumbai, Maharashtra"
+                          - paragraph [ref=e992]: "About : Hex India Fasteners is one of the leading Exporter, Manufacturer & Stockist of Fasteners ."
+                      - generic [ref=e993]:
+                        - link "> View Details" [ref=e994] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=8927
+                        - link "> Contact Info" [ref=e995] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e996]:
+                    - generic [ref=e998]:
+                      - checkbox "By ANANDMAYEE FORGING (P) LTD." [ref=e999]
+                      - text: By ANANDMAYEE FORGING (P) LTD.
+                    - generic [ref=e1001]:
+                      - generic [ref=e1002]:
+                        - heading "ANANDMAYEE FORGING (P) LTD." [level=4] [ref=e1003]:
+                          - generic [ref=e1005]: ANANDMAYEE FORGING (P) LTD.
+                        - generic [ref=e1006]:
+                          - paragraph [ref=e1007]: "Location : Uttar Pradesh"
+                          - paragraph [ref=e1008]: "About : Anandmayee Forgings (P) Ltd. was founded on 1973. They specializes in closed die forgings and manufactures over 75+ products in various grades and sizes.Forging capabilities include carbon steel, stainless steel, alloy steel, Monel, Inconel, and Haste alloy."
+                      - generic [ref=e1009]:
+                        - link "> View Details" [ref=e1010] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=757
+                        - link "> Contact Info" [ref=e1011] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e1012]:
+                    - generic [ref=e1014]:
+                      - checkbox "By Britex Engineering Works" [ref=e1015]
+                      - text: By Britex Engineering Works
+                    - generic [ref=e1017]:
+                      - generic [ref=e1018]:
+                        - heading "Britex Engineering Works" [level=4] [ref=e1019]:
+                          - generic [ref=e1021]: Britex Engineering Works
+                        - generic [ref=e1022]:
+                          - paragraph [ref=e1023]: "Location : Maharashtra"
+                          - paragraph [ref=e1024]: "About : Britex Engineering Works, also known as BEW, is a leading manufacturer of forgings, flanges, heat-treated, and valve components in India. That was established in 1973."
+                      - generic [ref=e1025]:
+                        - link "> View Details" [ref=e1026] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=916
+                        - link "> Contact Info" [ref=e1027] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e1028]:
+                    - generic [ref=e1030]:
+                      - checkbox "By BFN FORGINGS PRIVATE LIMITED / BEBITZ FLANGES WORKS PRIVATE LIMITED" [ref=e1031]
+                      - text: By BFN FORGINGS PRIVATE LIMITED / BEBITZ FLANGES WORKS PRIVATE LIMITED
+                    - generic [ref=e1033]:
+                      - generic [ref=e1034]:
+                        - heading "BFN FORGINGS PRIVATE LIMITED / BEBITZ FLANGES WORKS PRIVATE LIMITED" [level=4] [ref=e1035]:
+                          - generic [ref=e1037]: BFN FORGINGS PRIVATE LIMITED / BEBITZ FLANGES WORKS PRIVATE LIMITED
+                        - generic [ref=e1038]:
+                          - paragraph [ref=e1039]: "Location : Suratgarh, Gujarat"
+                          - paragraph [ref=e1040]: "About : BEBITZ FLANGES WORKS PRIVATE LIMITED was incorporated on November 2004 and name of the company has changed to BFN FORGINGS PRIVATE LIMITED with effect from 14th August 2020 . Company manufacture all types of Carbon Steel, Alloy Steel and Stainless Steel flanges."
+                      - generic [ref=e1041]:
+                        - link "> View Details" [ref=e1042] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=1847
+                        - link "> Contact Info" [ref=e1043] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e1044]:
+                    - generic [ref=e1046]:
+                      - checkbox "By Metinox Overseas (MUMBAI)" [ref=e1047]
+                      - text: By Metinox Overseas (MUMBAI)
+                    - generic [ref=e1049]:
+                      - generic [ref=e1050]:
+                        - heading "Metinox Overseas (MUMBAI)" [level=4] [ref=e1051]:
+                          - generic [ref=e1053]: Metinox Overseas (MUMBAI)
+                        - generic [ref=e1054]:
+                          - paragraph [ref=e1055]: "Location : Mumbai, Maharashtra"
+                          - paragraph [ref=e1056]: "About : Metinox Overseas, with 45+ years of legacy, is an ISO & PED certified manufacturer and exporter of pipes, fittings, and flanges in diverse metals, serving global industries with quality and reliability."
+                          - paragraph [ref=e1057]: "Website : www.metinoxoverseas.com"
+                      - generic [ref=e1058]:
+                        - link "> View Details" [ref=e1059] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=14624
+                        - link "> Contact Info" [ref=e1060] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e1061]:
+                    - generic [ref=e1063]:
+                      - checkbox "By Crayon Roofings & Structures (DISTRIBUTOR OF JSW STEEL LIMITED)" [ref=e1064]
+                      - text: By Crayon Roofings & Structures (DISTRIBUTOR OF JSW STEEL LIMITED)
+                    - generic [ref=e1066]:
+                      - generic [ref=e1067]:
+                        - heading "Crayon Roofings & Structures (DISTRIBUTOR OF JSW STEEL LIMITED)" [level=4] [ref=e1068]:
+                          - generic [ref=e1070]: Crayon Roofings & Structures (DISTRIBUTOR OF JSW STEEL LIMITED)
+                        - generic [ref=e1071]:
+                          - paragraph [ref=e1072]: "Location : Chennai, Tamil Nadu"
+                          - paragraph [ref=e1073]: "About : Crayon Roofings & Structures is a JSW roofing sheet dealer in Chennai. They provide the high quality Color Roofing Sheet, Steel Roofing Sheets, Polycarbonate Sheets and JSW Metal Roofing Sheets."
+                      - generic [ref=e1074]:
+                        - link "> View Details" [ref=e1075] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3992
+                        - link "> Contact Info" [ref=e1076] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e1077]:
+                    - generic [ref=e1079]:
+                      - checkbox "By DIVINE FITTINGS PVT LTD." [ref=e1080]
+                      - text: By DIVINE FITTINGS PVT LTD.
+                    - generic [ref=e1082]:
+                      - generic [ref=e1083]:
+                        - heading "DIVINE FITTINGS PVT LTD." [level=4] [ref=e1084]:
+                          - generic [ref=e1086]: DIVINE FITTINGS PVT LTD.
+                        - generic [ref=e1087]:
+                          - paragraph [ref=e1088]: "Location : Gujarat"
+                          - paragraph [ref=e1089]: "About : Divine Fittings Pvt. Ltd. specializes in manufacturing stainless steel seamless tubes and pipes. They produce high-quality products that meet various industry standards."
+                      - generic [ref=e1090]:
+                        - link "> View Details" [ref=e1091] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3642
+                        - link "> Contact Info" [ref=e1092] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e1093]:
+                    - generic [ref=e1095]:
+                      - checkbox "By Green Emerald Group" [ref=e1096]
+                      - text: By Green Emerald Group
+                    - generic [ref=e1098]:
+                      - generic [ref=e1099]:
+                        - heading "Green Emerald Group" [level=4] [ref=e1100]:
+                          - generic [ref=e1102]: Green Emerald Group
+                        - generic [ref=e1103]:
+                          - paragraph [ref=e1104]: "Location : Hosur, Tamil Nadu"
+                          - paragraph [ref=e1105]: "About : Green Emerald Group specializes in property management services, emphasizing professionalism, trust, and customer satisfaction."
+                      - generic [ref=e1106]:
+                        - link "> View Details" [ref=e1107] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3721
+                        - link "> Contact Info" [ref=e1108] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e1109]:
+                    - generic [ref=e1111]:
+                      - checkbox "By Telozz Co." [ref=e1112]
+                      - text: By Telozz Co.
+                    - generic [ref=e1114]:
+                      - generic [ref=e1115]:
+                        - heading "Telozz Co." [level=4] [ref=e1116]:
+                          - generic [ref=e1118]: Telozz Co.
+                        - generic [ref=e1119]:
+                          - paragraph [ref=e1120]: "Location : Mumbai, Maharashtra"
+                          - paragraph [ref=e1121]: "About : Telozz Co. a Group Company was incorporated on 20th July 1998. Telozz Co. is one of the few all India distributors of motor parts and deals in engine group components, brake systems, fasteners, radiators, suspensions, axles, auto electricals, wheels, steering linkages, instrument clusters etc."
+                          - listitem [ref=e1122]: "Quote Recevied : 1"
+                      - generic [ref=e1123]:
+                        - link "> View Details" [ref=e1124] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=11644
+                        - link "> Contact Info" [ref=e1125] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e1126]:
+                    - generic [ref=e1128]:
+                      - checkbox "By GND ISPAT PVT. LTD." [ref=e1129]
+                      - text: By GND ISPAT PVT. LTD.
+                    - generic [ref=e1131]:
+                      - generic [ref=e1132]:
+                        - heading "GND ISPAT PVT. LTD." [level=4] [ref=e1133]:
+                          - generic [ref=e1135]: GND ISPAT PVT. LTD.
+                        - generic [ref=e1136]:
+                          - paragraph [ref=e1137]: "Location : Raipur, Chhattisgarh"
+                          - paragraph [ref=e1138]: "About : GND Ispat Pvt. Ltd., established in 2005, is a Raipur-based steel supplier and merchant exporter, specializing in steel, iron, and billets. It holds a 'CRISIL BBB/Stable/CRISIL A3+' rating."
+                      - generic [ref=e1139]:
+                        - link "> View Details" [ref=e1140] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=2349
+                        - link "> Contact Info" [ref=e1141] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e1142]:
+                    - generic [ref=e1144]:
+                      - checkbox "By Asian Building Material Pvt Ltd" [ref=e1145]
+                      - text: By Asian Building Material Pvt Ltd
+                    - generic [ref=e1147]:
+                      - generic [ref=e1148]:
+                        - heading "Asian Building Material Pvt Ltd" [level=4] [ref=e1149]:
+                          - generic [ref=e1151]: Asian Building Material Pvt Ltd
+                        - generic [ref=e1152]:
+                          - paragraph [ref=e1153]: "Location : Ramanathapuram, Tamil Nadu"
+                          - paragraph [ref=e1154]: "About : Asian provides top-quality hardware, plywood, sanitary ware, tiles, paints, roofing, and kitchen accessories, ensuring complete and comfortable buildings."
+                      - generic [ref=e1155]:
+                        - link "> View Details" [ref=e1156] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4083
+                        - link "> Contact Info" [ref=e1157] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e1158]:
+                    - generic [ref=e1160]:
+                      - checkbox "By JINDAL STEELS" [ref=e1161]
+                      - text: By JINDAL STEELS
+                    - generic [ref=e1163]:
+                      - generic [ref=e1164]:
+                        - heading "JINDAL STEELS" [level=4] [ref=e1165]:
+                          - generic [ref=e1167]: JINDAL STEELS
+                        - generic [ref=e1168]:
+                          - paragraph [ref=e1169]: "Location : Chennai, Tamil Nadu"
+                          - paragraph [ref=e1170]: "About : leading suppliers of Steel products in entire Tamil Nadu and Karnataka catering to industries viz. Building & Construction, Automobile & Ancillary Industry, Steels Fabrication and major OEM’s."
+                      - generic [ref=e1171]:
+                        - link "> View Details" [ref=e1172] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3979
+                        - link "> Contact Info" [ref=e1173] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e1174]:
+                    - generic [ref=e1176]:
+                      - checkbox "By BALAJI SAI STEELS" [ref=e1177]
+                      - text: By BALAJI SAI STEELS
+                    - generic [ref=e1179]:
+                      - generic [ref=e1180]:
+                        - heading "BALAJI SAI STEELS" [level=4] [ref=e1181]:
+                          - generic [ref=e1183]: BALAJI SAI STEELS
+                        - generic [ref=e1184]:
+                          - paragraph [ref=e1185]: "Location : Hubli-Dharwad, Karnataka"
+                          - paragraph [ref=e1186]: "About : Established in 2009, Balaji Sai Steels is a leading distributor of welding electrodes, wires, and steel products in Hubli, focusing on customer satisfaction and aiming to expand its product range and clientele."
+                      - generic [ref=e1187]:
+                        - link "> View Details" [ref=e1188] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3910
+                        - link "> Contact Info" [ref=e1189] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e1190]:
+                    - generic [ref=e1192]:
+                      - checkbox "By UMANG HARDWARE" [ref=e1193]
+                      - text: By UMANG HARDWARE
+                    - generic [ref=e1195]:
+                      - generic [ref=e1196]:
+                        - heading "UMANG HARDWARE" [level=4] [ref=e1197]:
+                          - generic [ref=e1199]: UMANG HARDWARE
+                        - generic [ref=e1200]:
+                          - paragraph [ref=e1201]: "Location : Madhya Pradesh"
+                          - paragraph [ref=e1202]: "About : UMANG HARDWARE are metal and Mineral (except Petroleum) Merchant Wholesalers, Hardware, and Plumbing and Heating Equipment and Supplies Merchant Wholesalers"
+                      - generic [ref=e1203]:
+                        - link "> View Details" [ref=e1204] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=1958
+                        - link "> Contact Info" [ref=e1205] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e1206]:
+                    - generic [ref=e1208]:
+                      - checkbox "By Shah Iron Steel Suppliers" [ref=e1209]
+                      - text: By Shah Iron Steel Suppliers
+                    - generic [ref=e1211]:
+                      - generic [ref=e1212]:
+                        - heading "Shah Iron Steel Suppliers" [level=4] [ref=e1213]:
+                          - generic [ref=e1215]: Shah Iron Steel Suppliers
+                        - generic [ref=e1216]:
+                          - paragraph [ref=e1217]: "Location : Kanpur, Uttar Pradesh"
+                          - paragraph [ref=e1218]: "About : Shah Iron Steel Suppliers is a well-established wholesale trading company based in Kanpur, Uttar Pradesh, India. They specialize in the distribution of various iron and steel products. Their product range includes: Mild Steel Sheets, Mild Steel L Shape Angles, Mild Steel Pipes, Iron TMT Bars, Steel Bars, Rods, Plates & Sheets."
+                      - generic [ref=e1219]:
+                        - link "> View Details" [ref=e1220] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3782
+                        - link "> Contact Info" [ref=e1221] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e1222]:
+                    - generic [ref=e1224]:
+                      - checkbox "By M. S. Fittings Manufacturing Co. Pvt. Ltd (KOLKATA)" [ref=e1225]
+                      - text: By M. S. Fittings Manufacturing Co. Pvt. Ltd (KOLKATA)
+                    - generic [ref=e1227]:
+                      - generic [ref=e1228]:
+                        - heading "M. S. Fittings Manufacturing Co. Pvt. Ltd (KOLKATA)" [level=4] [ref=e1229]:
+                          - generic [ref=e1231]: M. S. Fittings Manufacturing Co. Pvt. Ltd (KOLKATA)
+                        - generic [ref=e1232]:
+                          - paragraph [ref=e1233]: "Location : Kolkata, West Bengal"
+                          - paragraph [ref=e1234]: "About : Established in 1957, Company specialize in producing high-quality fittings and flanges, serving a variety of industries such as refineries, petrochemicals, fertilizers, gas equipment manufacturers, and power plants (both nuclear and thermal)."
+                      - generic [ref=e1235]:
+                        - link "> View Details" [ref=e1236] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=645
+                        - link "> Contact Info" [ref=e1237] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e1238]:
+                    - generic [ref=e1240]:
+                      - checkbox "By Yesss Co." [ref=e1241]
+                      - text: By Yesss Co.
+                    - generic [ref=e1243]:
+                      - generic [ref=e1244]:
+                        - heading "Yesss Co." [level=4] [ref=e1245]:
+                          - generic [ref=e1247]: Yesss Co.
+                        - paragraph [ref=e1249]: No information available
+                      - generic [ref=e1250]:
+                        - link "> View Details" [ref=e1251] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=11645
+                        - link "> Contact Info" [ref=e1252] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e1253]:
+                    - generic [ref=e1255]:
+                      - checkbox "By Sapcon Steels Private Limited" [ref=e1256]
+                      - text: By Sapcon Steels Private Limited
+                    - generic [ref=e1258]:
+                      - generic [ref=e1259]:
+                        - heading "Sapcon Steels Private Limited" [level=4] [ref=e1260]:
+                          - generic [ref=e1262]: Sapcon Steels Private Limited
+                        - generic [ref=e1263]:
+                          - paragraph [ref=e1264]: "Location : Ludhiana, Punjab"
+                          - paragraph [ref=e1265]: "About : Sapcon Steels Private Limited is a renowned and trusted steel supplier for several turnkey projects across India."
+                      - generic [ref=e1266]:
+                        - link "> View Details" [ref=e1267] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4222
+                        - link "> Contact Info" [ref=e1268] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e1269]:
+                    - generic [ref=e1271]:
+                      - checkbox "By Mahavir Steel Industries Limited" [ref=e1272]
+                      - text: By Mahavir Steel Industries Limited
+                    - generic [ref=e1274]:
+                      - generic [ref=e1275]:
+                        - heading "Mahavir Steel Industries Limited" [level=4] [ref=e1276]:
+                          - generic [ref=e1278]: Mahavir Steel Industries Limited
+                        - generic [ref=e1279]:
+                          - paragraph [ref=e1280]: "Location : Mumbai, Maharashtra"
+                          - paragraph [ref=e1281]: "About : Mahavir Steel Industries Limited was founded in 1968. They are one of the leading manufacturers of Structural Steel in western India."
+                      - generic [ref=e1282]:
+                        - link "> View Details" [ref=e1283] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3977
+                        - link "> Contact Info" [ref=e1284] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e1285]:
+                    - generic [ref=e1287]:
+                      - checkbox "By Kalliyath wires" [ref=e1288]
+                      - text: By Kalliyath wires
+                    - generic [ref=e1290]:
+                      - generic [ref=e1291]:
+                        - heading "Kalliyath wires" [level=4] [ref=e1292]:
+                          - generic [ref=e1294]: Kalliyath wires
+                        - generic [ref=e1295]:
+                          - paragraph [ref=e1296]: "Location : Kochi, Kerala"
+                          - paragraph [ref=e1297]: "About : Kalliyath TMT set a benchmark by launching India’s first ISI-certified branded binding wire, offering superior quality, durable packaging, and wide availability through a strong distribution network."
+                      - generic [ref=e1298]:
+                        - link "> View Details" [ref=e1299] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4191
+                        - link "> Contact Info" [ref=e1300] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e1301]:
+                    - generic [ref=e1303]:
+                      - checkbox "By Teshi Group/Teshi Engineers & Sales Promoters (P) Ltd. ,HOWRAH" [ref=e1304]
+                      - text: By Teshi Group/Teshi Engineers & Sales Promoters (P) Ltd. ,HOWRAH
+                    - generic [ref=e1306]:
+                      - generic [ref=e1307]:
+                        - heading "Teshi Group/Teshi Engineers & Sales Promoters (P) Ltd. ,HOWRAH" [level=4] [ref=e1308]:
+                          - generic [ref=e1310]: Teshi Group/Teshi Engineers & Sales Promoters (P) Ltd. ,HOWRAH
+                        - generic [ref=e1311]:
+                          - paragraph [ref=e1312]: "Location : Howrah, West Bengal"
+                          - paragraph [ref=e1313]: "About : Teshi Engineers & Sales Promoters (P) Ltd., established in 1981, is an ISO-certified Indian manufacturer of pipe fittings, flanges, and fabrications, serving diverse industries globally with quality engineering solutions."
+                      - generic [ref=e1314]:
+                        - link "> View Details" [ref=e1315] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=9995
+                        - link "> Contact Info" [ref=e1316] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e1317]:
+                    - generic [ref=e1319]:
+                      - checkbox "By Nillum Hardware" [ref=e1320]
+                      - text: By Nillum Hardware
+                    - generic [ref=e1322]:
+                      - generic [ref=e1323]:
+                        - heading "Nillum Hardware" [level=4] [ref=e1324]:
+                          - generic [ref=e1326]: Nillum Hardware
+                        - generic [ref=e1327]:
+                          - paragraph [ref=e1328]: "Location : Guwahati, Assam"
+                          - paragraph [ref=e1329]: "About : NILLUM HARDWARE is formed in 2017 with one of the leading supply, wholesale & biggest range of Building materials."
+                      - generic [ref=e1330]:
+                        - link "> View Details" [ref=e1331] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4034
+                        - link "> Contact Info" [ref=e1332] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e1333]:
+                    - generic [ref=e1335]:
+                      - checkbox "By Special Flanges" [ref=e1336]
+                      - text: By Special Flanges
+                    - generic [ref=e1338]:
+                      - generic [ref=e1339]:
+                        - heading "Special Flanges" [level=4] [ref=e1340]:
+                          - generic [ref=e1342]: Special Flanges
+                        - paragraph [ref=e1344]: "About : Special Flanges S.p.A. is an Italian company established in 1984, specializing in the manufacturing of forged products, particularly flanges."
+                      - generic [ref=e1345]:
+                        - link "> View Details" [ref=e1346] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4092
+                        - link "> Contact Info" [ref=e1347] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e1348]:
+                    - generic [ref=e1350]:
+                      - checkbox "By S. Nomi & Company" [ref=e1351]
+                      - text: By S. Nomi & Company
+                    - generic [ref=e1353]:
+                      - generic [ref=e1354]:
+                        - heading "S. Nomi & Company" [level=4] [ref=e1355]:
+                          - generic [ref=e1357]: S. Nomi & Company
+                        - generic [ref=e1358]:
+                          - paragraph [ref=e1359]: "Location : Kolkata, West Bengal"
+                          - paragraph [ref=e1360]: "About : S. Nomi & Company was established in the year 1968 and manufacturer, exporter and stockist of all types of Pipe Fitting, Valves, Boiler Mountings and Flanges."
+                          - listitem [ref=e1361]: "Quote Recevied : 1"
+                      - generic [ref=e1362]:
+                        - link "> View Details" [ref=e1363] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=954
+                        - link "> Contact Info" [ref=e1364] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e1365]:
+                    - generic [ref=e1367]:
+                      - checkbox "By Shree Divya Traders" [ref=e1368]
+                      - text: By Shree Divya Traders
+                    - generic [ref=e1370]:
+                      - generic [ref=e1371]:
+                        - heading "Shree Divya Traders" [level=4] [ref=e1372]:
+                          - generic [ref=e1374]: Shree Divya Traders
+                        - generic [ref=e1375]:
+                          - paragraph [ref=e1376]: "Location : Shivamogga, Karnataka"
+                          - paragraph [ref=e1377]: "About : JSW Shoppe - Shree Divya Traders is a steel and iron store. They specialize in distributing JSW Steel products, including JSW Neosteel TMT bars and JSW Colouron roofing sheets."
+                      - generic [ref=e1378]:
+                        - link "> View Details" [ref=e1379] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3976
+                        - link "> Contact Info" [ref=e1380] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e1381]:
+                    - generic [ref=e1383]:
+                      - checkbox "By PRABHU STEEL INDUSTRIES LTD" [ref=e1384]
+                      - text: By PRABHU STEEL INDUSTRIES LTD
+                    - generic [ref=e1386]:
+                      - generic [ref=e1387]:
+                        - heading "PRABHU STEEL INDUSTRIES LTD" [level=4] [ref=e1388]:
+                          - generic [ref=e1390]: PRABHU STEEL INDUSTRIES LTD
+                        - generic [ref=e1391]:
+                          - paragraph [ref=e1392]: "Location : Nagpur, Maharashtra"
+                          - paragraph [ref=e1393]: "About : Prabhu Steel Industries Ltd., established in 1972, specializes in the marketing and trading of iron and steel products, with a focus on steel plates."
+                      - generic [ref=e1394]:
+                        - link "> View Details" [ref=e1395] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3855
+                        - link "> Contact Info" [ref=e1396] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e1397]:
+                    - generic [ref=e1399]:
+                      - checkbox "By TRIDENT ALLOYS" [ref=e1400]
+                      - text: By TRIDENT ALLOYS
+                    - generic [ref=e1402]:
+                      - generic [ref=e1403]:
+                        - heading "TRIDENT ALLOYS" [level=4] [ref=e1404]:
+                          - generic [ref=e1406]: TRIDENT ALLOYS
+                        - generic [ref=e1407]:
+                          - paragraph [ref=e1408]: "Location : Mumbai, Maharashtra"
+                          - paragraph [ref=e1409]: "About : Trident Alloys, established in 2017, offers high-quality metal products, including flanges, fittings, and bars in diverse materials across India."
+                      - generic [ref=e1410]:
+                        - link "> View Details" [ref=e1411] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=946
+                        - link "> Contact Info" [ref=e1412] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e1413]:
+                    - generic [ref=e1415]:
+                      - checkbox "By MOHANTY TRADERS" [ref=e1416]
+                      - text: By MOHANTY TRADERS
+                    - generic [ref=e1418]:
+                      - generic [ref=e1419]:
+                        - heading "MOHANTY TRADERS" [level=4] [ref=e1420]:
+                          - generic [ref=e1422]: MOHANTY TRADERS
+                        - generic [ref=e1423]:
+                          - paragraph [ref=e1424]: "Location : Bhadrak, Odisha"
+                          - paragraph [ref=e1425]: "About : Mohanty Traders specializes in providing a variety of products and services."
+                      - generic [ref=e1426]:
+                        - link "> View Details" [ref=e1427] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3867
+                        - link "> Contact Info" [ref=e1428] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e1429]:
+                    - generic [ref=e1431]:
+                      - checkbox "By Venkata Ganesh Steels" [ref=e1432]
+                      - text: By Venkata Ganesh Steels
+                    - generic [ref=e1434]:
+                      - generic [ref=e1435]:
+                        - heading "Venkata Ganesh Steels" [level=4] [ref=e1436]:
+                          - generic [ref=e1438]: Venkata Ganesh Steels
+                        - generic [ref=e1439]:
+                          - paragraph [ref=e1440]: "Location : Visakhapatnam, Andhra Pradesh"
+                          - paragraph [ref=e1441]: "About : Venkata Ganesh Steels is one of the best Iron, Steel and Cement Dealers in Visakhapatnam."
+                      - generic [ref=e1442]:
+                        - link "> View Details" [ref=e1443] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4170
+                        - link "> Contact Info" [ref=e1444] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e1445]:
+                    - generic [ref=e1447]:
+                      - checkbox "By Innovatech Engineering Co." [ref=e1448]
+                      - text: By Innovatech Engineering Co.
+                    - generic [ref=e1450]:
+                      - generic [ref=e1451]:
+                        - heading "Innovatech Engineering Co." [level=4] [ref=e1452]:
+                          - generic [ref=e1454]: Innovatech Engineering Co.
+                        - paragraph [ref=e1456]: "About : hdydhhhyt"
+                      - generic [ref=e1457]:
+                        - link "> View Details" [ref=e1458] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=671
+                        - link "> Contact Info" [ref=e1459] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e1460]:
+                    - generic [ref=e1462]:
+                      - checkbox "By SHUBHAM STEEL PROFILE" [ref=e1463]
+                      - text: By SHUBHAM STEEL PROFILE
+                    - generic [ref=e1465]:
+                      - generic [ref=e1466]:
+                        - heading "SHUBHAM STEEL PROFILE" [level=4] [ref=e1467]:
+                          - generic [ref=e1469]: SHUBHAM STEEL PROFILE
+                        - generic [ref=e1470]:
+                          - paragraph [ref=e1471]: "Location : Thane, Maharashtra"
+                          - paragraph [ref=e1472]: "About : SHUBHAM STEEL PROFILE is a dealer of LAKSHYA POWERTECH LTD."
+                      - generic [ref=e1473]:
+                        - link "> View Details" [ref=e1474] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=11092
+                        - link "> Contact Info" [ref=e1475] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e1476]:
+                    - generic [ref=e1478]:
+                      - checkbox "By Omkar Trading Co." [ref=e1479]
+                      - text: By Omkar Trading Co.
+                    - generic [ref=e1481]:
+                      - generic [ref=e1482]:
+                        - heading "Omkar Trading Co." [level=4] [ref=e1483]:
+                          - generic [ref=e1485]: Omkar Trading Co.
+                        - generic [ref=e1486]:
+                          - paragraph [ref=e1487]: "Location : Pune, Maharashtra"
+                          - paragraph [ref=e1488]: "About : Omkar Trading Co., based in Pune, Maharashtra, specializes in high-quality nails, emphasizing durability and innovation. With a global reach and local commitment, they continuously advance the nail industry."
+                      - generic [ref=e1489]:
+                        - link "> View Details" [ref=e1490] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3881
+                        - link "> Contact Info" [ref=e1491] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e1492]:
+                    - generic [ref=e1494]:
+                      - checkbox "By BlueFlare Energy" [ref=e1495]
+                      - text: By BlueFlare Energy
+                    - generic [ref=e1497]:
+                      - generic [ref=e1498]:
+                        - heading "BlueFlare Energy Verified" [level=4] [ref=e1499]:
+                          - generic [ref=e1500]:
+                            - generic [ref=e1501]: BlueFlare Energy
+                            - generic [ref=e1502]:
+                              - img [ref=e1503]
+                              - text: Verified
+                        - generic [ref=e1505]:
+                          - paragraph [ref=e1506]: "Location : Bengaluru, Karnataka"
+                          - paragraph [ref=e1507]: "About : BlueFlare Energy offers a comprehensive spectrum of Pipes and tubes for diverse applications under the brand name BlueFlare Energy. Manufactured with the finest raw materials, using modern equipment and technology, the pipes and tubes are engineered to offer high performance, strength and durability."
+                          - listitem [ref=e1508]: "Quotes Recevied : 14"
+                      - generic [ref=e1509]:
+                        - link "> View Details" [ref=e1510] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=2923
+                        - link "> Contact Info" [ref=e1511] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e1512]:
+                    - generic [ref=e1514]:
+                      - checkbox "By YASHWIKA STEEL PVT LTD" [ref=e1515]
+                      - text: By YASHWIKA STEEL PVT LTD
+                    - generic [ref=e1517]:
+                      - generic [ref=e1518]:
+                        - heading "YASHWIKA STEEL PVT LTD" [level=4] [ref=e1519]:
+                          - generic [ref=e1521]: YASHWIKA STEEL PVT LTD
+                        - generic [ref=e1522]:
+                          - paragraph [ref=e1523]: "Location : New Delhi, Delhi"
+                          - paragraph [ref=e1524]: "About : “Yashwika Steel Pvt. Ltd.‘’ are prominent Project Supplier, Wholesaler, and Traders of top class Iron & Steel Products of reputed brands SAIL, JSPL, RINL (VIZAAG), TATA, APOLLO, JINDAL and many more."
+                          - paragraph [ref=e1525]: "Website : www.yashwikasteel.com/"
+                      - generic [ref=e1526]:
+                        - link "> View Details" [ref=e1527] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=15659
+                        - link "> Contact Info" [ref=e1528] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e1529]:
+                    - generic [ref=e1531]:
+                      - checkbox "By SAGAR ROOFINGS PVT. LTD." [ref=e1532]
+                      - text: By SAGAR ROOFINGS PVT. LTD.
+                    - generic [ref=e1534]:
+                      - generic [ref=e1535]:
+                        - heading "SAGAR ROOFINGS PVT. LTD." [level=4] [ref=e1536]:
+                          - generic [ref=e1538]: SAGAR ROOFINGS PVT. LTD.
+                        - generic [ref=e1539]:
+                          - paragraph [ref=e1540]: "Location : Guwahati, Assam"
+                          - paragraph [ref=e1541]: "About : Sagar Roofings is a well-established and prominent distributor of a wide range of iron and steel products."
+                      - generic [ref=e1542]:
+                        - link "> View Details" [ref=e1543] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3719
+                        - link "> Contact Info" [ref=e1544] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e1545]:
+                    - generic [ref=e1547]:
+                      - checkbox "By Ajay Forgings" [ref=e1548]
+                      - text: By Ajay Forgings
+                    - generic [ref=e1550]:
+                      - generic [ref=e1551]:
+                        - heading "Ajay Forgings" [level=4] [ref=e1552]:
+                          - generic [ref=e1554]: Ajay Forgings
+                        - generic [ref=e1555]:
+                          - paragraph [ref=e1556]: "Location : Ludhiana, Punjab"
+                          - paragraph [ref=e1557]: "About : Ajay Forgings was established in the year 2000. They involved in the manufacturing and supply of forged components and specialize in producing high-quality forged products for various industries, including automotive, aerospace, oil and gas, and construction."
+                      - generic [ref=e1558]:
+                        - link "> View Details" [ref=e1559] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=1326
+                        - link "> Contact Info" [ref=e1560] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e1561]:
+                    - generic [ref=e1563]:
+                      - checkbox "By METRO FORGE INDUSTRIES (MUMBAI)" [ref=e1564]
+                      - text: By METRO FORGE INDUSTRIES (MUMBAI)
+                    - generic [ref=e1566]:
+                      - generic [ref=e1567]:
+                        - heading "METRO FORGE INDUSTRIES (MUMBAI)" [level=4] [ref=e1568]:
+                          - generic [ref=e1570]: METRO FORGE INDUSTRIES (MUMBAI)
+                        - generic [ref=e1571]:
+                          - paragraph [ref=e1572]: "Location : Mumbai, Maharashtra"
+                          - paragraph [ref=e1573]: "About : Metro Forge & Fittings is a manufacturer and stockholder of piping products for industries like oil, gas, petrochemical, and nuclear."
+                      - generic [ref=e1574]:
+                        - link "> View Details" [ref=e1575] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=10655
+                        - link "> Contact Info" [ref=e1576] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e1577]:
+                    - generic [ref=e1579]:
+                      - checkbox "By Patram Ispat Bhandar" [ref=e1580]
+                      - text: By Patram Ispat Bhandar
+                    - generic [ref=e1582]:
+                      - generic [ref=e1583]:
+                        - heading "Patram Ispat Bhandar" [level=4] [ref=e1584]:
+                          - generic [ref=e1586]: Patram Ispat Bhandar
+                        - generic [ref=e1587]:
+                          - paragraph [ref=e1588]: "Location : Uttar Pradesh"
+                          - paragraph [ref=e1589]: "About : The firm was established under the able guidance of Late Shri Tek Chand Gupta. Since 1975, they have been engaged into dealing and supplying iron and steel products of highest quality."
+                      - generic [ref=e1590]:
+                        - link "> View Details" [ref=e1591] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=1957
+                        - link "> Contact Info" [ref=e1592] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e1593]:
+                    - generic [ref=e1595]:
+                      - checkbox "By DEEPAK ENTERPRISES, BILASPUR (C.P. OF KEI Industries Ltd.)" [ref=e1596]
+                      - text: By DEEPAK ENTERPRISES, BILASPUR (C.P. OF KEI Industries Ltd.)
+                    - generic [ref=e1598]:
+                      - generic [ref=e1599]:
+                        - heading "DEEPAK ENTERPRISES, BILASPUR (C.P. OF KEI Industries Ltd.)" [level=4] [ref=e1600]:
+                          - generic [ref=e1602]: DEEPAK ENTERPRISES, BILASPUR (C.P. OF KEI Industries Ltd.)
+                        - generic [ref=e1603]:
+                          - paragraph [ref=e1604]: "Location : Bilaspur, Chhattisgarh"
+                          - paragraph [ref=e1605]: "About : DEEPAK ENTERPRISES, BILASPUR is a Channel Partner of KEI Industries Ltd."
+                      - generic [ref=e1606]:
+                        - link "> View Details" [ref=e1607] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=9338
+                        - link "> Contact Info" [ref=e1608] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e1609]:
+                    - generic [ref=e1611]:
+                      - checkbox "By RBS Readymade Steel" [ref=e1612]
+                      - text: By RBS Readymade Steel
+                    - generic [ref=e1614]:
+                      - generic [ref=e1615]:
+                        - heading "RBS Readymade Steel" [level=4] [ref=e1616]:
+                          - generic [ref=e1618]: RBS Readymade Steel
+                        - generic [ref=e1619]:
+                          - paragraph [ref=e1620]: "Location : Tiruchirappalli, Tamil Nadu"
+                          - paragraph [ref=e1621]: "About : RBS Readymade Steel established in 2002, the product range of Readymade Steel includes factory fabricated reinforcement steel bars cut into various shapes and sizes like cranked bars, stirrups, verticals, column /beam cages etc."
+                      - generic [ref=e1622]:
+                        - link "> View Details" [ref=e1623] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4046
+                        - link "> Contact Info" [ref=e1624] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e1625]:
+                    - generic [ref=e1627]:
+                      - checkbox "By Emcor Engineering India LLP" [ref=e1628]
+                      - text: By Emcor Engineering India LLP
+                    - generic [ref=e1630]:
+                      - generic [ref=e1631]:
+                        - heading "Emcor Engineering India LLP" [level=4] [ref=e1632]:
+                          - generic [ref=e1634]: Emcor Engineering India LLP
+                        - generic [ref=e1635]:
+                          - paragraph [ref=e1636]: "Location : Mumbai, Maharashtra"
+                          - paragraph [ref=e1637]: "About : Emcor Engineering is a highly acclaimed manufacturer, supplier & stockiest of all ferrous and non-ferrous metal & high nickel alloys products."
+                          - paragraph [ref=e1638]: "Website : www.emcorengineering.com"
+                      - generic [ref=e1639]:
+                        - link "> View Details" [ref=e1640] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=14112
+                        - link "> Contact Info" [ref=e1641] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e1642]:
+                    - generic [ref=e1644]:
+                      - checkbox "By Chawla Ispat Private Limited (DISTRIBUTOR OF JSW STEEL LIMITED)" [ref=e1645]
+                      - text: By Chawla Ispat Private Limited (DISTRIBUTOR OF JSW STEEL LIMITED)
+                    - generic [ref=e1647]:
+                      - generic [ref=e1648]:
+                        - heading "Chawla Ispat Private Limited (DISTRIBUTOR OF JSW STEEL LIMITED)" [level=4] [ref=e1649]:
+                          - generic [ref=e1651]: Chawla Ispat Private Limited (DISTRIBUTOR OF JSW STEEL LIMITED)
+                        - generic [ref=e1652]:
+                          - paragraph [ref=e1653]: "Location : Rudrapur, Uttar Pradesh"
+                          - paragraph [ref=e1654]: "About : Chawla Ispat Private Limited is a Private incorporated on 19 March 2007.It is classified as Non-govt company and is registered at Registrar of Companies, Uttarakhand. \"Chawla Ispat Private Limited\" is one of the iron and steel distributor and Manufacturer of colour coated roofing sheets, cement, pipe, hardware, wire , tmt bar, angle, beam, ambuja cement, bangur cement, acc cement, apl apollo pipe ,prakash surya pipe, jindal pipes, jsw steel."
+                      - generic [ref=e1655]:
+                        - link "> View Details" [ref=e1656] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4120
+                        - link "> Contact Info" [ref=e1657] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e1658]:
+                    - generic [ref=e1660]:
+                      - checkbox "By SRI VIGNESHWARA HARDWARES" [ref=e1661]
+                      - text: By SRI VIGNESHWARA HARDWARES
+                    - generic [ref=e1663]:
+                      - generic [ref=e1664]:
+                        - heading "SRI VIGNESHWARA HARDWARES" [level=4] [ref=e1665]:
+                          - generic [ref=e1667]: SRI VIGNESHWARA HARDWARES
+                        - generic [ref=e1668]:
+                          - paragraph [ref=e1669]: "Location : Coimbatore, Tamil Nadu"
+                          - paragraph [ref=e1670]: "About : SRI VIGNESHWARA HARDWARES is Authorised Dealer of TATA & JSW STEEL,They are dealers in Iron Steel, Cement, Cement Sheet, GI Colour Sheet, River Sand, Paints & Hardware Materials."
+                      - generic [ref=e1671]:
+                        - link "> View Details" [ref=e1672] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4109
+                        - link "> Contact Info" [ref=e1673] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e1674]:
+                    - generic [ref=e1676]:
+                      - checkbox "By MK Iron Private Limited" [ref=e1677]
+                      - text: By MK Iron Private Limited
+                    - generic [ref=e1679]:
+                      - generic [ref=e1680]:
+                        - heading "MK Iron Private Limited" [level=4] [ref=e1681]:
+                          - generic [ref=e1683]: MK Iron Private Limited
+                        - generic [ref=e1684]:
+                          - paragraph [ref=e1685]: "Location : Panchkula, Haryana"
+                          - paragraph [ref=e1686]: "About : MK Iron Private Limited is a leading provider of wholesale and retail trading services, offering high-quality Steel, Cement and Waterproofing products"
+                      - generic [ref=e1687]:
+                        - link "> View Details" [ref=e1688] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4310
+                        - link "> Contact Info" [ref=e1689] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e1690]:
+                    - generic [ref=e1692]:
+                      - checkbox "By METALEX AGENCIES" [ref=e1693]
+                      - text: By METALEX AGENCIES
+                    - generic [ref=e1695]:
+                      - generic [ref=e1696]:
+                        - heading "METALEX AGENCIES" [level=4] [ref=e1697]:
+                          - generic [ref=e1699]: METALEX AGENCIES
+                        - generic [ref=e1700]:
+                          - paragraph [ref=e1701]: "Location : Ernakulam, Kerala"
+                          - paragraph [ref=e1702]: "About : METALEX AGENCIES are among the oldest steel dealers in Kerala, they stock the entire range of Iron and Steel products like TMT Bars , Plates, Channels , Beams, Rounds ,Flats , MS , GP, and GI Pipes ."
+                      - generic [ref=e1703]:
+                        - link "> View Details" [ref=e1704] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4203
+                        - link "> Contact Info" [ref=e1705] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e1706]:
+                    - generic [ref=e1708]:
+                      - checkbox "By Golden Iron Works" [ref=e1709]
+                      - text: By Golden Iron Works
+                    - generic [ref=e1711]:
+                      - generic [ref=e1712]:
+                        - heading "Golden Iron Works" [level=4] [ref=e1713]:
+                          - generic [ref=e1715]: Golden Iron Works
+                        - generic [ref=e1716]:
+                          - paragraph [ref=e1717]: "Location : Delhi, Delhi"
+                          - paragraph [ref=e1718]: "About : Golden Ironwork is a family-owned business based in Seattle, specializing in high-quality custom metal fabrication and design."
+                      - generic [ref=e1719]:
+                        - link "> View Details" [ref=e1720] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=1324
+                        - link "> Contact Info" [ref=e1721] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e1722]:
+                    - generic [ref=e1724]:
+                      - checkbox "By G.D. KALANI & SONS" [ref=e1725]
+                      - text: By G.D. KALANI & SONS
+                    - generic [ref=e1727]:
+                      - generic [ref=e1728]:
+                        - heading "G.D. KALANI & SONS" [level=4] [ref=e1729]:
+                          - generic [ref=e1731]: G.D. KALANI & SONS
+                        - generic [ref=e1732]:
+                          - paragraph [ref=e1733]: "Location : Kolkata, West Bengal"
+                          - paragraph [ref=e1734]: "About : They are trusted and established steel distributor, committed to providing our customers with a wide range of high-grade steel materials for various applications."
+                      - generic [ref=e1735]:
+                        - link "> View Details" [ref=e1736] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=1954
+                        - link "> Contact Info" [ref=e1737] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e1738]:
+                    - generic [ref=e1740]:
+                      - checkbox "By Kamala Engineering Works" [ref=e1741]
+                      - text: By Kamala Engineering Works
+                    - generic [ref=e1743]:
+                      - generic [ref=e1744]:
+                        - heading "Kamala Engineering Works" [level=4] [ref=e1745]:
+                          - generic [ref=e1747]: Kamala Engineering Works
+                        - generic [ref=e1748]:
+                          - paragraph [ref=e1749]: "Location : Kolkata, West Bengal"
+                          - paragraph [ref=e1750]: "About : Kamala Engineering Works is a leading manufacturer of high quality, tailor-made Castings in India."
+                      - generic [ref=e1751]:
+                        - link "> View Details" [ref=e1752] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3645
+                        - link "> Contact Info" [ref=e1753] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e1754]:
+                    - generic [ref=e1756]:
+                      - checkbox "By Hindustan Steel Sales" [ref=e1757]
+                      - text: By Hindustan Steel Sales
+                    - generic [ref=e1759]:
+                      - generic [ref=e1760]:
+                        - heading "Hindustan Steel Sales" [level=4] [ref=e1761]:
+                          - generic [ref=e1763]: Hindustan Steel Sales
+                        - generic [ref=e1764]:
+                          - paragraph [ref=e1765]: "Location : Kanpur, Uttar Pradesh"
+                          - paragraph [ref=e1766]: "About : Hindustan Steel Sales is a prominent steel trading company based in Kanpur, Uttar Pradesh, India. Established by Syed Umar, the company has been a stalwart in the steel trading sector, renowned for its quality, innovation, and sustainability. They offer a wide range of steel products, including: MS Angles, MS Beams and Joists."
+                      - generic [ref=e1767]:
+                        - link "> View Details" [ref=e1768] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3754
+                        - link "> Contact Info" [ref=e1769] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e1770]:
+                    - generic [ref=e1772]:
+                      - checkbox "By Pankaj Steels" [ref=e1773]
+                      - text: By Pankaj Steels
+                    - generic [ref=e1775]:
+                      - generic [ref=e1776]:
+                        - heading "Pankaj Steels" [level=4] [ref=e1777]:
+                          - generic [ref=e1779]: Pankaj Steels
+                        - generic [ref=e1780]:
+                          - paragraph [ref=e1781]: "Location : Bengaluru, Karnataka"
+                          - paragraph [ref=e1782]: "About : Pankaj Steels is a premier trading house of iron and steel products located in Bangalore. Pankaj Steel offers an extensive range of high-quality steel products."
+                      - generic [ref=e1783]:
+                        - link "> View Details" [ref=e1784] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3670
+                        - link "> Contact Info" [ref=e1785] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e1786]:
+                    - generic [ref=e1788]:
+                      - checkbox "By Shyam Sales Enterprises" [ref=e1789]
+                      - text: By Shyam Sales Enterprises
+                    - generic [ref=e1791]:
+                      - generic [ref=e1792]:
+                        - heading "Shyam Sales Enterprises" [level=4] [ref=e1793]:
+                          - generic [ref=e1795]: Shyam Sales Enterprises
+                        - generic [ref=e1796]:
+                          - paragraph [ref=e1797]: "Location : Jaipur, Rajasthan"
+                          - paragraph [ref=e1798]: "About : Shyam Sales Enterprises is a leading and distribution house in various Iron, mild steel special steel products & cement ."
+                      - generic [ref=e1799]:
+                        - link "> View Details" [ref=e1800] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3728
+                        - link "> Contact Info" [ref=e1801] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e1802]:
+                    - generic [ref=e1804]:
+                      - checkbox "By Kannith Suppliers" [ref=e1805]
+                      - text: By Kannith Suppliers
+                    - generic [ref=e1807]:
+                      - generic [ref=e1808]:
+                        - heading "Kannith Suppliers" [level=4] [ref=e1809]:
+                          - generic [ref=e1811]: Kannith Suppliers
+                        - generic [ref=e1812]:
+                          - paragraph [ref=e1813]: "Location : Chennai, Tamil Nadu"
+                          - paragraph [ref=e1814]: "About : Established in the year 2007 and an ISO Certified Company, Kannith, is one of the reputed suppliers & wholesalers of steel products. They are a renowned manufacturer, supplier, wholesaler and trader, engaged in the business of steel products. Their product range includes M.S. Channels, M.S. Angles, M.S. Rounds Bars, TMT Bar, H. R. Sheets And C. R. Sheets."
+                      - generic [ref=e1815]:
+                        - link "> View Details" [ref=e1816] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4006
+                        - link "> Contact Info" [ref=e1817] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e1818]:
+                    - generic [ref=e1820]:
+                      - checkbox "By Samridhi Enterprises" [ref=e1821]
+                      - text: By Samridhi Enterprises
+                    - generic [ref=e1823]:
+                      - generic [ref=e1824]:
+                        - heading "Samridhi Enterprises" [level=4] [ref=e1825]:
+                          - generic [ref=e1827]: Samridhi Enterprises
+                        - generic [ref=e1828]:
+                          - paragraph [ref=e1829]: "Location : New Delhi, Delhi"
+                          - paragraph [ref=e1830]: "About : Samridhi Enterprises authorised dealer of Tata tiscon tmt bars."
+                      - generic [ref=e1831]:
+                        - link "> View Details" [ref=e1832] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4045
+                        - link "> Contact Info" [ref=e1833] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e1834]:
+                    - generic [ref=e1836]:
+                      - checkbox "By Trimurti Engimetal & Steel Works Pvt Ltd" [ref=e1837]
+                      - text: By Trimurti Engimetal & Steel Works Pvt Ltd
+                    - generic [ref=e1839]:
+                      - generic [ref=e1840]:
+                        - heading "Trimurti Engimetal & Steel Works Pvt Ltd" [level=4] [ref=e1841]:
+                          - generic [ref=e1843]: Trimurti Engimetal & Steel Works Pvt Ltd
+                        - generic [ref=e1844]:
+                          - paragraph [ref=e1845]: "Location : Pune, Maharashtra"
+                          - paragraph [ref=e1846]: "About : Established in 2004,Trimurti Engimetal & Steel Works Pvt Ltd (TEPL) is a leading company in the steel industry, specializing in the distribution of Galvalume and Galvanized Colour Coated Steel Sheets."
+                      - generic [ref=e1847]:
+                        - link "> View Details" [ref=e1848] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3981
+                        - link "> Contact Info" [ref=e1849] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e1850]:
+                    - generic [ref=e1852]:
+                      - checkbox "By Rohit Tubes & Fittings" [ref=e1853]
+                      - text: By Rohit Tubes & Fittings
+                    - generic [ref=e1855]:
+                      - generic [ref=e1856]:
+                        - heading "Rohit Tubes & Fittings" [level=4] [ref=e1857]:
+                          - generic [ref=e1859]: Rohit Tubes & Fittings
+                        - generic [ref=e1860]:
+                          - paragraph [ref=e1861]: "Location : Mumbai, Maharashtra"
+                          - paragraph [ref=e1862]: "About : Rohit Tubes & Fittings is a manufacturer of stainless steel pipes and fittings."
+                          - paragraph [ref=e1863]: "Website : www.rohittubes.com"
+                      - generic [ref=e1864]:
+                        - link "> View Details" [ref=e1865] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=14896
+                        - link "> Contact Info" [ref=e1866] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e1867]:
+                    - generic [ref=e1869]:
+                      - checkbox "By SARASWATI BHANDAR" [ref=e1870]
+                      - text: By SARASWATI BHANDAR
+                    - generic [ref=e1872]:
+                      - generic [ref=e1873]:
+                        - heading "SARASWATI BHANDAR" [level=4] [ref=e1874]:
+                          - generic [ref=e1876]: SARASWATI BHANDAR
+                        - generic [ref=e1877]:
+                          - paragraph [ref=e1878]: "Location : Odisha"
+                          - paragraph [ref=e1879]: "About : Saraswati Bhandar is a dealer ,stockist ,trader. They operates in various locations across Odisha."
+                      - generic [ref=e1880]:
+                        - link "> View Details" [ref=e1881] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3794
+                        - link "> Contact Info" [ref=e1882] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e1883]:
+                    - generic [ref=e1885]:
+                      - checkbox "By Diamond Flanges & Fittings Pvt. Ltd. (KOLKATA)" [ref=e1886]
+                      - text: By Diamond Flanges & Fittings Pvt. Ltd. (KOLKATA)
+                    - generic [ref=e1888]:
+                      - generic [ref=e1889]:
+                        - heading "Diamond Flanges & Fittings Pvt. Ltd. (KOLKATA)" [level=4] [ref=e1890]:
+                          - generic [ref=e1892]: Diamond Flanges & Fittings Pvt. Ltd. (KOLKATA)
+                        - generic [ref=e1893]:
+                          - paragraph [ref=e1894]: "Location : Kolkata, West Bengal"
+                          - paragraph [ref=e1895]: "About : Diamond Flanges & Fittings Pvt. Limited specialize in manufacturing pipe line flanges and fittings."
+                      - generic [ref=e1896]:
+                        - link "> View Details" [ref=e1897] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=7410
+                        - link "> Contact Info" [ref=e1898] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e1899]:
+                    - generic [ref=e1901]:
+                      - checkbox "By Manibhadra Industries" [ref=e1902]
+                      - text: By Manibhadra Industries
+                    - generic [ref=e1904]:
+                      - generic [ref=e1905]:
+                        - heading "Manibhadra Industries" [level=4] [ref=e1906]:
+                          - generic [ref=e1908]: Manibhadra Industries
+                        - generic [ref=e1909]:
+                          - paragraph [ref=e1910]: "Location : Mumbai, Maharashtra"
+                          - paragraph [ref=e1911]: "About : Manibhadra Industries is one of the leading Manufacturers, Exporter & Supplier of Stainless Steel, Carbon Steel, Alloy Steel, Copper, Brass, Lead, Aluminium, Monel, Inconel and etc."
+                      - generic [ref=e1912]:
+                        - link "> View Details" [ref=e1913] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3799
+                        - link "> Contact Info" [ref=e1914] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e1915]:
+                    - generic [ref=e1917]:
+                      - checkbox "By LAXMI SAROJINI BUSINESS PVT LTD" [ref=e1918]
+                      - text: By LAXMI SAROJINI BUSINESS PVT LTD
+                    - generic [ref=e1920]:
+                      - generic [ref=e1921]:
+                        - heading "LAXMI SAROJINI BUSINESS PVT LTD" [level=4] [ref=e1922]:
+                          - generic [ref=e1924]: LAXMI SAROJINI BUSINESS PVT LTD
+                        - generic [ref=e1925]:
+                          - paragraph [ref=e1926]: "Location : Dharamsala, Odisha"
+                          - paragraph [ref=e1927]: "About : Laxmi Sarojini Business Pvt Ltd, dealer in Odisha. They are a leading TMT Bar and integrated steel manufacturer."
+                      - generic [ref=e1928]:
+                        - link "> View Details" [ref=e1929] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3805
+                        - link "> Contact Info" [ref=e1930] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e1931]:
+                    - generic [ref=e1933]:
+                      - checkbox "By PRAMILA ENTERPRISES" [ref=e1934]
+                      - text: By PRAMILA ENTERPRISES
+                    - generic [ref=e1936]:
+                      - generic [ref=e1937]:
+                        - heading "PRAMILA ENTERPRISES" [level=4] [ref=e1938]:
+                          - generic [ref=e1940]: PRAMILA ENTERPRISES
+                        - generic [ref=e1941]:
+                          - paragraph [ref=e1942]: "Location : Bhadrak, Odisha"
+                          - paragraph [ref=e1943]: "About : Pramila Enterprises was involved in the non-metallic mineral mining and quarrying industry."
+                      - generic [ref=e1944]:
+                        - link "> View Details" [ref=e1945] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3871
+                        - link "> Contact Info" [ref=e1946] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e1947]:
+                    - generic [ref=e1949]:
+                      - checkbox "By THE CONSTRUCTION STORE" [ref=e1950]
+                      - text: By THE CONSTRUCTION STORE
+                    - generic [ref=e1952]:
+                      - generic [ref=e1953]:
+                        - heading "THE CONSTRUCTION STORE" [level=4] [ref=e1954]:
+                          - generic [ref=e1956]: THE CONSTRUCTION STORE
+                        - generic [ref=e1957]:
+                          - paragraph [ref=e1958]: "Location : Udaipur, Rajasthan"
+                          - paragraph [ref=e1959]: "About : The Construction Store are involved in the utility system construction and heavy and civil engineering construction sectors ."
+                      - generic [ref=e1960]:
+                        - link "> View Details" [ref=e1961] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3838
+                        - link "> Contact Info" [ref=e1962] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e1963]:
+                    - generic [ref=e1965]:
+                      - checkbox "By Prime Tube Impex (MUMBAI)" [ref=e1966]
+                      - text: By Prime Tube Impex (MUMBAI)
+                    - generic [ref=e1968]:
+                      - generic [ref=e1969]:
+                        - heading "Prime Tube Impex (MUMBAI)" [level=4] [ref=e1970]:
+                          - generic [ref=e1972]: Prime Tube Impex (MUMBAI)
+                        - generic [ref=e1973]:
+                          - paragraph [ref=e1974]: "Location : Mumbai, Maharashtra"
+                          - paragraph [ref=e1975]: "About : Prime Tube Impex, ISO 9001:2015 certified, is a leading Mumbai-based manufacturer and exporter of seamless and welded pipes, tubes, fittings, and flanges, serving global oil, gas, power, and engineering industries."
+                          - paragraph [ref=e1976]: "Website : www.primetubeimpex.com"
+                      - generic [ref=e1977]:
+                        - link "> View Details" [ref=e1978] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=14110
+                        - link "> Contact Info" [ref=e1979] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e1980]:
+                    - generic [ref=e1982]:
+                      - checkbox "By HITESH STEEL SYNDICATE INDIA PRIVATE LIMITED" [ref=e1983]
+                      - text: By HITESH STEEL SYNDICATE INDIA PRIVATE LIMITED
+                    - generic [ref=e1985]:
+                      - generic [ref=e1986]:
+                        - heading "HITESH STEEL SYNDICATE INDIA PRIVATE LIMITED" [level=4] [ref=e1987]:
+                          - generic [ref=e1989]: HITESH STEEL SYNDICATE INDIA PRIVATE LIMITED
+                        - generic [ref=e1990]:
+                          - paragraph [ref=e1991]: "Location : Mumbai, Maharashtra"
+                          - paragraph [ref=e1992]: "About : Hitesh Steel Syndicate (India) Private Limited company specializes in TMT bars, angles, beams, and channels."
+                      - generic [ref=e1993]:
+                        - link "> View Details" [ref=e1994] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3776
+                        - link "> Contact Info" [ref=e1995] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e1996]:
+                    - generic [ref=e1998]:
+                      - checkbox "By Rajasthan Ispat Udyog" [ref=e1999]
+                      - text: By Rajasthan Ispat Udyog
+                    - generic [ref=e2001]:
+                      - generic [ref=e2002]:
+                        - heading "Rajasthan Ispat Udyog" [level=4] [ref=e2003]:
+                          - generic [ref=e2005]: Rajasthan Ispat Udyog
+                        - generic [ref=e2006]:
+                          - paragraph [ref=e2007]: "Location : Kota, Rajasthan"
+                          - paragraph [ref=e2008]: "About : Rajasthan Ispat Udyog is a leading trading and distribution house in various Iron, mild steel and special steel products."
+                      - generic [ref=e2009]:
+                        - link "> View Details" [ref=e2010] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3828
+                        - link "> Contact Info" [ref=e2011] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e2012]:
+                    - generic [ref=e2014]:
+                      - checkbox "By SWIT Comprehensive Engineering Solutions (CP OF MD Drucklufttechnik GmbH & Co. KG)" [ref=e2015]
+                      - text: By SWIT Comprehensive Engineering Solutions (CP OF MD Drucklufttechnik GmbH & Co. KG)
+                    - generic [ref=e2017]:
+                      - generic [ref=e2018]:
+                        - heading "SWIT Comprehensive Engineering Solutions (CP OF MD Drucklufttechnik GmbH & Co. KG)" [level=4] [ref=e2019]:
+                          - generic [ref=e2021]: SWIT Comprehensive Engineering Solutions (CP OF MD Drucklufttechnik GmbH & Co. KG)
+                        - generic [ref=e2022]:
+                          - paragraph [ref=e2023]: "Location : Bengaluru, Karnataka"
+                          - paragraph [ref=e2024]: "About : SWIT is a single stop supplier of high quality tools, tool drives and solution provider for industrial manufacturing."
+                      - generic [ref=e2025]:
+                        - link "> View Details" [ref=e2026] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=5245
+                        - link "> Contact Info" [ref=e2027] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e2028]:
+                    - generic [ref=e2030]:
+                      - checkbox "By LUPIN STEELS INC" [ref=e2031]
+                      - text: By LUPIN STEELS INC
+                    - generic [ref=e2033]:
+                      - generic [ref=e2034]:
+                        - heading "LUPIN STEELS INC" [level=4] [ref=e2035]:
+                          - generic [ref=e2037]: LUPIN STEELS INC
+                        - generic [ref=e2038]:
+                          - paragraph [ref=e2039]: "Location : Mumbai, Maharashtra"
+                          - paragraph [ref=e2040]: "About : They are fastest growing International Suppliers & Exporters of Industrial Raw material to world renowned companies in India & abroad, providing them with world class quality material and service."
+                      - generic [ref=e2041]:
+                        - link "> View Details" [ref=e2042] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3611
+                        - link "> Contact Info" [ref=e2043] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e2044]:
+                    - generic [ref=e2046]:
+                      - checkbox "By Kaushal Filling Centre" [ref=e2047]
+                      - text: By Kaushal Filling Centre
+                    - generic [ref=e2049]:
+                      - generic [ref=e2050]:
+                        - heading "Kaushal Filling Centre" [level=4] [ref=e2051]:
+                          - generic [ref=e2053]: Kaushal Filling Centre
+                        - generic [ref=e2054]:
+                          - paragraph [ref=e2055]: "Location : Etawah, Uttar Pradesh"
+                          - paragraph [ref=e2056]: "About : Kaushal Filling Centre, Dealer of IndianOil, that operates in the entire hydrocarbon value chain."
+                      - generic [ref=e2057]:
+                        - link "> View Details" [ref=e2058] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3671
+                        - link "> Contact Info" [ref=e2059] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e2060]:
+                    - generic [ref=e2062]:
+                      - checkbox "By Utkarsh Steel Corporation" [ref=e2063]
+                      - text: By Utkarsh Steel Corporation
+                    - generic [ref=e2065]:
+                      - generic [ref=e2066]:
+                        - heading "Utkarsh Steel Corporation" [level=4] [ref=e2067]:
+                          - generic [ref=e2069]: Utkarsh Steel Corporation
+                        - generic [ref=e2070]:
+                          - paragraph [ref=e2071]: "Location : Mumbai, Maharashtra"
+                          - paragraph [ref=e2072]: "About : Established in 1985,Company has built a strong reputation as an importer, stockist, and distributor of carbon steel."
+                      - generic [ref=e2073]:
+                        - link "> View Details" [ref=e2074] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3837
+                        - link "> Contact Info" [ref=e2075] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e2076]:
+                    - generic [ref=e2078]:
+                      - checkbox "By Srii Sakthi Traders" [ref=e2079]
+                      - text: By Srii Sakthi Traders
+                    - generic [ref=e2081]:
+                      - generic [ref=e2082]:
+                        - heading "Srii Sakthi Traders" [level=4] [ref=e2083]:
+                          - generic [ref=e2085]: Srii Sakthi Traders
+                        - generic [ref=e2086]:
+                          - paragraph [ref=e2087]: "Location : Madurai, Tamil Nadu"
+                          - paragraph [ref=e2088]: "About : Srii Sakthi Traders is a reliable supplier of cement, TMT bars, and building materials in Madurai."
+                      - generic [ref=e2089]:
+                        - link "> View Details" [ref=e2090] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4090
+                        - link "> Contact Info" [ref=e2091] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e2092]:
+                    - generic [ref=e2094]:
+                      - checkbox "By Harsh Iron LLP" [ref=e2095]
+                      - text: By Harsh Iron LLP
+                    - generic [ref=e2097]:
+                      - generic [ref=e2098]:
+                        - heading "Harsh Iron LLP" [level=4] [ref=e2099]:
+                          - generic [ref=e2101]: Harsh Iron LLP
+                        - generic [ref=e2102]:
+                          - paragraph [ref=e2103]: "Location : Hyderabad, Telangana"
+                          - paragraph [ref=e2104]: "About : Harsh Iron LLP is a wholesaler and distributor based in Balanagar, Hyderabad. They specialize in a variety of steel products, including TMT rebars, MS plates, GC sheets, HR coils, CR sheets, MS railings, wire rods, and MS round bars. Established in 2016 ."
+                      - generic [ref=e2105]:
+                        - link "> View Details" [ref=e2106] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4000
+                        - link "> Contact Info" [ref=e2107] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e2108]:
+                    - generic [ref=e2110]:
+                      - checkbox "By MP TRADERS" [ref=e2111]
+                      - text: By MP TRADERS
+                    - generic [ref=e2113]:
+                      - generic [ref=e2114]:
+                        - heading "MP TRADERS" [level=4] [ref=e2115]:
+                          - generic [ref=e2117]: MP TRADERS
+                        - generic [ref=e2118]:
+                          - paragraph [ref=e2119]: "Location : Muvattupuzha, Kerala"
+                          - paragraph [ref=e2120]: "About : MP TRADERS Wholesale and retail business of TMT steel bars, cement, steel doors and windows, and construction chemicals."
+                      - generic [ref=e2121]:
+                        - link "> View Details" [ref=e2122] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4308
+                        - link "> Contact Info" [ref=e2123] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e2124]:
+                    - generic [ref=e2126]:
+                      - checkbox "By Kavita Enterprise" [ref=e2127]
+                      - text: By Kavita Enterprise
+                    - generic [ref=e2129]:
+                      - generic [ref=e2130]:
+                        - heading "Kavita Enterprise" [level=4] [ref=e2131]:
+                          - generic [ref=e2133]: Kavita Enterprise
+                        - generic [ref=e2134]:
+                          - paragraph [ref=e2135]: "Location : Mumbai, Maharashtra"
+                          - paragraph [ref=e2136]: "About : Kavita Enterprise was established in the year 1995.Kavita Enterprise is one of the leading integrated steel dealers and the largest private sector dealer of Galvanised Coils, Galvanised Sheet, Galvanised Corrugated Sheets, Hot Rolled Coils, H.R. Plate & Structural Steels in India."
+                      - generic [ref=e2137]:
+                        - link "> View Details" [ref=e2138] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3784
+                        - link "> Contact Info" [ref=e2139] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e2140]:
+                    - generic [ref=e2142]:
+                      - checkbox "By Fasteners Association of India (FAI)" [ref=e2143]
+                      - text: By Fasteners Association of India (FAI)
+                    - generic [ref=e2145]:
+                      - generic [ref=e2146]:
+                        - heading "Fasteners Association of India (FAI)" [level=4] [ref=e2147]:
+                          - generic [ref=e2149]: Fasteners Association of India (FAI)
+                        - generic [ref=e2150]:
+                          - paragraph [ref=e2151]: "Location : Mumbai, Maharashtra"
+                          - paragraph [ref=e2152]: "About : Fasteners Association of India (FAI) established was 2017, is a networking platform supporting India's fastener industry growth, collaboration, and business development"
+                      - generic [ref=e2153]:
+                        - link "> View Details" [ref=e2154] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=8794
+                        - link "> Contact Info" [ref=e2155] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e2156]:
+                    - generic [ref=e2158]:
+                      - checkbox "By DEEPAK ENTERPRISE (AHMEDABAD)" [ref=e2159]
+                      - text: By DEEPAK ENTERPRISE (AHMEDABAD)
+                    - generic [ref=e2161]:
+                      - generic [ref=e2162]:
+                        - heading "DEEPAK ENTERPRISE (AHMEDABAD)" [level=4] [ref=e2163]:
+                          - generic [ref=e2165]: DEEPAK ENTERPRISE (AHMEDABAD)
+                        - generic [ref=e2166]:
+                          - paragraph [ref=e2167]: "Location : Ahmedabad, Gujarat"
+                          - paragraph [ref=e2168]: "About : DEEPAK ENTERPRISE (AHMEDABAD) is a dealer of Lakshya Powertech Limited."
+                      - generic [ref=e2169]:
+                        - link "> View Details" [ref=e2170] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=12028
+                        - link "> Contact Info" [ref=e2171] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e2172]:
+                    - generic [ref=e2174]:
+                      - checkbox "By Power Team India Ltd" [ref=e2175]
+                      - text: By Power Team India Ltd
+                    - generic [ref=e2177]:
+                      - generic [ref=e2178]:
+                        - heading "Power Team India Ltd" [level=4] [ref=e2179]:
+                          - generic [ref=e2181]: Power Team India Ltd
+                        - generic [ref=e2182]:
+                          - paragraph [ref=e2183]: "Location : Mumbai, Maharashtra"
+                          - paragraph [ref=e2184]: "About : Power Team India Limited specializes in manufacturing industrial equipment, power tools, and material handling solutions. They focus on innovation, reliability, and serve diverse industries across India."
+                      - generic [ref=e2185]:
+                        - link "> View Details" [ref=e2186] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=5755
+                        - link "> Contact Info" [ref=e2187] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e2188]:
+                    - generic [ref=e2190]:
+                      - checkbox "By J. K. ENTERPRISE, KOLKATA" [ref=e2191]
+                      - text: By J. K. ENTERPRISE, KOLKATA
+                    - generic [ref=e2193]:
+                      - generic [ref=e2194]:
+                        - heading "J. K. ENTERPRISE, KOLKATA" [level=4] [ref=e2195]:
+                          - generic [ref=e2197]: J. K. ENTERPRISE, KOLKATA
+                        - generic [ref=e2198]:
+                          - paragraph [ref=e2199]: "Location : Kolkata, West Bengal"
+                          - paragraph [ref=e2200]: "About : J. K. ENTERPRISE is fully equipped fabrication shop having skilled experts, produces a wide range of fabricated items / components comprising of Mild Steel / Carbon Steel and specially of Stainless Steel according to the drawings and specifications of valued customers."
+                      - generic [ref=e2201]:
+                        - link "> View Details" [ref=e2202] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3046
+                        - link "> Contact Info" [ref=e2203] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e2204]:
+                    - generic [ref=e2206]:
+                      - checkbox "By GOVARDHAN DAS P.A. ( CALCUTTA )" [ref=e2207]
+                      - text: By GOVARDHAN DAS P.A. ( CALCUTTA )
+                    - generic [ref=e2209]:
+                      - generic [ref=e2210]:
+                        - heading "GOVARDHAN DAS P.A. ( CALCUTTA )" [level=4] [ref=e2211]:
+                          - generic [ref=e2213]: GOVARDHAN DAS P.A. ( CALCUTTA )
+                        - generic [ref=e2214]:
+                          - paragraph [ref=e2215]: "Location : Kolkata, West Bengal"
+                          - paragraph [ref=e2216]: "About : GOVARDHAN DAS P.A. ( CALCUTTA ) was founded in the year 1966 with a view to manufacture various types of Industrial Valves and Cocks. The company gradually expanded and catered for the manufacture of diversified Marine and Industrial valves and other products of marine application."
+                      - generic [ref=e2217]:
+                        - link "> View Details" [ref=e2218] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3325
+                        - link "> Contact Info" [ref=e2219] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e2220]:
+                    - generic [ref=e2222]:
+                      - checkbox "By SANDEEP ENTERPRISES" [ref=e2223]
+                      - text: By SANDEEP ENTERPRISES
+                    - generic [ref=e2225]:
+                      - generic [ref=e2226]:
+                        - heading "SANDEEP ENTERPRISES" [level=4] [ref=e2227]:
+                          - generic [ref=e2229]: SANDEEP ENTERPRISES
+                        - generic [ref=e2230]:
+                          - paragraph [ref=e2231]: "Location : Dumka, Jharkhand"
+                          - paragraph [ref=e2232]: "About : Sandeep Enterprises involved in different sectors, such as manufacturing and trading."
+                      - generic [ref=e2233]:
+                        - link "> View Details" [ref=e2234] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4057
+                        - link "> Contact Info" [ref=e2235] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e2236]:
+                    - generic [ref=e2238]:
+                      - checkbox "By POWERTORC BOLTING INTERGRITY SOLUTION" [ref=e2239]
+                      - text: By POWERTORC BOLTING INTERGRITY SOLUTION
+                    - generic [ref=e2241]:
+                      - generic [ref=e2242]:
+                        - heading "POWERTORC BOLTING INTERGRITY SOLUTION" [level=4] [ref=e2243]:
+                          - generic [ref=e2245]: POWERTORC BOLTING INTERGRITY SOLUTION
+                        - generic [ref=e2246]:
+                          - paragraph [ref=e2247]: "Location : Mumbai, Maharashtra"
+                          - paragraph [ref=e2248]: "About : Powertorc, based in Pune, India, specializes in manufacturing hydraulic and pneumatic torque wrenches, bolt tensioners, and related tools, offering innovative bolting solutions for industrial applications."
+                      - generic [ref=e2249]:
+                        - link "> View Details" [ref=e2250] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=5828
+                        - link "> Contact Info" [ref=e2251] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e2252]:
+                    - generic [ref=e2254]:
+                      - checkbox "By Rajasthan Steels" [ref=e2255]
+                      - text: By Rajasthan Steels
+                    - generic [ref=e2257]:
+                      - generic [ref=e2258]:
+                        - heading "Rajasthan Steels" [level=4] [ref=e2259]:
+                          - generic [ref=e2261]: Rajasthan Steels
+                        - generic [ref=e2262]:
+                          - paragraph [ref=e2263]: "Location : Jodhpur, Rajasthan"
+                          - paragraph [ref=e2264]: "About : Rajasthan steels is one of the leading supplier of top quality steel, having a wide range of products. They cater extensively to the whole of Rajasthan region."
+                      - generic [ref=e2265]:
+                        - link "> View Details" [ref=e2266] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3741
+                        - link "> Contact Info" [ref=e2267] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e2268]:
+                    - generic [ref=e2270]:
+                      - checkbox "By Jai Bharat Iron & Steel Co" [ref=e2271]
+                      - text: By Jai Bharat Iron & Steel Co
+                    - generic [ref=e2273]:
+                      - generic [ref=e2274]:
+                        - heading "Jai Bharat Iron & Steel Co" [level=4] [ref=e2275]:
+                          - generic [ref=e2277]: Jai Bharat Iron & Steel Co
+                        - generic [ref=e2278]:
+                          - paragraph [ref=e2279]: "Location : Bengaluru, Karnataka"
+                          - paragraph [ref=e2280]: "About : Jai Bharat Iron & Steel Co is located in Bangalore, Karnataka. This business is working in Wholesale of construction supplies."
+                      - generic [ref=e2281]:
+                        - link "> View Details" [ref=e2282] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3774
+                        - link "> Contact Info" [ref=e2283] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e2284]:
+                    - generic [ref=e2286]:
+                      - checkbox "By KRISHNA STEEL" [ref=e2287]
+                      - text: By KRISHNA STEEL
+                    - generic [ref=e2289]:
+                      - generic [ref=e2290]:
+                        - heading "KRISHNA STEEL" [level=4] [ref=e2291]:
+                          - generic [ref=e2293]: KRISHNA STEEL
+                        - generic [ref=e2294]:
+                          - paragraph [ref=e2295]: "Location : Kota, Rajasthan"
+                          - paragraph [ref=e2296]: "About : Krishna Steel is a company based in Kota, Rajasthan, specializing in decorative stainless steel solutions. They offer a range of products, including decorative profiles, custom steel solutions, interior elements, and architectural collaborations ."
+                      - generic [ref=e2297]:
+                        - link "> View Details" [ref=e2298] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3813
+                        - link "> Contact Info" [ref=e2299] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e2300]:
+                    - generic [ref=e2302]:
+                      - checkbox "By DEVANG STEELS" [ref=e2303]
+                      - text: By DEVANG STEELS
+                    - generic [ref=e2305]:
+                      - generic [ref=e2306]:
+                        - heading "DEVANG STEELS" [level=4] [ref=e2307]:
+                          - generic [ref=e2309]: DEVANG STEELS
+                        - generic [ref=e2310]:
+                          - paragraph [ref=e2311]: "Location : Ahmedabad, Gujarat"
+                          - paragraph [ref=e2312]: "About : DEVANG STEELS is a dealer of Lakshya Powertech Limited."
+                      - generic [ref=e2313]:
+                        - link "> View Details" [ref=e2314] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=10757
+                        - link "> Contact Info" [ref=e2315] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e2316]:
+                    - generic [ref=e2318]:
+                      - checkbox "By Disha Steels" [ref=e2319]
+                      - text: By Disha Steels
+                    - generic [ref=e2321]:
+                      - generic [ref=e2322]:
+                        - heading "Disha Steels" [level=4] [ref=e2323]:
+                          - generic [ref=e2325]: Disha Steels
+                        - generic [ref=e2326]:
+                          - paragraph [ref=e2327]: "Location : Secunderabad, Telangana"
+                          - paragraph [ref=e2328]: "About : Disha Steels is an ISO Certified® TMT distributor in Telangana.Their top-selling products include TMT Bars, Cement and Binding Wire."
+                      - generic [ref=e2329]:
+                        - link "> View Details" [ref=e2330] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3763
+                        - link "> Contact Info" [ref=e2331] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e2332]:
+                    - generic [ref=e2334]:
+                      - checkbox "By VINAYAK PROMOTERS" [ref=e2335]
+                      - text: By VINAYAK PROMOTERS
+                    - generic [ref=e2337]:
+                      - generic [ref=e2338]:
+                        - heading "VINAYAK PROMOTERS" [level=4] [ref=e2339]:
+                          - generic [ref=e2341]: VINAYAK PROMOTERS
+                        - generic [ref=e2342]:
+                          - paragraph [ref=e2343]: "Location : Kota, Rajasthan"
+                          - paragraph [ref=e2344]: "About : Vinayak Promoters in Kota, Rajasthan, is a partnership firm specializing in wholesale and retail distribution of SAIL TMT steel bars."
+                      - generic [ref=e2345]:
+                        - link "> View Details" [ref=e2346] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3845
+                        - link "> Contact Info" [ref=e2347] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e2348]:
+                    - generic [ref=e2350]:
+                      - checkbox "By HSM Steels Pvt Ltd" [ref=e2351]
+                      - text: By HSM Steels Pvt Ltd
+                    - generic [ref=e2353]:
+                      - generic [ref=e2354]:
+                        - heading "HSM Steels Pvt Ltd" [level=4] [ref=e2355]:
+                          - generic [ref=e2357]: HSM Steels Pvt Ltd
+                        - generic [ref=e2358]:
+                          - paragraph [ref=e2359]: "Location : Hyderabad, Telangana"
+                          - paragraph [ref=e2360]: "About : HSM Steels Pvt Ltd in Bala Nagar, Hyderabad is a top player in the category GI Sheet Dealers in Hyderabad. This well-known establishment acts as a one-stop destination servicing customers both locally and from other parts of Hyderabad."
+                      - generic [ref=e2361]:
+                        - link "> View Details" [ref=e2362] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4001
+                        - link "> Contact Info" [ref=e2363] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e2364]:
+                    - generic [ref=e2366]:
+                      - checkbox "By Mahalaxmi Traders" [ref=e2367]
+                      - text: By Mahalaxmi Traders
+                    - generic [ref=e2369]:
+                      - generic [ref=e2370]:
+                        - heading "Mahalaxmi Traders" [level=4] [ref=e2371]:
+                          - generic [ref=e2373]: Mahalaxmi Traders
+                        - generic [ref=e2374]:
+                          - paragraph [ref=e2375]: "Location : Kolkata, West Bengal"
+                          - paragraph [ref=e2376]: "About : Mahalaxmi Traders, established in 1998, is a trusted wholesaler of high-quality galvanized iron pipes and tubes, dedicated to customer satisfaction, transparency, and innovative solutions in the industry."
+                      - generic [ref=e2377]:
+                        - link "> View Details" [ref=e2378] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4025
+                        - link "> Contact Info" [ref=e2379] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e2380]:
+                    - generic [ref=e2382]:
+                      - checkbox "By TRIPLE RAJ RE-ROLLING STEEL PRODUCTS PVT.LTD" [ref=e2383]
+                      - text: By TRIPLE RAJ RE-ROLLING STEEL PRODUCTS PVT.LTD
+                    - generic [ref=e2385]:
+                      - generic [ref=e2386]:
+                        - heading "TRIPLE RAJ RE-ROLLING STEEL PRODUCTS PVT.LTD" [level=4] [ref=e2387]:
+                          - generic [ref=e2389]: TRIPLE RAJ RE-ROLLING STEEL PRODUCTS PVT.LTD
+                        - generic [ref=e2390]:
+                          - paragraph [ref=e2391]: "Location : Bhilwara, Rajasthan"
+                          - paragraph [ref=e2392]: "About : Triple Raj Re-Rolling Steel Products Private Limited, a trusted name in the steel industry, specializing in the distribution of high-quality MS (Mild Steel) and SS (Stainless Steel) products."
+                      - generic [ref=e2393]:
+                        - link "> View Details" [ref=e2394] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3841
+                        - link "> Contact Info" [ref=e2395] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e2396]:
+                    - generic [ref=e2398]:
+                      - checkbox "By Maheshwari Group" [ref=e2399]
+                      - text: By Maheshwari Group
+                    - generic [ref=e2401]:
+                      - generic [ref=e2402]:
+                        - heading "Maheshwari Group" [level=4] [ref=e2403]:
+                          - generic [ref=e2405]: Maheshwari Group
+                        - generic [ref=e2406]:
+                          - paragraph [ref=e2407]: "Location : Nashik, Maharashtra"
+                          - paragraph [ref=e2408]: "About : Established in the year 2007,Maheshwari Structures of Transmission Line Towers, Telecom Towers, Railway Electrification Structures, Windmill Structures, Substation Structures, PV Panel Mountings for Solar Power Projects, etc."
+                      - generic [ref=e2409]:
+                        - link "> View Details" [ref=e2410] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=2451
+                        - link "> Contact Info" [ref=e2411] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e2412]:
+                    - generic [ref=e2414]:
+                      - checkbox "By Shree Krishna Traders" [ref=e2415]
+                      - text: By Shree Krishna Traders
+                    - generic [ref=e2417]:
+                      - generic [ref=e2418]:
+                        - heading "Shree Krishna Traders" [level=4] [ref=e2419]:
+                          - generic [ref=e2421]: Shree Krishna Traders
+                        - generic [ref=e2422]:
+                          - paragraph [ref=e2423]: "Location : Bhubaneswar, Odisha"
+                          - paragraph [ref=e2424]: "About : Shree Krishna Traders has always been undertaking to bring a propos revolutionize in hardware fittings Industry of india."
+                      - generic [ref=e2425]:
+                        - link "> View Details" [ref=e2426] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3807
+                        - link "> Contact Info" [ref=e2427] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e2428]:
+                    - generic [ref=e2430]:
+                      - checkbox "By SHAH INDUSTRIAL & COMML. CORPORATION" [ref=e2431]
+                      - text: By SHAH INDUSTRIAL & COMML. CORPORATION
+                    - generic [ref=e2433]:
+                      - generic [ref=e2434]:
+                        - heading "SHAH INDUSTRIAL & COMML. CORPORATION" [level=4] [ref=e2435]:
+                          - generic [ref=e2437]: SHAH INDUSTRIAL & COMML. CORPORATION
+                        - generic [ref=e2438]:
+                          - paragraph [ref=e2439]: "Location : Mumbai, Maharashtra"
+                          - paragraph [ref=e2440]: "About : Shah International Industries is a force to reckon with in the field of Importing and exporting of all Ferrous & Non-ferrous metals/products, premium quality Seamless, Welded, Hollow & Forged Pipe, Fittings, & Flanges in Carbon Steel, Alloy Steel, Stainless Steel, Duplex Stainless Steel and Cupro Nickel and Low Temperature Services."
+                      - generic [ref=e2441]:
+                        - link "> View Details" [ref=e2442] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=304
+                        - link "> Contact Info" [ref=e2443] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e2444]:
+                    - generic [ref=e2446]:
+                      - checkbox "By Quantum Solutions Ltd." [ref=e2447]
+                      - text: By Quantum Solutions Ltd.
+                    - generic [ref=e2449]:
+                      - generic [ref=e2450]:
+                        - heading "Quantum Solutions Ltd." [level=4] [ref=e2451]:
+                          - generic [ref=e2453]: Quantum Solutions Ltd.
+                        - paragraph [ref=e2455]: No information available
+                      - generic [ref=e2456]:
+                        - link "> View Details" [ref=e2457] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=935
+                        - link "> Contact Info" [ref=e2458] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e2459]:
+                    - generic [ref=e2461]:
+                      - checkbox "By KG ISPAT & ALLOYS" [ref=e2462]
+                      - text: By KG ISPAT & ALLOYS
+                    - generic [ref=e2464]:
+                      - generic [ref=e2465]:
+                        - heading "KG ISPAT & ALLOYS" [level=4] [ref=e2466]:
+                          - generic [ref=e2468]: KG ISPAT & ALLOYS
+                        - generic [ref=e2469]:
+                          - paragraph [ref=e2470]: "Location : Jaipur, Rajasthan"
+                          - paragraph [ref=e2471]: "About : K G ISPAT & ALLOYS, established in 2015, is a leading Indian steel trading company specializing in structural steel erection, welding, and post-frame structures, known for quality, integrity, and customer satisfaction."
+                      - generic [ref=e2472]:
+                        - link "> View Details" [ref=e2473] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3690
+                        - link "> Contact Info" [ref=e2474] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e2475]:
+                    - generic [ref=e2477]:
+                      - checkbox "By METRO STEEL TRADER" [ref=e2478]
+                      - text: By METRO STEEL TRADER
+                    - generic [ref=e2480]:
+                      - generic [ref=e2481]:
+                        - heading "METRO STEEL TRADER" [level=4] [ref=e2482]:
+                          - generic [ref=e2484]: METRO STEEL TRADER
+                        - generic [ref=e2485]:
+                          - paragraph [ref=e2486]: "Location : Faridabad, Haryana"
+                          - paragraph [ref=e2487]: "About : Metro Steel Traders is a prominent manufacturer and supplier of high-quality construction materials."
+                      - generic [ref=e2488]:
+                        - link "> View Details" [ref=e2489] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4315
+                        - link "> Contact Info" [ref=e2490] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e2491]:
+                    - generic [ref=e2493]:
+                      - checkbox "By SANSUI STEELS PRIVATE LIMITED" [ref=e2494]
+                      - text: By SANSUI STEELS PRIVATE LIMITED
+                    - generic [ref=e2496]:
+                      - generic [ref=e2497]:
+                        - heading "SANSUI STEELS PRIVATE LIMITED" [level=4] [ref=e2498]:
+                          - generic [ref=e2500]: SANSUI STEELS PRIVATE LIMITED
+                        - generic [ref=e2501]:
+                          - paragraph [ref=e2502]: "Location : Mumbai, Maharashtra"
+                          - paragraph [ref=e2503]: "About : Sansui Steels Private Limited is a well-established company in the metals and minerals industry.They specializes in the manufacturing and trading of steel and iron items, as well as other metal hardware."
+                      - generic [ref=e2504]:
+                        - link "> View Details" [ref=e2505] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3811
+                        - link "> Contact Info" [ref=e2506] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e2507]:
+                    - generic [ref=e2509]:
+                      - checkbox "By SHAKTI FORGE INDUSTRIES PVT LTD" [ref=e2510]
+                      - text: By SHAKTI FORGE INDUSTRIES PVT LTD
+                    - generic [ref=e2512]:
+                      - generic [ref=e2513]:
+                        - heading "SHAKTI FORGE INDUSTRIES PVT LTD" [level=4] [ref=e2514]:
+                          - generic [ref=e2516]: SHAKTI FORGE INDUSTRIES PVT LTD
+                        - generic [ref=e2517]:
+                          - paragraph [ref=e2518]: "Location : Rajkot, Gujarat"
+                          - paragraph [ref=e2519]: "About : Shakti Forge Industries Private Limited is an unlisted private company incorporated on 2015. They specializes in manufacturing and supplying a superior quality range of forged and pipe fittings."
+                          - listitem [ref=e2520]: "Quote Recevied : 1"
+                      - generic [ref=e2521]:
+                        - link "> View Details" [ref=e2522] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=278
+                        - link "> Contact Info" [ref=e2523] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e2524]:
+                    - generic [ref=e2526]:
+                      - checkbox "By Shree Hanuman Steels" [ref=e2527]
+                      - text: By Shree Hanuman Steels
+                    - generic [ref=e2529]:
+                      - generic [ref=e2530]:
+                        - heading "Shree Hanuman Steels" [level=4] [ref=e2531]:
+                          - generic [ref=e2533]: Shree Hanuman Steels
+                        - generic [ref=e2534]:
+                          - paragraph [ref=e2535]: "Location : Jodhpur, Rajasthan"
+                          - paragraph [ref=e2536]: "About : Shree Hanuman Steels provides wholesale of construction materials, hardware, plumbing, and heating equipment and supplies. They are also involved in the manufacture of basic iron and steel."
+                      - generic [ref=e2537]:
+                        - link "> View Details" [ref=e2538] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3780
+                        - link "> Contact Info" [ref=e2539] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e2540]:
+                    - generic [ref=e2542]:
+                      - checkbox "By JIANGYIN ZHONGNAN HEAVY INDUSTRIES CO. LTD" [ref=e2543]
+                      - text: By JIANGYIN ZHONGNAN HEAVY INDUSTRIES CO. LTD
+                    - generic [ref=e2545]:
+                      - generic [ref=e2546]:
+                        - heading "JIANGYIN ZHONGNAN HEAVY INDUSTRIES CO. LTD" [level=4] [ref=e2547]:
+                          - generic [ref=e2549]: JIANGYIN ZHONGNAN HEAVY INDUSTRIES CO. LTD
+                        - paragraph [ref=e2551]: "About : Jiangyin Zhongnan Heavy Industries Co., Ltd. is a wholly-owned subsidiary of Zhongnan Red Culture Group Co., LTD. The company's main products are: various materials of welding, forged series pipe fittings, flanges and extension products and tower, reaction, heat transfer, tank pressure vessel products since 2003."
+                      - generic [ref=e2552]:
+                        - link "> View Details" [ref=e2553] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=1433
+                        - link "> Contact Info" [ref=e2554] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e2555]:
+                    - generic [ref=e2557]:
+                      - checkbox "By SHYAM STEEL INDUSTRIES LIMITED" [ref=e2558]
+                      - text: By SHYAM STEEL INDUSTRIES LIMITED
+                    - generic [ref=e2560]:
+                      - generic [ref=e2561]:
+                        - heading "SHYAM STEEL INDUSTRIES LIMITED" [level=4] [ref=e2562]:
+                          - generic [ref=e2564]: SHYAM STEEL INDUSTRIES LIMITED
+                        - generic [ref=e2565]:
+                          - paragraph [ref=e2566]: "Location : Kolkata, West Bengal"
+                          - paragraph [ref=e2567]: "About : Shyam Steel has established itself as one of the leading TMT Bar manufacturers in the country."
+                      - generic [ref=e2568]:
+                        - link "> View Details" [ref=e2569] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=211
+                        - link "> Contact Info" [ref=e2570] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e2571]:
+                    - generic [ref=e2573]:
+                      - checkbox "By Parco Engineers (M) Pvt Ltd, MUMBAI" [ref=e2574]
+                      - text: By Parco Engineers (M) Pvt Ltd, MUMBAI
+                    - generic [ref=e2576]:
+                      - generic [ref=e2577]:
+                        - heading "Parco Engineers (M) Pvt Ltd, MUMBAI" [level=4] [ref=e2578]:
+                          - generic [ref=e2580]: Parco Engineers (M) Pvt Ltd, MUMBAI
+                        - generic [ref=e2581]:
+                          - paragraph [ref=e2582]: "Location : Mumbai, Maharashtra"
+                          - paragraph [ref=e2583]: "About : Parco Engineers (M) Pvt Ltd, established in 1999, is a leading manufacturer, retailer, wholesaler, and trader of galvanized products and solar structures."
+                          - paragraph [ref=e2584]: "Website : www.parcoengineers.com"
+                      - generic [ref=e2585]:
+                        - link "> View Details" [ref=e2586] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3796
+                        - link "> Contact Info" [ref=e2587] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e2588]:
+                    - generic [ref=e2590]:
+                      - checkbox "By Bharat Steel House" [ref=e2591]
+                      - text: By Bharat Steel House
+                    - generic [ref=e2593]:
+                      - generic [ref=e2594]:
+                        - heading "Bharat Steel House" [level=4] [ref=e2595]:
+                          - generic [ref=e2597]: Bharat Steel House
+                        - generic [ref=e2598]:
+                          - paragraph [ref=e2599]: "Location : Vapi, Gujarat"
+                          - paragraph [ref=e2600]: "About : Bharat Steel House is one of the prominent stockiest and supplier for Iron and Sheets products… we are offering the iron and steel products different shape, size, dimensions and specifications."
+                      - generic [ref=e2601]:
+                        - link "> View Details" [ref=e2602] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3932
+                        - link "> Contact Info" [ref=e2603] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e2604]:
+                    - generic [ref=e2606]:
+                      - checkbox "By P.S Jain Steel Mart" [ref=e2607]
+                      - text: By P.S Jain Steel Mart
+                    - generic [ref=e2609]:
+                      - generic [ref=e2610]:
+                        - heading "P.S Jain Steel Mart" [level=4] [ref=e2611]:
+                          - generic [ref=e2613]: P.S Jain Steel Mart
+                        - generic [ref=e2614]:
+                          - paragraph [ref=e2615]: "Location : Agra, Uttar Pradesh"
+                          - paragraph [ref=e2616]: "About : P.S. Jain Steel Mart is a well-established wholesale trading company based in Agra, Uttar Pradesh, India. They specialize in the distribution of various steel products. Their product range includes: TMT Bars, Stainless Steel Sheets."
+                      - generic [ref=e2617]:
+                        - link "> View Details" [ref=e2618] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3852
+                        - link "> Contact Info" [ref=e2619] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e2620]:
+                    - generic [ref=e2622]:
+                      - checkbox "By Test SPOC location" [ref=e2623]
+                      - text: By Test SPOC location
+                    - generic [ref=e2625]:
+                      - generic [ref=e2626]:
+                        - heading "Test SPOC location" [level=4] [ref=e2627]:
+                          - generic [ref=e2629]: Test SPOC location
+                        - paragraph [ref=e2631]: No information available
+                      - generic [ref=e2632]:
+                        - link "> View Details" [ref=e2633] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=16177
+                        - link "> Contact Info" [ref=e2634] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e2635]:
+                    - generic [ref=e2637]:
+                      - checkbox "By Bhavin Steel" [ref=e2638]
+                      - text: By Bhavin Steel
+                    - generic [ref=e2640]:
+                      - generic [ref=e2641]:
+                        - heading "Bhavin Steel" [level=4] [ref=e2642]:
+                          - generic [ref=e2644]: Bhavin Steel
+                        - generic [ref=e2645]:
+                          - paragraph [ref=e2646]: "Location : Mumbai, Maharashtra"
+                          - paragraph [ref=e2647]: "About : Bhavin Steel Private Limited, established in 1995,They specialize in a variety of steel products, including Rinl Vizag TMT Bars, SAIL TMT Steel Bars, AAC Blocks, and Cement."
+                      - generic [ref=e2648]:
+                        - link "> View Details" [ref=e2649] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3740
+                        - link "> Contact Info" [ref=e2650] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e2651]:
+                    - generic [ref=e2653]:
+                      - checkbox "By MAHESH INDUSTRIES" [ref=e2654]
+                      - text: By MAHESH INDUSTRIES
+                    - generic [ref=e2656]:
+                      - generic [ref=e2657]:
+                        - heading "MAHESH INDUSTRIES" [level=4] [ref=e2658]:
+                          - generic [ref=e2660]: MAHESH INDUSTRIES
+                        - generic [ref=e2661]:
+                          - paragraph [ref=e2662]: "Location : Navi Mumbai, Maharashtra"
+                          - paragraph [ref=e2663]: "About : Mahesh Industries is a Partnership Firm, incorporated in 1955 is one of India's landing an ISO 9001-2015 certified & IBR approved Manufacturer for all types of Plate & Forged flanges."
+                      - generic [ref=e2664]:
+                        - link "> View Details" [ref=e2665] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3473
+                        - link "> Contact Info" [ref=e2666] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e2667]:
+                    - generic [ref=e2669]:
+                      - checkbox "By Mahaveer Building Material Company" [ref=e2670]
+                      - text: By Mahaveer Building Material Company
+                    - generic [ref=e2672]:
+                      - generic [ref=e2673]:
+                        - heading "Mahaveer Building Material Company" [level=4] [ref=e2674]:
+                          - generic [ref=e2676]: Mahaveer Building Material Company
+                        - generic [ref=e2677]:
+                          - paragraph [ref=e2678]: "Location : Pune, Maharashtra"
+                          - paragraph [ref=e2679]: "About : Mahaveer Building Material Company is pride themselves on quality and customer satisfaction, offering a wide range of products including TMT bars, structural steel, binding wires, cables, and roofing sheets."
+                      - generic [ref=e2680]:
+                        - link "> View Details" [ref=e2681] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3947
+                        - link "> Contact Info" [ref=e2682] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e2683]:
+                    - generic [ref=e2685]:
+                      - checkbox "By MODERN PLYWOOD EMPORIUM" [ref=e2686]
+                      - text: By MODERN PLYWOOD EMPORIUM
+                    - generic [ref=e2688]:
+                      - generic [ref=e2689]:
+                        - heading "MODERN PLYWOOD EMPORIUM" [level=4] [ref=e2690]:
+                          - generic [ref=e2692]: MODERN PLYWOOD EMPORIUM
+                        - generic [ref=e2693]:
+                          - paragraph [ref=e2694]: "Location : Jagraon, Punjab"
+                          - paragraph [ref=e2695]: "About : Modern Plywood Emporium is a well-known business based in Jagraon, Punjab, India. They specialize in the wholesale and retail distribution of plywood and related products."
+                      - generic [ref=e2696]:
+                        - link "> View Details" [ref=e2697] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4231
+                        - link "> Contact Info" [ref=e2698] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e2699]:
+                    - generic [ref=e2701]:
+                      - checkbox "By VIJAY TRADING CO." [ref=e2702]
+                      - text: By VIJAY TRADING CO.
+                    - generic [ref=e2704]:
+                      - generic [ref=e2705]:
+                        - heading "VIJAY TRADING CO." [level=4] [ref=e2706]:
+                          - generic [ref=e2708]: VIJAY TRADING CO.
+                        - generic [ref=e2709]:
+                          - paragraph [ref=e2710]: "Location : Bareilly, Uttar Pradesh"
+                          - paragraph [ref=e2711]: "About : VIJAY TRADING CO. is a dealer of Crompton."
+                      - generic [ref=e2712]:
+                        - link "> View Details" [ref=e2713] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=16009
+                        - link "> Contact Info" [ref=e2714] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e2715]:
+                    - generic [ref=e2717]:
+                      - checkbox "By Anil Metals Private Limited ( DISTRIBUTOR OF ALLEIMA )" [ref=e2718]
+                      - text: By Anil Metals Private Limited ( DISTRIBUTOR OF ALLEIMA )
+                    - generic [ref=e2720]:
+                      - generic [ref=e2721]:
+                        - heading "Anil Metals Private Limited ( DISTRIBUTOR OF ALLEIMA )" [level=4] [ref=e2722]:
+                          - generic [ref=e2724]: Anil Metals Private Limited ( DISTRIBUTOR OF ALLEIMA )
+                        - generic [ref=e2725]:
+                          - paragraph [ref=e2726]: "Location : Chennai, Tamil Nadu"
+                          - paragraph [ref=e2727]: "About : They develop high value-added products in advanced stainless steels as well as products for industrial heating."
+                      - generic [ref=e2728]:
+                        - link "> View Details" [ref=e2729] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4820
+                        - link "> Contact Info" [ref=e2730] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e2731]:
+                    - generic [ref=e2733]:
+                      - checkbox "By Sri Sai Steels & Cements" [ref=e2734]
+                      - text: By Sri Sai Steels & Cements
+                    - generic [ref=e2736]:
+                      - generic [ref=e2737]:
+                        - heading "Sri Sai Steels & Cements" [level=4] [ref=e2738]:
+                          - generic [ref=e2740]: Sri Sai Steels & Cements
+                        - generic [ref=e2741]:
+                          - paragraph [ref=e2742]: "Location : Bengaluru, Karnataka"
+                          - paragraph [ref=e2743]: "About : Sri Sai Steels & Cements are the main dealers of TMT Steel & all kinds of Cements. They have tied up with the companies like TATA, INDUS, KAMACHI, PRIME GOLD, THE INDIA CEMENTS, ACC LIMITED, DALMIA BHARAT CEMENTS."
+                      - generic [ref=e2744]:
+                        - link "> View Details" [ref=e2745] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4147
+                        - link "> Contact Info" [ref=e2746] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e2747]:
+                    - generic [ref=e2749]:
+                      - checkbox "By Evergreen Estates Development" [ref=e2750]
+                      - text: By Evergreen Estates Development
+                    - generic [ref=e2752]:
+                      - generic [ref=e2753]:
+                        - heading "Evergreen Estates Development" [level=4] [ref=e2754]:
+                          - generic [ref=e2756]: Evergreen Estates Development
+                        - generic [ref=e2757]:
+                          - listitem [ref=e2758]: "Quotes Recevied : 6"
+                          - paragraph [ref=e2759]: No information available
+                      - generic [ref=e2760]:
+                        - link "> View Details" [ref=e2761] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=995
+                        - link "> Contact Info" [ref=e2762] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e2763]:
+                    - generic [ref=e2765]:
+                      - checkbox "By Coprosider SPA" [ref=e2766]
+                      - text: By Coprosider SPA
+                    - generic [ref=e2768]:
+                      - generic [ref=e2769]:
+                        - heading "Coprosider SPA" [level=4] [ref=e2770]:
+                          - generic [ref=e2772]: Coprosider SPA
+                        - generic [ref=e2773]:
+                          - paragraph [ref=e2774]: "Location : Piacenza, Emilia-romagna"
+                          - paragraph [ref=e2775]: "About : Coprosider is a modern industry leader in the manufacture of fittings (BW fiittings, tees, reducers, caps, special products), in carbon steel, alloy steel, etc... since 1975."
+                      - generic [ref=e2776]:
+                        - link "> View Details" [ref=e2777] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=1059
+                        - link "> Contact Info" [ref=e2778] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e2779]:
+                    - generic [ref=e2781]:
+                      - checkbox "By Anil Metals Private Limited" [ref=e2782]
+                      - text: By Anil Metals Private Limited
+                    - generic [ref=e2784]:
+                      - generic [ref=e2785]:
+                        - heading "Anil Metals Private Limited" [level=4] [ref=e2786]:
+                          - generic [ref=e2788]: Anil Metals Private Limited
+                        - generic [ref=e2789]:
+                          - paragraph [ref=e2790]: "Location : Chennai, Tamil Nadu"
+                          - paragraph [ref=e2791]: "About : Anil Metals Private Limited, with over 25 years of expertise, distributes certified stainless steel and alloys globally, serving Oil, Gas, Aerospace, and Defence, supported by in-house metallurgists and leading approvals."
+                      - generic [ref=e2792]:
+                        - link "> View Details" [ref=e2793] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4663
+                        - link "> Contact Info" [ref=e2794] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e2795]:
+                    - generic [ref=e2797]:
+                      - checkbox "By Chonnad Steel Corporation" [ref=e2798]
+                      - text: By Chonnad Steel Corporation
+                    - generic [ref=e2800]:
+                      - generic [ref=e2801]:
+                        - heading "Chonnad Steel Corporation" [level=4] [ref=e2802]:
+                          - generic [ref=e2804]: Chonnad Steel Corporation
+                        - generic [ref=e2805]:
+                          - paragraph [ref=e2806]: "Location : Karnataka"
+                          - paragraph [ref=e2807]: "About : Chonnad Steel Corporation has been working with the top brands of the industry. Company's business was founded on the idea of providing quality construction materials and supplies to people and businesses that need it."
+                      - generic [ref=e2808]:
+                        - link "> View Details" [ref=e2809] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3859
+                        - link "> Contact Info" [ref=e2810] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e2811]:
+                    - generic [ref=e2813]:
+                      - checkbox "By AS Steel Traders" [ref=e2814]
+                      - text: By AS Steel Traders
+                    - generic [ref=e2816]:
+                      - generic [ref=e2817]:
+                        - heading "AS Steel Traders" [level=4] [ref=e2818]:
+                          - generic [ref=e2820]: AS Steel Traders
+                        - generic [ref=e2821]:
+                          - paragraph [ref=e2822]: "Location : Visakhapatnam, Andhra Pradesh"
+                          - paragraph [ref=e2823]: "About : AS Steel Traders is a global steel supplier that works closely with Vizag Steel Plant, TATA Steel (BSL), and Steel Exchange India (Simhadri TMT) to bring the highest quality steel products as per customers’ needs."
+                      - generic [ref=e2824]:
+                        - link "> View Details" [ref=e2825] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4049
+                        - link "> Contact Info" [ref=e2826] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e2827]:
+                    - generic [ref=e2829]:
+                      - checkbox "By YAMUNAJI TRADERS" [ref=e2830]
+                      - text: By YAMUNAJI TRADERS
+                    - generic [ref=e2832]:
+                      - generic [ref=e2833]:
+                        - heading "YAMUNAJI TRADERS" [level=4] [ref=e2834]:
+                          - generic [ref=e2836]: YAMUNAJI TRADERS
+                        - generic [ref=e2837]:
+                          - paragraph [ref=e2838]: "Location : Ahmedabad, Gujarat"
+                          - paragraph [ref=e2839]: "About : YAMUNAJI TRADERS is a dealer of Lakshya Powertech Limited."
+                      - generic [ref=e2840]:
+                        - link "> View Details" [ref=e2841] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=11196
+                        - link "> Contact Info" [ref=e2842] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e2843]:
+                    - generic [ref=e2845]:
+                      - checkbox "By MJ Patel" [ref=e2846]
+                      - text: By MJ Patel
+                    - generic [ref=e2848]:
+                      - generic [ref=e2849]:
+                        - heading "MJ Patel" [level=4] [ref=e2850]:
+                          - generic [ref=e2852]: MJ Patel
+                        - generic [ref=e2853]:
+                          - paragraph [ref=e2854]: "Location : Mumbai, Maharashtra"
+                          - paragraph [ref=e2855]: "About : M.J. Patel (India) Ltd. is one of the leading manufacturer and exporters of Seamless carbon/alloy steel pipes and tubes, ERW boiler tubes, Air Pre-heater tubes including Corten steel tubes, Steam pipes and fittings, Boiler components like Superheater coils, Economiser coils, Steam generating bent to shape tubes, panels, heaters, pipework for steam, feed waterline etc since 1957."
+                      - generic [ref=e2856]:
+                        - link "> View Details" [ref=e2857] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=1881
+                        - link "> Contact Info" [ref=e2858] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e2859]:
+                    - generic [ref=e2861]:
+                      - checkbox "By JK Forgings" [ref=e2862]
+                      - text: By JK Forgings
+                    - generic [ref=e2864]:
+                      - generic [ref=e2865]:
+                        - heading "JK Forgings" [level=4] [ref=e2866]:
+                          - generic [ref=e2868]: JK Forgings
+                        - generic [ref=e2869]:
+                          - paragraph [ref=e2870]: "Location : New Delhi, Delhi"
+                          - paragraph [ref=e2871]: "About : Set up in 1980, J.K Forgings is the leading manufacturer of forged steel flanges in India. They have been supplying flanges, tube sheets, rings, girth flanges & forgings to all refineries & process equipment manufacturers in India for over three decades."
+                      - generic [ref=e2872]:
+                        - link "> View Details" [ref=e2873] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=1889
+                        - link "> Contact Info" [ref=e2874] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e2875]:
+                    - generic [ref=e2877]:
+                      - checkbox "By HH Iron And Steel Pvt Ltd (DISTRIBUTOR OF JSW STEEL LIMITED)" [ref=e2878]
+                      - text: By HH Iron And Steel Pvt Ltd (DISTRIBUTOR OF JSW STEEL LIMITED)
+                    - generic [ref=e2880]:
+                      - generic [ref=e2881]:
+                        - heading "HH Iron And Steel Pvt Ltd (DISTRIBUTOR OF JSW STEEL LIMITED)" [level=4] [ref=e2882]:
+                          - generic [ref=e2884]: HH Iron And Steel Pvt Ltd (DISTRIBUTOR OF JSW STEEL LIMITED)
+                        - generic [ref=e2885]:
+                          - paragraph [ref=e2886]: "Location : Coimbatore, Tamil Nadu"
+                          - paragraph [ref=e2887]: "About : HH Iron And Steel Pvt Ltd is the Authorized Distributors of JSW Steel Limited for Neosteel TMT Bars, JSW Colouron + and JSW Vishwas. They deal with a variety of Steel and Building products like TMT Bars, Angles, Channels, Beams, Rounds, Wire Rods, Flats, Square, GC Sheets, CR Sheets/ Coils, HR Sheets/Coils, GP Sheets/Coils, Colour Coated Sheets, Plates, Chequered Plates, and Cement."
+                      - generic [ref=e2888]:
+                        - link "> View Details" [ref=e2889] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4095
+                        - link "> Contact Info" [ref=e2890] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e2891]:
+                    - generic [ref=e2893]:
+                      - checkbox "By GOEL STEELS" [ref=e2894]
+                      - text: By GOEL STEELS
+                    - generic [ref=e2896]:
+                      - generic [ref=e2897]:
+                        - heading "GOEL STEELS" [level=4] [ref=e2898]:
+                          - generic [ref=e2900]: GOEL STEELS
+                        - generic [ref=e2901]:
+                          - paragraph [ref=e2902]: "Location : West Bengal"
+                          - paragraph [ref=e2903]: "About : Goel Alloy & Steel (P) Ltd (GSP) identifies itself as a manufacturer of grey & ductile iron castings as well as steel fabrication products with a combined capacity of 20000 tons per annum since 2003."
+                      - generic [ref=e2904]:
+                        - link "> View Details" [ref=e2905] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=208
+                        - link "> Contact Info" [ref=e2906] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e2907]:
+                    - generic [ref=e2909]:
+                      - checkbox "By Kamathgiri Steels Pvt Ltd" [ref=e2910]
+                      - text: By Kamathgiri Steels Pvt Ltd
+                    - generic [ref=e2912]:
+                      - generic [ref=e2913]:
+                        - heading "Kamathgiri Steels Pvt Ltd" [level=4] [ref=e2914]:
+                          - generic [ref=e2916]: Kamathgiri Steels Pvt Ltd
+                        - generic [ref=e2917]:
+                          - paragraph [ref=e2918]: "Location : Visakhapatnam, Andhra Pradesh"
+                          - paragraph [ref=e2919]: "About : Kamathgiri Steels Pvt Ltd started out as a journey towards becoming the best steel manufacturing unit in the country, turned out to be Kamathgiri Group, a well-established unit that has further ventured into the medium and Heavy Structural Steels, Flats, and Rounds and Squares segment ."
+                      - generic [ref=e2920]:
+                        - link "> View Details" [ref=e2921] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4064
+                        - link "> Contact Info" [ref=e2922] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e2923]:
+                    - generic [ref=e2925]:
+                      - checkbox "By Vishnu Enterprises" [ref=e2926]
+                      - text: By Vishnu Enterprises
+                    - generic [ref=e2928]:
+                      - generic [ref=e2929]:
+                        - heading "Vishnu Enterprises" [level=4] [ref=e2930]:
+                          - generic [ref=e2932]: Vishnu Enterprises
+                        - generic [ref=e2933]:
+                          - paragraph [ref=e2934]: "Location : Chennai, Tamil Nadu"
+                          - paragraph [ref=e2935]: "About : Vishnu Enterprises currently deals in TMT Rebars. They deal in various brands of cement, Roofing sheets, hollow sections and pipes, and a lot more."
+                      - generic [ref=e2936]:
+                        - link "> View Details" [ref=e2937] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3988
+                        - link "> Contact Info" [ref=e2938] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e2939]:
+                    - generic [ref=e2941]:
+                      - checkbox "By Vishal Multi Trade Pvt. Ltd" [ref=e2942]
+                      - text: By Vishal Multi Trade Pvt. Ltd
+                    - generic [ref=e2944]:
+                      - generic [ref=e2945]:
+                        - heading "Vishal Multi Trade Pvt. Ltd" [level=4] [ref=e2946]:
+                          - generic [ref=e2948]: Vishal Multi Trade Pvt. Ltd
+                        - generic [ref=e2949]:
+                          - paragraph [ref=e2950]: "Location : Ahmedabad, Gujarat"
+                          - paragraph [ref=e2951]: "About : Vishal Multi Trade Pvt. Ltd. specializes in wholesale TMT steel bars, structural steel, and Sintex water tanks. Established in 2008, they are known for high-quality products and exceptional customer service"
+                      - generic [ref=e2952]:
+                        - link "> View Details" [ref=e2953] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3969
+                        - link "> Contact Info" [ref=e2954] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e2955]:
+                    - generic [ref=e2957]:
+                      - checkbox "By Lakshya Powertech Limited (TELANGANA)" [ref=e2958]
+                      - text: By Lakshya Powertech Limited (TELANGANA)
+                    - generic [ref=e2960]:
+                      - generic [ref=e2961]:
+                        - heading "Lakshya Powertech Limited (TELANGANA)" [level=4] [ref=e2962]:
+                          - generic [ref=e2964]: Lakshya Powertech Limited (TELANGANA)
+                        - generic [ref=e2965]:
+                          - paragraph [ref=e2966]: "Location : Hyderabad, Telangana"
+                          - paragraph [ref=e2967]: "About : Established in 2012, Lakshya Powertech Limited specialize in offering tailored EPC services catering to the diverse needs of the oil and gas, power generation, and renewable energy sectors, both domestically and globally."
+                      - generic [ref=e2968]:
+                        - link "> View Details" [ref=e2969] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=11476
+                        - link "> Contact Info" [ref=e2970] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e2971]:
+                    - generic [ref=e2973]:
+                      - checkbox "By STEELEX ALUVA" [ref=e2974]
+                      - text: By STEELEX ALUVA
+                    - generic [ref=e2976]:
+                      - generic [ref=e2977]:
+                        - heading "STEELEX ALUVA" [level=4] [ref=e2978]:
+                          - generic [ref=e2980]: STEELEX ALUVA
+                        - generic [ref=e2981]:
+                          - paragraph [ref=e2982]: "Location : Ernakulam, Kerala"
+                          - paragraph [ref=e2983]: "About : Steelex Aluva is a business in Aluva, Ernakulam, known for selling iron and steel products, including TMT bars, and is a dealer for brands like JSW, TATA, VIZAG, and APOLLO."
+                      - generic [ref=e2984]:
+                        - link "> View Details" [ref=e2985] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4314
+                        - link "> Contact Info" [ref=e2986] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e2987]:
+                    - generic [ref=e2989]:
+                      - checkbox "By BPD STEEL SYNDICATE PVT LTD" [ref=e2990]
+                      - text: By BPD STEEL SYNDICATE PVT LTD
+                    - generic [ref=e2992]:
+                      - generic [ref=e2993]:
+                        - heading "BPD STEEL SYNDICATE PVT LTD" [level=4] [ref=e2994]:
+                          - generic [ref=e2996]: BPD STEEL SYNDICATE PVT LTD
+                        - generic [ref=e2997]:
+                          - paragraph [ref=e2998]: "Location : Baripada Town, Odisha"
+                          - paragraph [ref=e2999]: "About : BPD Steel Syndicate Pvt Ltd was engaged in the manufacturing of non-metallic mineral products."
+                      - generic [ref=e3000]:
+                        - link "> View Details" [ref=e3001] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3839
+                        - link "> Contact Info" [ref=e3002] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e3003]:
+                    - generic [ref=e3005]:
+                      - checkbox "By MOHANTY DISTRIBUTORS" [ref=e3006]
+                      - text: By MOHANTY DISTRIBUTORS
+                    - generic [ref=e3008]:
+                      - generic [ref=e3009]:
+                        - heading "MOHANTY DISTRIBUTORS" [level=4] [ref=e3010]:
+                          - generic [ref=e3012]: MOHANTY DISTRIBUTORS
+                        - generic [ref=e3013]:
+                          - paragraph [ref=e3014]: "Location : Baleshwar Town, Odisha"
+                          - paragraph [ref=e3015]: "About : Mohanty Distributors was involved in the supplier and trader."
+                      - generic [ref=e3016]:
+                        - link "> View Details" [ref=e3017] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3905
+                        - link "> Contact Info" [ref=e3018] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e3019]:
+                    - generic [ref=e3021]:
+                      - checkbox "By Diamond Flanges & Fittings Pvt. Ltd. (HOWRAH)" [ref=e3022]
+                      - text: By Diamond Flanges & Fittings Pvt. Ltd. (HOWRAH)
+                    - generic [ref=e3024]:
+                      - generic [ref=e3025]:
+                        - heading "Diamond Flanges & Fittings Pvt. Ltd. (HOWRAH)" [level=4] [ref=e3026]:
+                          - generic [ref=e3028]: Diamond Flanges & Fittings Pvt. Ltd. (HOWRAH)
+                        - generic [ref=e3029]:
+                          - paragraph [ref=e3030]: "Location : Howrah, West Bengal"
+                          - paragraph [ref=e3031]: "About : Diamond Flanges & Fittings Pvt. Limited specialize in manufacturing pipe line flanges and fittings."
+                      - generic [ref=e3032]:
+                        - link "> View Details" [ref=e3033] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=203
+                        - link "> Contact Info" [ref=e3034] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e3035]:
+                    - generic [ref=e3037]:
+                      - checkbox "By Indian Steel Suppliers" [ref=e3038]
+                      - text: By Indian Steel Suppliers
+                    - generic [ref=e3040]:
+                      - generic [ref=e3041]:
+                        - heading "Indian Steel Suppliers" [level=4] [ref=e3042]:
+                          - generic [ref=e3044]: Indian Steel Suppliers
+                        - generic [ref=e3045]:
+                          - paragraph [ref=e3046]: "Location : Banswara, Rajasthan"
+                          - paragraph [ref=e3047]: "About : Indian Steel Suppliers are involved in the wholesale trade of construction materials, hardware, plumbing, and heating equipment and supplies."
+                      - generic [ref=e3048]:
+                        - link "> View Details" [ref=e3049] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3821
+                        - link "> Contact Info" [ref=e3050] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e3051]:
+                    - generic [ref=e3053]:
+                      - checkbox "By Sicagen India Limited" [ref=e3054]
+                      - text: By Sicagen India Limited
+                    - generic [ref=e3056]:
+                      - generic [ref=e3057]:
+                        - heading "Sicagen India Limited" [level=4] [ref=e3058]:
+                          - generic [ref=e3060]: Sicagen India Limited
+                        - generic [ref=e3061]:
+                          - paragraph [ref=e3062]: "Location : Chennai, Tamil Nadu"
+                          - paragraph [ref=e3063]: "About : Sicagen is a leading integrated, value-added solutions provider for Building Materials, Power & Control Systems, Industrial Packaging and Speciality Chemicals for water treatment."
+                      - generic [ref=e3064]:
+                        - link "> View Details" [ref=e3065] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3646
+                        - link "> Contact Info" [ref=e3066] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e3067]:
+                    - generic [ref=e3069]:
+                      - checkbox "By Fivebros Forgings Pvt Ltd" [ref=e3070]
+                      - text: By Fivebros Forgings Pvt Ltd
+                    - generic [ref=e3072]:
+                      - generic [ref=e3073]:
+                        - heading "Fivebros Forgings Pvt Ltd" [level=4] [ref=e3074]:
+                          - generic [ref=e3076]: Fivebros Forgings Pvt Ltd
+                        - generic [ref=e3077]:
+                          - paragraph [ref=e3078]: "Location : Mumbai, Maharashtra"
+                          - paragraph [ref=e3079]: "About : Established in 1999,Fivebros Forgings Pvt Ltd ( Fivebros ) is a leading Manufacturer & Exporter of Close Die & Open Forged Components, Flanges & Precision CNC Machined Components."
+                      - generic [ref=e3080]:
+                        - link "> View Details" [ref=e3081] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=646
+                        - link "> Contact Info" [ref=e3082] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e3083]:
+                    - generic [ref=e3085]:
+                      - checkbox "By Shah Brothers Ispat Private Limited" [ref=e3086]
+                      - text: By Shah Brothers Ispat Private Limited
+                    - generic [ref=e3088]:
+                      - generic [ref=e3089]:
+                        - heading "Shah Brothers Ispat Private Limited" [level=4] [ref=e3090]:
+                          - generic [ref=e3092]: Shah Brothers Ispat Private Limited
+                        - generic [ref=e3093]:
+                          - paragraph [ref=e3094]: "Location : Mumbai, Maharashtra"
+                          - paragraph [ref=e3095]: "About : Shah Brothers Ispat is the largest distributor of Boiler Quality (BQ) plates in the Indian subcontinent, and is amongst the leading stockists of Mild Steel Plates and Coils, High Tensile Plates, Alloy Steel and other specialized grades of plates in the country since 1958."
+                      - generic [ref=e3096]:
+                        - link "> View Details" [ref=e3097] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=2655
+                        - link "> Contact Info" [ref=e3098] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e3099]:
+                    - generic [ref=e3101]:
+                      - checkbox "By D O CONSTRUCTION CO" [ref=e3102]
+                      - text: By D O CONSTRUCTION CO
+                    - generic [ref=e3104]:
+                      - generic [ref=e3105]:
+                        - heading "D O CONSTRUCTION CO" [level=4] [ref=e3106]:
+                          - generic [ref=e3108]: D O CONSTRUCTION CO
+                        - generic [ref=e3109]:
+                          - paragraph [ref=e3110]: "Location : Kanpur, Uttar Pradesh"
+                          - paragraph [ref=e3111]: "About : D.O. Construction Co. is a construction company based in Kanpur, Uttar Pradesh, India, is a dealer. They specialize in roadway construction and general contracting services."
+                      - generic [ref=e3112]:
+                        - link "> View Details" [ref=e3113] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3716
+                        - link "> Contact Info" [ref=e3114] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e3115]:
+                    - generic [ref=e3117]:
+                      - checkbox "By S.K.SHAMSUL HAQUE" [ref=e3118]
+                      - text: By S.K.SHAMSUL HAQUE
+                    - generic [ref=e3120]:
+                      - generic [ref=e3121]:
+                        - heading "S.K.SHAMSUL HAQUE" [level=4] [ref=e3122]:
+                          - generic [ref=e3124]: S.K.SHAMSUL HAQUE
+                        - generic [ref=e3125]:
+                          - paragraph [ref=e3126]: "Location : Angul, Odisha"
+                          - paragraph [ref=e3127]: "About : S.K. Shamsul Haque is a dealer."
+                      - generic [ref=e3128]:
+                        - link "> View Details" [ref=e3129] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3878
+                        - link "> Contact Info" [ref=e3130] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e3131]:
+                    - generic [ref=e3133]:
+                      - checkbox "By Paridhi Ispat" [ref=e3134]
+                      - text: By Paridhi Ispat
+                    - generic [ref=e3136]:
+                      - generic [ref=e3137]:
+                        - heading "Paridhi Ispat" [level=4] [ref=e3138]:
+                          - generic [ref=e3140]: Paridhi Ispat
+                        - generic [ref=e3141]:
+                          - paragraph [ref=e3142]: "Location : Hyderabad, Telangana"
+                          - paragraph [ref=e3143]: "About : Paridhi Ispat has been a registered entity since September of 2018. Dealing primarily with various steel products, we have a presence in several states across India including Andhra Pradesh, Telangana, Karnataka, Maharashtra and Orissa."
+                      - generic [ref=e3144]:
+                        - link "> View Details" [ref=e3145] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4040
+                        - link "> Contact Info" [ref=e3146] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e3147]:
+                    - generic [ref=e3149]:
+                      - checkbox "By Shri Lakshmi Steel Suppliers (SLSS)" [ref=e3150]
+                      - text: By Shri Lakshmi Steel Suppliers (SLSS)
+                    - generic [ref=e3152]:
+                      - generic [ref=e3153]:
+                        - heading "Shri Lakshmi Steel Suppliers (SLSS)" [level=4] [ref=e3154]:
+                          - generic [ref=e3156]: Shri Lakshmi Steel Suppliers (SLSS)
+                        - generic [ref=e3157]:
+                          - paragraph [ref=e3158]: "Location : Bengaluru, Karnataka"
+                          - paragraph [ref=e3159]: "About : Shri Lakshmi Steel Suppliers (SLSS) specialize in a diverse range of steel products, serving across various core steel product categories, including TMT Bars, HR & CR Sheets, HR & CR Pipes, GI & GP Steel Tubes, Welded Wire Mesh, Welding Electrodes, Structural Steel, ISMB, ISMC, MS Round, MS Angle, and wire products."
+                      - generic [ref=e3160]:
+                        - link "> View Details" [ref=e3161] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3711
+                        - link "> Contact Info" [ref=e3162] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e3163]:
+                    - generic [ref=e3165]:
+                      - checkbox "By AF INDUSTRIAL STORES" [ref=e3166]
+                      - text: By AF INDUSTRIAL STORES
+                    - generic [ref=e3168]:
+                      - generic [ref=e3169]:
+                        - heading "AF INDUSTRIAL STORES" [level=4] [ref=e3170]:
+                          - generic [ref=e3172]: AF INDUSTRIAL STORES
+                        - generic [ref=e3173]:
+                          - paragraph [ref=e3174]: "Location : Bengaluru, Karnataka"
+                          - paragraph [ref=e3175]: "About : AF INDUSTRIAL STORES is a Supplier and offering a wide range of industrial products and services."
+                      - generic [ref=e3176]:
+                        - link "> View Details" [ref=e3177] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=7474
+                        - link "> Contact Info" [ref=e3178] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e3179]:
+                    - generic [ref=e3181]:
+                      - checkbox "By ITM DOZCO (India) Pvt Ltd" [ref=e3182]
+                      - text: By ITM DOZCO (India) Pvt Ltd
+                    - generic [ref=e3184]:
+                      - generic [ref=e3185]:
+                        - heading "ITM DOZCO (India) Pvt Ltd" [level=4] [ref=e3186]:
+                          - generic [ref=e3188]: ITM DOZCO (India) Pvt Ltd
+                        - generic [ref=e3189]:
+                          - paragraph [ref=e3190]: "Location : Visakhapatnam, Andhra Pradesh"
+                          - paragraph [ref=e3191]: "About : ITM DOZCO (India) Pvt Ltd incorporated on 12 October 2018, is a manufacturer, distributor, and exporter of mining and construction equipment, known for its attachments, spare parts, and reliable equipment."
+                      - generic [ref=e3192]:
+                        - link "> View Details" [ref=e3193] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=1786
+                        - link "> Contact Info" [ref=e3194] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e3195]:
+                    - generic [ref=e3197]:
+                      - checkbox "By NANDAN FLY ASH BRICKS" [ref=e3198]
+                      - text: By NANDAN FLY ASH BRICKS
+                    - generic [ref=e3200]:
+                      - generic [ref=e3201]:
+                        - heading "NANDAN FLY ASH BRICKS" [level=4] [ref=e3202]:
+                          - generic [ref=e3204]: NANDAN FLY ASH BRICKS
+                        - generic [ref=e3205]:
+                          - paragraph [ref=e3206]: "Location : Cuttack, Odisha"
+                          - paragraph [ref=e3207]: "About : Nandan Fly Ash Bricks is involved in the manufacturing and wholesale distribution of fly ash bricks."
+                      - generic [ref=e3208]:
+                        - link "> View Details" [ref=e3209] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3912
+                        - link "> Contact Info" [ref=e3210] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e3211]:
+                    - generic [ref=e3213]:
+                      - checkbox "By Cascade Environmental Services" [ref=e3214]
+                      - text: By Cascade Environmental Services
+                    - generic [ref=e3216]:
+                      - generic [ref=e3217]:
+                        - heading "Cascade Environmental Services" [level=4] [ref=e3218]:
+                          - generic [ref=e3220]: Cascade Environmental Services
+                        - generic [ref=e3221]:
+                          - listitem [ref=e3222]: "Quotes Recevied : 7"
+                          - paragraph [ref=e3223]: No information available
+                      - generic [ref=e3224]:
+                        - link "> View Details" [ref=e3225] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=987
+                        - link "> Contact Info" [ref=e3226] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e3227]:
+                    - generic [ref=e3229]:
+                      - checkbox "By Naveen Trader" [ref=e3230]
+                      - text: By Naveen Trader
+                    - generic [ref=e3232]:
+                      - generic [ref=e3233]:
+                        - heading "Naveen Trader" [level=4] [ref=e3234]:
+                          - generic [ref=e3236]: Naveen Trader
+                        - generic [ref=e3237]:
+                          - paragraph [ref=e3238]: "Location : Jind, Haryana"
+                          - paragraph [ref=e3239]: "About : Naveen Traders is a business located in Old Anaj Mandi, Julana, Haryana. They are known for dealing in TMT bars and other building materials."
+                      - generic [ref=e3240]:
+                        - link "> View Details" [ref=e3241] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4348
+                        - link "> Contact Info" [ref=e3242] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e3243]:
+                    - generic [ref=e3245]:
+                      - checkbox "By Raj Steel" [ref=e3246]
+                      - text: By Raj Steel
+                    - generic [ref=e3248]:
+                      - generic [ref=e3249]:
+                        - heading "Raj Steel" [level=4] [ref=e3250]:
+                          - generic [ref=e3252]: Raj Steel
+                        - generic [ref=e3253]:
+                          - paragraph [ref=e3254]: "Location : Pilibhit, Uttar Pradesh"
+                          - paragraph [ref=e3255]: No information available
+                      - generic [ref=e3256]:
+                        - link "> View Details" [ref=e3257] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4126
+                        - link "> Contact Info" [ref=e3258] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e3259]:
+                    - generic [ref=e3261]:
+                      - checkbox "By UTSAH ENGINEERING PVT LTD" [ref=e3262]
+                      - text: By UTSAH ENGINEERING PVT LTD
+                    - generic [ref=e3264]:
+                      - generic [ref=e3265]:
+                        - heading "UTSAH ENGINEERING PVT LTD" [level=4] [ref=e3266]:
+                          - generic [ref=e3268]: UTSAH ENGINEERING PVT LTD
+                        - generic [ref=e3269]:
+                          - paragraph [ref=e3270]: "Location : Pilkhuwa, Uttar Pradesh"
+                          - paragraph [ref=e3271]: "About : Utsah Group possesses the best forging technology, most advanced machining facility, hi-tech testing technology and excellent human talent to manage the complex demands of customers. They manufactures quality metal forgings like metal flanges and multiple fittings of various forms and sizes."
+                      - generic [ref=e3272]:
+                        - link "> View Details" [ref=e3273] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=458
+                        - link "> Contact Info" [ref=e3274] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e3275]:
+                    - generic [ref=e3277]:
+                      - checkbox "By Infinity Square" [ref=e3278]
+                      - text: By Infinity Square
+                    - generic [ref=e3280]:
+                      - generic [ref=e3281]:
+                        - heading "Infinity Square" [level=4] [ref=e3282]:
+                          - generic [ref=e3284]: Infinity Square
+                        - generic [ref=e3285]:
+                          - paragraph [ref=e3286]: "Location : Bengaluru, Karnataka"
+                          - paragraph [ref=e3287]: "About : Infinity Square is a Bangalore-based company specializing in the supply of construction materials, particularly TMT steel bars and cement."
+                      - generic [ref=e3288]:
+                        - link "> View Details" [ref=e3289] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3733
+                        - link "> Contact Info" [ref=e3290] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e3291]:
+                    - generic [ref=e3293]:
+                      - checkbox "By TROUVAY & CAUVIN India (C.P of TROUVAY & CAUVIN)" [ref=e3294]
+                      - text: By TROUVAY & CAUVIN India (C.P of TROUVAY & CAUVIN)
+                    - generic [ref=e3296]:
+                      - generic [ref=e3297]:
+                        - heading "TROUVAY & CAUVIN India (C.P of TROUVAY & CAUVIN)" [level=4] [ref=e3298]:
+                          - generic [ref=e3300]: TROUVAY & CAUVIN India (C.P of TROUVAY & CAUVIN)
+                        - generic [ref=e3301]:
+                          - paragraph [ref=e3302]: "Location : New Delhi, Delhi"
+                          - paragraph [ref=e3303]: "About : Throughout its 130-year history, Trouvay & Cauvin Group has been able to overcome every major crisis it has faced, ranging from world wars to its own restructuring in 2002 and the economic crisis of 2009."
+                      - generic [ref=e3304]:
+                        - link "> View Details" [ref=e3305] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3454
+                        - link "> Contact Info" [ref=e3306] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e3307]:
+                    - generic [ref=e3309]:
+                      - checkbox "By AGGARWAL STEELS" [ref=e3310]
+                      - text: By AGGARWAL STEELS
+                    - generic [ref=e3312]:
+                      - generic [ref=e3313]:
+                        - heading "AGGARWAL STEELS" [level=4] [ref=e3314]:
+                          - generic [ref=e3316]: AGGARWAL STEELS
+                        - generic [ref=e3317]:
+                          - paragraph [ref=e3318]: "Location : Karnal, Haryana"
+                          - paragraph [ref=e3319]: "About : Aggarwal Steels is a reputable business based in Karnal, Haryana, India. They specialize in the wholesale and retail distribution of various steel products."
+                      - generic [ref=e3320]:
+                        - link "> View Details" [ref=e3321] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4189
+                        - link "> Contact Info" [ref=e3322] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e3323]:
+                    - generic [ref=e3325]:
+                      - checkbox "By BRIGHT STEEL" [ref=e3326]
+                      - text: By BRIGHT STEEL
+                    - generic [ref=e3328]:
+                      - generic [ref=e3329]:
+                        - heading "BRIGHT STEEL" [level=4] [ref=e3330]:
+                          - generic [ref=e3332]: BRIGHT STEEL
+                        - generic [ref=e3333]:
+                          - paragraph [ref=e3334]: "Location : Bhubaneswar, Odisha"
+                          - paragraph [ref=e3335]: "About : Bright Steel is a leading trading and distribution house of Iron and Steel materials in Odisha"
+                      - generic [ref=e3336]:
+                        - link "> View Details" [ref=e3337] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=212
+                        - link "> Contact Info" [ref=e3338] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e3339]:
+                    - generic [ref=e3341]:
+                      - checkbox "By Sanghvi International (MUMBAI)" [ref=e3342]
+                      - text: By Sanghvi International (MUMBAI)
+                    - generic [ref=e3344]:
+                      - generic [ref=e3345]:
+                        - heading "Sanghvi International (MUMBAI)" [level=4] [ref=e3346]:
+                          - generic [ref=e3348]: Sanghvi International (MUMBAI)
+                        - generic [ref=e3349]:
+                          - paragraph [ref=e3350]: "Location : Mumbai, Maharashtra"
+                          - paragraph [ref=e3351]: "About : Sanghvi International is a manufacturer of Pipe Line Flanges and Fittings."
+                      - generic [ref=e3352]:
+                        - link "> View Details" [ref=e3353] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=7517
+                        - link "> Contact Info" [ref=e3354] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e3355]:
+                    - generic [ref=e3357]:
+                      - checkbox "By Mahaprabhu Enterprise" [ref=e3358]
+                      - text: By Mahaprabhu Enterprise
+                    - generic [ref=e3360]:
+                      - generic [ref=e3361]:
+                        - heading "Mahaprabhu Enterprise" [level=4] [ref=e3362]:
+                          - generic [ref=e3364]: Mahaprabhu Enterprise
+                        - generic [ref=e3365]:
+                          - paragraph [ref=e3366]: "Location : Howrah, West Bengal"
+                          - paragraph [ref=e3367]: "About : Founding in 1981, Mahaprabhu Enterprise is an industry and manufacturing units specialized in the line of flanges, elbow, gasket, tee, reducer, union, nipple, plug, bend, socket, coupling, nut Bolts & washer."
+                      - generic [ref=e3368]:
+                        - link "> View Details" [ref=e3369] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3798
+                        - link "> Contact Info" [ref=e3370] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e3371]:
+                    - generic [ref=e3373]:
+                      - checkbox "By MGN International Inc. (OFFICIAL DISTRIBUTOR OF MGI)" [ref=e3374]
+                      - text: By MGN International Inc. (OFFICIAL DISTRIBUTOR OF MGI)
+                    - generic [ref=e3376]:
+                      - generic [ref=e3377]:
+                        - heading "MGN International Inc. (OFFICIAL DISTRIBUTOR OF MGI)" [level=4] [ref=e3378]:
+                          - generic [ref=e3380]: MGN International Inc. (OFFICIAL DISTRIBUTOR OF MGI)
+                        - generic [ref=e3381]:
+                          - paragraph [ref=e3382]: "Location : Kolkata, West Bengal"
+                          - paragraph [ref=e3383]: "About : MGN International Inc. is a privately held Corporation founded in 1992 as a distributor & full service manufacture representative for cleanroom test equipment."
+                      - generic [ref=e3384]:
+                        - link "> View Details" [ref=e3385] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=7869
+                        - link "> Contact Info" [ref=e3386] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e3387]:
+                    - generic [ref=e3389]:
+                      - checkbox "By Oil States Industries, Inc. (OSI)" [ref=e3390]
+                      - text: By Oil States Industries, Inc. (OSI)
+                    - generic [ref=e3392]:
+                      - generic [ref=e3393]:
+                        - heading "Oil States Industries, Inc. (OSI)" [level=4] [ref=e3394]:
+                          - generic [ref=e3396]: Oil States Industries, Inc. (OSI)
+                        - paragraph [ref=e3398]: "About : Oil States International, Inc., delivers manufactured products, completion and production services, and downhole technologies to the worldwide energy industry."
+                      - generic [ref=e3399]:
+                        - link "> View Details" [ref=e3400] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=5617
+                        - link "> Contact Info" [ref=e3401] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e3402]:
+                    - generic [ref=e3404]:
+                      - checkbox "By Bhola nath & company" [ref=e3405]
+                      - text: By Bhola nath & company
+                    - generic [ref=e3407]:
+                      - generic [ref=e3408]:
+                        - heading "Bhola nath & company" [level=4] [ref=e3409]:
+                          - generic [ref=e3411]: Bhola nath & company
+                        - generic [ref=e3412]:
+                          - paragraph [ref=e3413]: "Location : Mathura, Uttar Pradesh"
+                          - paragraph [ref=e3414]: "About : Bhola Nath & Company is a business located in Delhi, India. They specialize in building materials and supplies."
+                      - generic [ref=e3415]:
+                        - link "> View Details" [ref=e3416] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4343
+                        - link "> Contact Info" [ref=e3417] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e3418]:
+                    - generic [ref=e3420]:
+                      - checkbox "By BF INDUSTRIAL TECHNOLOGY & SOLUTIONS LIMITED" [ref=e3421]
+                      - text: By BF INDUSTRIAL TECHNOLOGY & SOLUTIONS LIMITED
+                    - generic [ref=e3423]:
+                      - generic [ref=e3424]:
+                        - heading "BF INDUSTRIAL TECHNOLOGY & SOLUTIONS LIMITED" [level=4] [ref=e3425]:
+                          - generic [ref=e3427]: BF INDUSTRIAL TECHNOLOGY & SOLUTIONS LIMITED
+                        - generic [ref=e3428]:
+                          - paragraph [ref=e3429]: "Location : Vadodara, Gujarat"
+                          - paragraph [ref=e3430]: "About : Since in 1989,BF Industrial Technology & Solutions Limited (BFITSL) are manufacturing various heavy forging like shafts, valve bodies, rounds, discs, shells, fluid end, bop, blocks, rings etc."
+                      - generic [ref=e3431]:
+                        - link "> View Details" [ref=e3432] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=1846
+                        - link "> Contact Info" [ref=e3433] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e3434]:
+                    - generic [ref=e3436]:
+                      - checkbox "By RP ENGINEERING PVT. LTD." [ref=e3437]
+                      - text: By RP ENGINEERING PVT. LTD.
+                    - generic [ref=e3439]:
+                      - generic [ref=e3440]:
+                        - heading "RP ENGINEERING PVT. LTD." [level=4] [ref=e3441]:
+                          - generic [ref=e3443]: RP ENGINEERING PVT. LTD.
+                        - generic [ref=e3444]:
+                          - paragraph [ref=e3445]: "Location : West Bengal"
+                          - paragraph [ref=e3446]: "About : R.P. Engineering (P) Limited (also known as R.P. Enterprise) was established in 1986. Their products include HVAC piping and ducting works, and they serve both industrial and commercial sectors."
+                      - generic [ref=e3447]:
+                        - link "> View Details" [ref=e3448] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=1893
+                        - link "> Contact Info" [ref=e3449] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e3450]:
+                    - generic [ref=e3452]:
+                      - checkbox "By Steel House" [ref=e3453]
+                      - text: By Steel House
+                    - generic [ref=e3455]:
+                      - generic [ref=e3456]:
+                        - heading "Steel House" [level=4] [ref=e3457]:
+                          - generic [ref=e3459]: Steel House
+                        - generic [ref=e3460]:
+                          - paragraph [ref=e3461]: "Location : Bengaluru, Karnataka"
+                          - paragraph [ref=e3462]: "About : Steel House is the preferred and leading distributor of flat and long steel products in Southern India."
+                      - generic [ref=e3463]:
+                        - link "> View Details" [ref=e3464] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3729
+                        - link "> Contact Info" [ref=e3465] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e3466]:
+                    - generic [ref=e3468]:
+                      - checkbox "By INDUSTRIAL TUBES MANUFACTURERS PVT. LTD." [ref=e3469]
+                      - text: By INDUSTRIAL TUBES MANUFACTURERS PVT. LTD.
+                    - generic [ref=e3471]:
+                      - generic [ref=e3472]:
+                        - heading "INDUSTRIAL TUBES MANUFACTURERS PVT. LTD." [level=4] [ref=e3473]:
+                          - generic [ref=e3475]: INDUSTRIAL TUBES MANUFACTURERS PVT. LTD.
+                        - generic [ref=e3476]:
+                          - paragraph [ref=e3477]: "Location : Mumbai, Maharashtra"
+                          - paragraph [ref=e3478]: "About : Established in 1975, Industrial Tubes India is a leading supplier and importer of ferrous and non-ferrous products, specializing in stainless steel. The company is engaged in stocking, supplying, importing, and exporting a range of products, including sheets, pipes, tubes, pipe fittings, and tubular components in various steel grades."
+                      - generic [ref=e3479]:
+                        - link "> View Details" [ref=e3480] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=662
+                        - link "> Contact Info" [ref=e3481] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e3482]:
+                    - generic [ref=e3484]:
+                      - checkbox "By PARAMOUNT FORGE / PARAMOUNT SPECIALITY FORGINGS LIMITED" [ref=e3485]
+                      - text: By PARAMOUNT FORGE / PARAMOUNT SPECIALITY FORGINGS LIMITED
+                    - generic [ref=e3487]:
+                      - generic [ref=e3488]:
+                        - heading "PARAMOUNT FORGE / PARAMOUNT SPECIALITY FORGINGS LIMITED" [level=4] [ref=e3489]:
+                          - generic [ref=e3491]: PARAMOUNT FORGE / PARAMOUNT SPECIALITY FORGINGS LIMITED
+                        - generic [ref=e3492]:
+                          - paragraph [ref=e3493]: "Location : Mumbai, Maharashtra"
+                          - paragraph [ref=e3494]: "About : Paramount Forge was established in 1996. Their offerings cater to the needs of various sectors, including Petrochemicals, Oil & Gas, Nuclear, Power, and Heavy Engineering."
+                      - generic [ref=e3495]:
+                        - link "> View Details" [ref=e3496] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=1833
+                        - link "> Contact Info" [ref=e3497] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e3498]:
+                    - generic [ref=e3500]:
+                      - checkbox "By DINESH IRON WORKS" [ref=e3501]
+                      - text: By DINESH IRON WORKS
+                    - generic [ref=e3503]:
+                      - generic [ref=e3504]:
+                        - heading "DINESH IRON WORKS" [level=4] [ref=e3505]:
+                          - generic [ref=e3507]: DINESH IRON WORKS
+                        - generic [ref=e3508]:
+                          - paragraph [ref=e3509]: "Location : Ahmedabad, Gujarat"
+                          - paragraph [ref=e3510]: "About : DINESH IRON WORKS is a dealer of Lakshya Powertech Limited."
+                      - generic [ref=e3511]:
+                        - link "> View Details" [ref=e3512] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=10812
+                        - link "> Contact Info" [ref=e3513] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e3514]:
+                    - generic [ref=e3516]:
+                      - checkbox "By FitTech Industries Pvt. Ltd. (PALGHAR)" [ref=e3517]
+                      - text: By FitTech Industries Pvt. Ltd. (PALGHAR)
+                    - generic [ref=e3519]:
+                      - generic [ref=e3520]:
+                        - heading "FitTech Industries Pvt. Ltd. (PALGHAR)" [level=4] [ref=e3521]:
+                          - generic [ref=e3523]: FitTech Industries Pvt. Ltd. (PALGHAR)
+                        - generic [ref=e3524]:
+                          - paragraph [ref=e3525]: "Location : Palghar, Maharashtra"
+                          - paragraph [ref=e3526]: "About : FitTech Industries was established in 1982. That company specializes in manufacturing stainless steel, carbon steel, and alloy steel pipe fittings and flanges."
+                      - generic [ref=e3527]:
+                        - link "> View Details" [ref=e3528] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=6960
+                        - link "> Contact Info" [ref=e3529] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e3530]:
+                    - generic [ref=e3532]:
+                      - checkbox "By Jindal Forging Pvt. Ltd." [ref=e3533]
+                      - text: By Jindal Forging Pvt. Ltd.
+                    - generic [ref=e3535]:
+                      - generic [ref=e3536]:
+                        - heading "Jindal Forging Pvt. Ltd." [level=4] [ref=e3537]:
+                          - generic [ref=e3539]: Jindal Forging Pvt. Ltd.
+                        - generic [ref=e3540]:
+                          - paragraph [ref=e3541]: "Location : Kolkata, West Bengal"
+                          - paragraph [ref=e3542]: "About : Vindhya Telelinks Ltd commenced commercial production in 1986. They specialize in manufacturing and supplying Jelly Filled Telecommunication Cables and Optical Fibre Telecommunication Cables."
+                      - generic [ref=e3543]:
+                        - link "> View Details" [ref=e3544] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=2418
+                        - link "> Contact Info" [ref=e3545] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e3546]:
+                    - generic [ref=e3548]:
+                      - checkbox "By Pioneer Steels" [ref=e3549]
+                      - text: By Pioneer Steels
+                    - generic [ref=e3551]:
+                      - generic [ref=e3552]:
+                        - heading "Pioneer Steels" [level=4] [ref=e3553]:
+                          - generic [ref=e3555]: Pioneer Steels
+                        - generic [ref=e3556]:
+                          - paragraph [ref=e3557]: "Location : Coimbatore, Tamil Nadu"
+                          - paragraph [ref=e3558]: "About : Pioneer Steels leading supplier of Iron and Steel products, they trade TMT Bars, Angles, Channels, Joist, Plates, GP/GI Sheets, CR & HR Sheets, GC & Colour Coated Roofing Sheets, Rounds, Squares, Pipes, Flats and all ISI Rolling Mills."
+                      - generic [ref=e3559]:
+                        - link "> View Details" [ref=e3560] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4098
+                        - link "> Contact Info" [ref=e3561] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e3562]:
+                    - generic [ref=e3564]:
+                      - checkbox "By PUNJAB IRON & CEMENT STORE" [ref=e3565]
+                      - text: By PUNJAB IRON & CEMENT STORE
+                    - generic [ref=e3567]:
+                      - generic [ref=e3568]:
+                        - heading "PUNJAB IRON & CEMENT STORE" [level=4] [ref=e3569]:
+                          - generic [ref=e3571]: PUNJAB IRON & CEMENT STORE
+                        - generic [ref=e3572]:
+                          - paragraph [ref=e3573]: "Location : Punjab"
+                          - paragraph [ref=e3574]: "About : Punjab Iron & Cement Store is a well-known business based in Mullanpur, Ludhiana, Punjab, India. They specialize in the wholesale and retail distribution of various iron and cement products."
+                      - generic [ref=e3575]:
+                        - link "> View Details" [ref=e3576] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4233
+                        - link "> Contact Info" [ref=e3577] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e3578]:
+                    - generic [ref=e3580]:
+                      - checkbox "By South Infra Steel Pvt Ltd" [ref=e3581]
+                      - text: By South Infra Steel Pvt Ltd
+                    - generic [ref=e3583]:
+                      - generic [ref=e3584]:
+                        - heading "South Infra Steel Pvt Ltd" [level=4] [ref=e3585]:
+                          - generic [ref=e3587]: South Infra Steel Pvt Ltd
+                        - generic [ref=e3588]:
+                          - paragraph [ref=e3589]: "Location : Hyderabad, Telangana"
+                          - paragraph [ref=e3590]: "About : South Infra Steel Pvt Ltd is a dynamic and rapidly growing iron and steel supplier operating across the regions of Telangana and Andhra Pradesh India."
+                      - generic [ref=e3591]:
+                        - link "> View Details" [ref=e3592] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4008
+                        - link "> Contact Info" [ref=e3593] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e3594]:
+                    - generic [ref=e3596]:
+                      - checkbox "By Telelin Instruments (India)" [ref=e3597]
+                      - text: By Telelin Instruments (India)
+                    - generic [ref=e3599]:
+                      - generic [ref=e3600]:
+                        - heading "Telelin Instruments (India)" [level=4] [ref=e3601]:
+                          - generic [ref=e3603]: Telelin Instruments (India)
+                        - generic [ref=e3604]:
+                          - paragraph [ref=e3605]: "Location : Mumbai, Maharashtra"
+                          - paragraph [ref=e3606]: "About : Telelin Instruments (India) delivers innovative, reliable, and cost-effective process control instruments with a strong focus on quality, R&D, and customer satisfaction, serving diverse industries like chemical, petrochemical, power, and oil & gas."
+                          - paragraph [ref=e3607]: "Website : www.telelinindia.com"
+                      - generic [ref=e3608]:
+                        - link "> View Details" [ref=e3609] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=14300
+                        - link "> Contact Info" [ref=e3610] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e3611]:
+                    - generic [ref=e3613]:
+                      - checkbox "By HOLMATRO" [ref=e3614]
+                      - text: By HOLMATRO
+                    - generic [ref=e3616]:
+                      - generic [ref=e3617]:
+                        - heading "HOLMATRO" [level=4] [ref=e3618]:
+                          - generic [ref=e3620]: HOLMATRO
+                        - paragraph [ref=e3622]: "About : Holmatro, founded in 1967, specializes in innovative hydraulic equipment for rescue, industrial, and special tactics applications, offering cutting-edge tools like cutters, pumps, and lifting systems."
+                      - generic [ref=e3623]:
+                        - link "> View Details" [ref=e3624] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=5802
+                        - link "> Contact Info" [ref=e3625] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e3626]:
+                    - generic [ref=e3628]:
+                      - checkbox "By HARIOM TRADERS" [ref=e3629]
+                      - text: By HARIOM TRADERS
+                    - generic [ref=e3631]:
+                      - generic [ref=e3632]:
+                        - heading "HARIOM TRADERS" [level=4] [ref=e3633]:
+                          - generic [ref=e3635]: HARIOM TRADERS
+                        - generic [ref=e3636]:
+                          - paragraph [ref=e3637]: "Location : Odisha"
+                          - paragraph [ref=e3638]: "About : HARIOM TRADERS in Odisha is a dealer, trader."
+                      - generic [ref=e3639]:
+                        - link "> View Details" [ref=e3640] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3785
+                        - link "> Contact Info" [ref=e3641] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e3642]:
+                    - generic [ref=e3644]:
+                      - checkbox "By Global Steel & Allied" [ref=e3645]
+                      - text: By Global Steel & Allied
+                    - generic [ref=e3647]:
+                      - generic [ref=e3648]:
+                        - heading "Global Steel & Allied" [level=4] [ref=e3649]:
+                          - generic [ref=e3651]: Global Steel & Allied
+                        - generic [ref=e3652]:
+                          - paragraph [ref=e3653]: "Location : Thiruvananthapuram, Kerala"
+                          - paragraph [ref=e3654]: "About : Global Steel & Allied are a Manufacturer, Wholesaler and Trader of Roofing Sheets, GI/GP Pipes & Structurals, TMT Steel bars, Roofing Accessories and more."
+                      - generic [ref=e3655]:
+                        - link "> View Details" [ref=e3656] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4306
+                        - link "> Contact Info" [ref=e3657] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e3658]:
+                    - generic [ref=e3660]:
+                      - checkbox "By Ganesh Steel Traders" [ref=e3661]
+                      - text: By Ganesh Steel Traders
+                    - generic [ref=e3663]:
+                      - generic [ref=e3664]:
+                        - heading "Ganesh Steel Traders" [level=4] [ref=e3665]:
+                          - generic [ref=e3667]: Ganesh Steel Traders
+                        - generic [ref=e3668]:
+                          - paragraph [ref=e3669]: "Location : Bharuch, Gujarat"
+                          - paragraph [ref=e3670]: "About : Ganesh Steel Traders are dealing in products like Reinforcement Steel Bars, Pipe, Hallow Section, Roofing sheet, Flats, Channels, Angles, Joist, Wire bond, Hr Plates and other specific requirements of Customers."
+                      - generic [ref=e3671]:
+                        - link "> View Details" [ref=e3672] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3959
+                        - link "> Contact Info" [ref=e3673] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e3674]:
+                    - generic [ref=e3676]:
+                      - checkbox "By Bhagirath Steel and Alloys (DELHI)" [ref=e3677]
+                      - text: By Bhagirath Steel and Alloys (DELHI)
+                    - generic [ref=e3679]:
+                      - generic [ref=e3680]:
+                        - heading "Bhagirath Steel and Alloys (DELHI)" [level=4] [ref=e3681]:
+                          - generic [ref=e3683]: Bhagirath Steel and Alloys (DELHI)
+                        - generic [ref=e3684]:
+                          - paragraph [ref=e3685]: "Location : Delhi, Delhi"
+                          - paragraph [ref=e3686]: "About : Bhagirath Steel and Alloys, an ISO 9001:2008 certified company, is a leading manufacturer, stockist, and supplier of stainless steel, carbon steel, and mild steel products, serving industries nationwide with quality and trust."
+                          - paragraph [ref=e3687]: "Website : www.bhagirathsteel.com"
+                      - generic [ref=e3688]:
+                        - link "> View Details" [ref=e3689] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=14631
+                        - link "> Contact Info" [ref=e3690] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e3691]:
+                    - generic [ref=e3693]:
+                      - checkbox "By YAMUNA ENGINEERING" [ref=e3694]
+                      - text: By YAMUNA ENGINEERING
+                    - generic [ref=e3696]:
+                      - generic [ref=e3697]:
+                        - heading "YAMUNA ENGINEERING" [level=4] [ref=e3698]:
+                          - generic [ref=e3700]: YAMUNA ENGINEERING
+                        - generic [ref=e3701]:
+                          - paragraph [ref=e3702]: "Location : Bharuch, Gujarat"
+                          - paragraph [ref=e3703]: "About : Yamuna Engineering Company is a leading manufacturer of equipment and machines for pharmaceuticals, chemicals, cosmetics, and food industries. They are committed to providing quality services."
+                      - generic [ref=e3704]:
+                        - link "> View Details" [ref=e3705] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=350
+                        - link "> Contact Info" [ref=e3706] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e3707]:
+                    - generic [ref=e3709]:
+                      - checkbox "By Akriti Sales Corporation" [ref=e3710]
+                      - text: By Akriti Sales Corporation
+                    - generic [ref=e3712]:
+                      - generic [ref=e3713]:
+                        - heading "Akriti Sales Corporation" [level=4] [ref=e3714]:
+                          - generic [ref=e3716]: Akriti Sales Corporation
+                        - generic [ref=e3717]:
+                          - paragraph [ref=e3718]: "Location : Vadodara, Gujarat"
+                          - paragraph [ref=e3719]: "About : Akriti Sales Corporation is a prominent name in the trading of cement, TMT bars, and structural steel."
+                      - generic [ref=e3720]:
+                        - link "> View Details" [ref=e3721] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3903
+                        - link "> Contact Info" [ref=e3722] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e3723]:
+                    - generic [ref=e3725]:
+                      - checkbox "By MARUTI METAL INDUSTRIES" [ref=e3726]
+                      - text: By MARUTI METAL INDUSTRIES
+                    - generic [ref=e3728]:
+                      - generic [ref=e3729]:
+                        - heading "MARUTI METAL INDUSTRIES" [level=4] [ref=e3730]:
+                          - generic [ref=e3732]: MARUTI METAL INDUSTRIES
+                        - generic [ref=e3733]:
+                          - paragraph [ref=e3734]: "Location : Mumbai, Maharashtra"
+                          - paragraph [ref=e3735]: "About : Maruti Metals Industries, a trusted and certified name in the steel industry with over 40 years of experience. They are an ISO 9001 certified company as a supplier, stockist, distributor, exporter and stockholder of pipes & tubes, sheet/plates and round bar."
+                      - generic [ref=e3736]:
+                        - link "> View Details" [ref=e3737] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=945
+                        - link "> Contact Info" [ref=e3738] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e3739]:
+                    - generic [ref=e3741]:
+                      - checkbox "By KOREA FLANGE CO., LTD." [ref=e3742]
+                      - text: By KOREA FLANGE CO., LTD.
+                    - generic [ref=e3744]:
+                      - generic [ref=e3745]:
+                        - heading "KOREA FLANGE CO., LTD." [level=4] [ref=e3746]:
+                          - generic [ref=e3748]: KOREA FLANGE CO., LTD.
+                        - paragraph [ref=e3750]: "About : KOREA FLANGE CO., LTD. is a South Korean company established in 1974, specializing in manufacturing flanges and various industrial machinery components."
+                      - generic [ref=e3751]:
+                        - link "> View Details" [ref=e3752] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=1849
+                        - link "> Contact Info" [ref=e3753] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e3754]:
+                    - generic [ref=e3756]:
+                      - checkbox "By Hi-Force Hydraulic Tools" [ref=e3757]
+                      - text: By Hi-Force Hydraulic Tools
+                    - generic [ref=e3759]:
+                      - generic [ref=e3760]:
+                        - heading "Hi-Force Hydraulic Tools" [level=4] [ref=e3761]:
+                          - generic [ref=e3763]: Hi-Force Hydraulic Tools
+                        - paragraph [ref=e3765]: "About : Hi-Force, UK’s hydraulic tool leader, offers over 2,000 products and services like rentals, repairs, and ECITB-certified training, serving multiple industries with innovative solutions."
+                      - generic [ref=e3766]:
+                        - link "> View Details" [ref=e3767] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=5760
+                        - link "> Contact Info" [ref=e3768] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e3769]:
+                    - generic [ref=e3771]:
+                      - checkbox "By JRCL STEEL PVT LTD (DISTRIBUTOR OF JSW STEEL LIMITED)" [ref=e3772]
+                      - text: By JRCL STEEL PVT LTD (DISTRIBUTOR OF JSW STEEL LIMITED)
+                    - generic [ref=e3774]:
+                      - generic [ref=e3775]:
+                        - heading "JRCL STEEL PVT LTD (DISTRIBUTOR OF JSW STEEL LIMITED)" [level=4] [ref=e3776]:
+                          - generic [ref=e3778]: JRCL STEEL PVT LTD (DISTRIBUTOR OF JSW STEEL LIMITED)
+                        - generic [ref=e3779]:
+                          - paragraph [ref=e3780]: "Location : Panipat, Haryana"
+                          - paragraph [ref=e3781]: "About : The company is primarily engaged in the supplying and trading of Mild Steel Products & TMT Bars. Built on a strong foundation of core values i.e Transparency, Excellence, Dynamism and Passion for Learning, in a short span, JRCL group has grown multifold over the last four decades."
+                      - generic [ref=e3782]:
+                        - link "> View Details" [ref=e3783] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=1654
+                        - link "> Contact Info" [ref=e3784] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e3785]:
+                    - generic [ref=e3787]:
+                      - checkbox "By Fluid Controls Limited" [ref=e3788]
+                      - text: By Fluid Controls Limited
+                    - generic [ref=e3790]:
+                      - generic [ref=e3791]:
+                        - heading "Fluid Controls Limited" [level=4] [ref=e3792]:
+                          - generic [ref=e3794]: Fluid Controls Limited
+                        - generic [ref=e3795]:
+                          - paragraph [ref=e3796]: "Location : Mumbai, Maharashtra"
+                          - paragraph [ref=e3797]: "About : Fluid Controls Private Limited established in 1974, it offers clients a complete range of instrumentation erection hardware, ranging from instrumentation fittings, valves, manifolds and air headers to DIN pipe clamps, SAE flanges and condensate pots."
+                          - listitem [ref=e3798]: "Quote Recevied : 1"
+                      - generic [ref=e3799]:
+                        - link "> View Details" [ref=e3800] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=1078
+                        - link "> Contact Info" [ref=e3801] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e3802]:
+                    - generic [ref=e3804]:
+                      - checkbox "By Balaji Steel Industries" [ref=e3805]
+                      - text: By Balaji Steel Industries
+                    - generic [ref=e3807]:
+                      - generic [ref=e3808]:
+                        - heading "Balaji Steel Industries" [level=4] [ref=e3809]:
+                          - generic [ref=e3811]: Balaji Steel Industries
+                        - generic [ref=e3812]:
+                          - paragraph [ref=e3813]: "Location : Bengaluru, Karnataka"
+                          - paragraph [ref=e3814]: "About : Balaji Steel Industries specialize in producing a variety of steel products, including ferro alloys, ductile iron pipes etc."
+                      - generic [ref=e3815]:
+                        - link "> View Details" [ref=e3816] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3731
+                        - link "> Contact Info" [ref=e3817] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e3818]:
+                    - generic [ref=e3820]:
+                      - checkbox "By JINDAL IRON AND CEMENT STORE" [ref=e3821]
+                      - text: By JINDAL IRON AND CEMENT STORE
+                    - generic [ref=e3823]:
+                      - generic [ref=e3824]:
+                        - heading "JINDAL IRON AND CEMENT STORE" [level=4] [ref=e3825]:
+                          - generic [ref=e3827]: JINDAL IRON AND CEMENT STORE
+                        - generic [ref=e3828]:
+                          - paragraph [ref=e3829]: "Location : Malerkotla, Punjab"
+                          - paragraph [ref=e3830]: "About : Jindal Iron and Cement Store is a well-known business based in Ludhiana, Punjab, India. They specialize in the wholesale and retail distribution of various iron and cement products."
+                      - generic [ref=e3831]:
+                        - link "> View Details" [ref=e3832] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4263
+                        - link "> Contact Info" [ref=e3833] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e3834]:
+                    - generic [ref=e3836]:
+                      - checkbox "By Nagarjuna Steel Private Limited." [ref=e3837]
+                      - text: By Nagarjuna Steel Private Limited.
+                    - generic [ref=e3839]:
+                      - generic [ref=e3840]:
+                        - heading "Nagarjuna Steel Private Limited." [level=4] [ref=e3841]:
+                          - generic [ref=e3843]: Nagarjuna Steel Private Limited.
+                        - generic [ref=e3844]:
+                          - paragraph [ref=e3845]: "Location : Hyderabad, Telangana"
+                          - paragraph [ref=e3846]: "About : Nagarjuna Steel Private Limited is a top distributor for JSW Steel TMT Bars, JSW Sheets and Cement distributor for JSW Cement, Bharati Cement, Ultratech Cement, Nagarjuna Cement, KCP Cement, Maha Cement across Telangana & Andhra Pradesh."
+                      - generic [ref=e3847]:
+                        - link "> View Details" [ref=e3848] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4035
+                        - link "> Contact Info" [ref=e3849] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e3850]:
+                    - generic [ref=e3852]:
+                      - checkbox "By M Mariappa Nadar Firm" [ref=e3853]
+                      - text: By M Mariappa Nadar Firm
+                    - generic [ref=e3855]:
+                      - generic [ref=e3856]:
+                        - heading "M Mariappa Nadar Firm" [level=4] [ref=e3857]:
+                          - generic [ref=e3859]: M Mariappa Nadar Firm
+                        - generic [ref=e3860]:
+                          - paragraph [ref=e3861]: "Location : Madurai, Tamil Nadu"
+                          - paragraph [ref=e3862]: "About : specializing in the supply of high-quality steel TMT rods for both retailer and wholesaler."
+                      - generic [ref=e3863]:
+                        - link "> View Details" [ref=e3864] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4073
+                        - link "> Contact Info" [ref=e3865] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e3866]:
+                    - generic [ref=e3868]:
+                      - checkbox "By Orion Software Solutions" [ref=e3869]
+                      - text: By Orion Software Solutions
+                    - generic [ref=e3871]:
+                      - generic [ref=e3872]:
+                        - heading "Orion Software Solutions" [level=4] [ref=e3873]:
+                          - generic [ref=e3875]: Orion Software Solutions
+                        - paragraph [ref=e3877]: No information available
+                      - generic [ref=e3878]:
+                        - link "> View Details" [ref=e3879] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=978
+                        - link "> Contact Info" [ref=e3880] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e3881]:
+                    - generic [ref=e3883]:
+                      - checkbox "By Paris Metal" [ref=e3884]
+                      - text: By Paris Metal
+                    - generic [ref=e3886]:
+                      - generic [ref=e3887]:
+                        - heading "Paris Metal" [level=4] [ref=e3888]:
+                          - generic [ref=e3890]: Paris Metal
+                        - generic [ref=e3891]:
+                          - paragraph [ref=e3892]: "Location : Vadodara, Gujarat"
+                          - paragraph [ref=e3893]: "About : Paris Metals is a leading supplier of industrial raw materials, specializing in steel pipe fittings, pipes, and sheets. With 10 years of experience, it serves major industries and government bodies."
+                      - generic [ref=e3894]:
+                        - link "> View Details" [ref=e3895] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3929
+                        - link "> Contact Info" [ref=e3896] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e3897]:
+                    - generic [ref=e3899]:
+                      - checkbox "By SKY FORGE PVT. LTD." [ref=e3900]
+                      - text: By SKY FORGE PVT. LTD.
+                    - generic [ref=e3902]:
+                      - generic [ref=e3903]:
+                        - heading "SKY FORGE PVT. LTD." [level=4] [ref=e3904]:
+                          - generic [ref=e3906]: SKY FORGE PVT. LTD.
+                        - generic [ref=e3907]:
+                          - paragraph [ref=e3908]: "Location : Brisbane, Queensland"
+                          - paragraph [ref=e3909]: "About : Sky Forge Private Limlted was well-established TPI approved manufacturer of metal forgings, pipe fittings, and flanges since 1991. They offer a wide range of customized products in various materials, conforming to international standards."
+                      - generic [ref=e3910]:
+                        - link "> View Details" [ref=e3911] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=2288
+                        - link "> Contact Info" [ref=e3912] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e3913]:
+                    - generic [ref=e3915]:
+                      - checkbox "By TUBE TURN (INDIA) PVT LTD" [ref=e3916]
+                      - text: By TUBE TURN (INDIA) PVT LTD
+                    - generic [ref=e3918]:
+                      - generic [ref=e3919]:
+                        - heading "TUBE TURN (INDIA) PVT LTD" [level=4] [ref=e3920]:
+                          - generic [ref=e3922]: TUBE TURN (INDIA) PVT LTD
+                        - generic [ref=e3923]:
+                          - paragraph [ref=e3924]: "Location : Maharashtra"
+                          - paragraph [ref=e3925]: "About : Tube Turn (India) Pvt Ltd was established in 2000. They are a prominent manufacturer specializing in high-quality pipe fittings and strainers."
+                          - listitem [ref=e3926]: "Quote Recevied : 1"
+                      - generic [ref=e3927]:
+                        - link "> View Details" [ref=e3928] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=207
+                        - link "> Contact Info" [ref=e3929] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e3930]:
+                    - generic [ref=e3932]:
+                      - checkbox "By OFFICINE SANTAFEDE SRL" [ref=e3933]
+                      - text: By OFFICINE SANTAFEDE SRL
+                    - generic [ref=e3935]:
+                      - generic [ref=e3936]:
+                        - heading "OFFICINE SANTAFEDE SRL" [level=4] [ref=e3937]:
+                          - generic [ref=e3939]: OFFICINE SANTAFEDE SRL
+                        - generic [ref=e3940]:
+                          - paragraph [ref=e3941]: "Location : Silchar"
+                          - paragraph [ref=e3942]: "About : Officine Santafede Srl is an Italian company that manufactures iron and steel forging products, including flanges. The Benedetti family founded the company in 1958."
+                          - paragraph [ref=e3943]: "Website : www.officinesantafede.com/en"
+                      - generic [ref=e3944]:
+                        - link "> View Details" [ref=e3945] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=1837
+                        - link "> Contact Info" [ref=e3946] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e3947]:
+                    - generic [ref=e3949]:
+                      - checkbox "By Viraj Profiles Pvt. Ltd. (MUMBAI)" [ref=e3950]
+                      - text: By Viraj Profiles Pvt. Ltd. (MUMBAI)
+                    - generic [ref=e3952]:
+                      - generic [ref=e3953]:
+                        - heading "Viraj Profiles Pvt. Ltd. (MUMBAI)" [level=4] [ref=e3954]:
+                          - generic [ref=e3956]: Viraj Profiles Pvt. Ltd. (MUMBAI)
+                        - generic [ref=e3957]:
+                          - paragraph [ref=e3958]: "Location : Mumbai, Maharashtra"
+                          - paragraph [ref=e3959]: "About : Established in 1992, Viraj Profiles Pvt. Ltd is one of the largest manufacturers and exporters of Stainless Steel long products in the world.the company is exporting its stainless steel products. (Wire Rods, Wires, Welding Wires, Flanges, Fasteners, Bright Bars and Profiles)"
+                      - generic [ref=e3960]:
+                        - link "> View Details" [ref=e3961] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=644
+                        - link "> Contact Info" [ref=e3962] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e3963]:
+                    - generic [ref=e3965]:
+                      - checkbox "By APEX FASTENERS, Inc" [ref=e3966]
+                      - text: By APEX FASTENERS, Inc
+                    - generic [ref=e3968]:
+                      - generic [ref=e3969]:
+                        - heading "APEX FASTENERS, Inc" [level=4] [ref=e3970]:
+                          - generic [ref=e3972]: APEX FASTENERS, Inc
+                        - paragraph [ref=e3974]: "About : Apex Fasteners is a wholesale importer and distributor specializing in fasteners and electronic hardware.serves OEM manufacturers and large distribution companies with custom-made fastener solutions."
+                      - generic [ref=e3975]:
+                        - link "> View Details" [ref=e3976] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=5799
+                        - link "> Contact Info" [ref=e3977] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e3978]:
+                    - generic [ref=e3980]:
+                      - checkbox "By Metalxperts (India) Pvt. Ltd." [ref=e3981]
+                      - text: By Metalxperts (India) Pvt. Ltd.
+                    - generic [ref=e3983]:
+                      - generic [ref=e3984]:
+                        - heading "Metalxperts (India) Pvt. Ltd." [level=4] [ref=e3985]:
+                          - generic [ref=e3987]: Metalxperts (India) Pvt. Ltd.
+                        - generic [ref=e3988]:
+                          - paragraph [ref=e3989]: "Location : Gandhinagar, Gujarat"
+                          - paragraph [ref=e3990]: "About : MetalXperts is a new-age trading and distribution company specialising in industrial raw materials & ancillary services."
+                      - generic [ref=e3991]:
+                        - link "> View Details" [ref=e3992] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3989
+                        - link "> Contact Info" [ref=e3993] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e3994]:
+                    - generic [ref=e3996]:
+                      - checkbox "By Venkatesh Trading Corporation" [ref=e3997]
+                      - text: By Venkatesh Trading Corporation
+                    - generic [ref=e3999]:
+                      - generic [ref=e4000]:
+                        - heading "Venkatesh Trading Corporation" [level=4] [ref=e4001]:
+                          - generic [ref=e4003]: Venkatesh Trading Corporation
+                        - generic [ref=e4004]:
+                          - paragraph [ref=e4005]: "Location : Aurangabad, Maharashtra"
+                          - paragraph [ref=e4006]: "About : Venkatesh Trading Corporation - Wholesale Trader of mechanical products, roofing sheets & pipe lines since 1998 in Aurangabad, Maharashtra."
+                      - generic [ref=e4007]:
+                        - link "> View Details" [ref=e4008] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=6067
+                        - link "> Contact Info" [ref=e4009] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e4010]:
+                    - generic [ref=e4012]:
+                      - checkbox "By Royal Tube Company" [ref=e4013]
+                      - text: By Royal Tube Company
+                    - generic [ref=e4015]:
+                      - generic [ref=e4016]:
+                        - heading "Royal Tube Company" [level=4] [ref=e4017]:
+                          - generic [ref=e4019]: Royal Tube Company
+                        - generic [ref=e4020]:
+                          - paragraph [ref=e4021]: "Location : New Delhi, Delhi"
+                          - paragraph [ref=e4022]: "About : Royal Tube Company are wholesale of construction materials, hardware, plumbing and heating equipment and supplies, Management consultancy activities."
+                      - generic [ref=e4023]:
+                        - link "> View Details" [ref=e4024] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4925
+                        - link "> Contact Info" [ref=e4025] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e4026]:
+                    - generic [ref=e4028]:
+                      - checkbox "By HYDRO TRADING" [ref=e4029]
+                      - text: By HYDRO TRADING
+                    - generic [ref=e4031]:
+                      - generic [ref=e4032]:
+                        - heading "HYDRO TRADING" [level=4] [ref=e4033]:
+                          - generic [ref=e4035]: HYDRO TRADING
+                        - generic [ref=e4036]:
+                          - paragraph [ref=e4037]: "Location : Bhavnagar, Gujarat"
+                          - paragraph [ref=e4038]: "About : Dealer of LAKSHYA POWERTECH LTD"
+                      - generic [ref=e4039]:
+                        - link "> View Details" [ref=e4040] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=10979
+                        - link "> Contact Info" [ref=e4041] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e4042]:
+                    - generic [ref=e4044]:
+                      - checkbox "By M.K.Steel Corporation" [ref=e4045]
+                      - text: By M.K.Steel Corporation
+                    - generic [ref=e4047]:
+                      - generic [ref=e4048]:
+                        - heading "M.K.Steel Corporation" [level=4] [ref=e4049]:
+                          - generic [ref=e4051]: M.K.Steel Corporation
+                        - generic [ref=e4052]:
+                          - paragraph [ref=e4053]: "Location : Mumbai, Maharashtra"
+                          - paragraph [ref=e4054]: "About : M.K.Steel Corporation are a renowned stockist and supplier of a wide range of Stainless Steel Products."
+                      - generic [ref=e4055]:
+                        - link "> View Details" [ref=e4056] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3786
+                        - link "> Contact Info" [ref=e4057] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e4058]:
+                    - generic [ref=e4060]:
+                      - checkbox "By keeran pvt ltd" [ref=e4061]
+                      - text: By keeran pvt ltd
+                    - generic [ref=e4063]:
+                      - generic [ref=e4064]:
+                        - heading "keeran pvt ltd" [level=4] [ref=e4065]:
+                          - generic [ref=e4067]: keeran pvt ltd
+                        - paragraph [ref=e4069]: No information available
+                      - generic [ref=e4070]:
+                        - link "> View Details" [ref=e4071] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=1461
+                        - link "> Contact Info" [ref=e4072] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e4073]:
+                    - generic [ref=e4075]:
+                      - checkbox "By Dania Hygiene General Trading Company (WLL)" [ref=e4076]
+                      - text: By Dania Hygiene General Trading Company (WLL)
+                    - generic [ref=e4078]:
+                      - generic [ref=e4079]:
+                        - heading "Dania Hygiene General Trading Company (WLL)" [level=4] [ref=e4080]:
+                          - generic [ref=e4082]: Dania Hygiene General Trading Company (WLL)
+                        - paragraph [ref=e4084]: "About : They are registered as equipment and material supplier for oil sector such as Kuwait Oil Company (KOC), Kuwait National Petroleum Company (KNPC), Equate Petrochemicals and Petrochemicals Industries Co (PIC)."
+                      - generic [ref=e4085]:
+                        - link "> View Details" [ref=e4086] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4713
+                        - link "> Contact Info" [ref=e4087] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e4088]:
+                    - generic [ref=e4090]:
+                      - checkbox "By GLOBE TECH" [ref=e4091]
+                      - text: By GLOBE TECH
+                    - generic [ref=e4093]:
+                      - generic [ref=e4094]:
+                        - heading "GLOBE TECH" [level=4] [ref=e4095]:
+                          - generic [ref=e4097]: GLOBE TECH
+                        - generic [ref=e4098]:
+                          - paragraph [ref=e4099]: "Location : Coimbatore, Tamil Nadu"
+                          - paragraph [ref=e4100]: "About : GLOBE TECH provide top-quality iron and steel products, including TMT bars, angles, channels, joists, sheets, pipes, plates, and binding wire."
+                      - generic [ref=e4101]:
+                        - link "> View Details" [ref=e4102] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4123
+                        - link "> Contact Info" [ref=e4103] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e4104]:
+                    - generic [ref=e4106]:
+                      - checkbox "By INOXFUCINE S.P.A" [ref=e4107]
+                      - text: By INOXFUCINE S.P.A
+                    - generic [ref=e4109]:
+                      - generic [ref=e4110]:
+                        - heading "INOXFUCINE S.P.A" [level=4] [ref=e4111]:
+                          - generic [ref=e4113]: INOXFUCINE S.P.A
+                        - paragraph [ref=e4115]: "About : Inoxfucine S.p.A. was founded in 1963, Company specializes in open die forging, rolling, stamping, and relevant machining work of materials."
+                      - generic [ref=e4116]:
+                        - link "> View Details" [ref=e4117] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=1086
+                        - link "> Contact Info" [ref=e4118] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e4119]:
+                    - generic [ref=e4121]:
+                      - checkbox "By Mahalaxmi Trading Corporation" [ref=e4122]
+                      - text: By Mahalaxmi Trading Corporation
+                    - generic [ref=e4124]:
+                      - generic [ref=e4125]:
+                        - heading "Mahalaxmi Trading Corporation" [level=4] [ref=e4126]:
+                          - generic [ref=e4128]: Mahalaxmi Trading Corporation
+                        - generic [ref=e4129]:
+                          - paragraph [ref=e4130]: "Location : Nagpur, Maharashtra"
+                          - paragraph [ref=e4131]: "About : Mahalaxmi Trading Corporation is a leading steel trading company since 1970, strong industry ties, advanced warehousing, a rolling mill, and a commitment to integrity and customer satisfaction."
+                      - generic [ref=e4132]:
+                        - link "> View Details" [ref=e4133] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3851
+                        - link "> Contact Info" [ref=e4134] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e4135]:
+                    - generic [ref=e4137]:
+                      - checkbox "By Akshaya Steels" [ref=e4138]
+                      - text: By Akshaya Steels
+                    - generic [ref=e4140]:
+                      - generic [ref=e4141]:
+                        - heading "Akshaya Steels" [level=4] [ref=e4142]:
+                          - generic [ref=e4144]: Akshaya Steels
+                        - generic [ref=e4145]:
+                          - paragraph [ref=e4146]: "Location : Chennai, Tamil Nadu"
+                          - paragraph [ref=e4147]: "About : Akshaya Steels, a trusted Chennai-based importer and supplier, offering MS pipes, mild steel sheets, and more with top-quality service."
+                      - generic [ref=e4148]:
+                        - link "> View Details" [ref=e4149] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4145
+                        - link "> Contact Info" [ref=e4150] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e4151]:
+                    - generic [ref=e4153]:
+                      - checkbox "By Sawan Engineers Pvt. Ltd." [ref=e4154]
+                      - text: By Sawan Engineers Pvt. Ltd.
+                    - generic [ref=e4156]:
+                      - generic [ref=e4157]:
+                        - heading "Sawan Engineers Pvt. Ltd." [level=4] [ref=e4158]:
+                          - generic [ref=e4160]: Sawan Engineers Pvt. Ltd.
+                        - generic [ref=e4161]:
+                          - paragraph [ref=e4162]: "Location : Vadodara, Gujarat"
+                          - paragraph [ref=e4163]: "About : Sawan Engineers Pvt. Ltd. was established in 1996. They are a reputable manufacturer of products, including elbows, tees, bends, flanges, and forged fittings."
+                      - generic [ref=e4164]:
+                        - link "> View Details" [ref=e4165] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=839
+                        - link "> Contact Info" [ref=e4166] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e4167]:
+                    - generic [ref=e4169]:
+                      - checkbox "By LAXMI STEELS" [ref=e4170]
+                      - text: By LAXMI STEELS
+                    - generic [ref=e4172]:
+                      - generic [ref=e4173]:
+                        - heading "LAXMI STEELS" [level=4] [ref=e4174]:
+                          - generic [ref=e4176]: LAXMI STEELS
+                        - generic [ref=e4177]:
+                          - paragraph [ref=e4178]: "Location : Greater-Noida, Uttar Pradesh"
+                          - paragraph [ref=e4179]: "About : Laxmi Steels is a leading distributor of steel products and cement based in Greater Noida, Uttar Pradesh, India. Established in 2022, the company has quickly gained a reputation for delivering high-quality products and exceptional services. Their product range includes: TMT Bars, Structural Steel, Steel Sheets and Plates, Steel Pipes."
+                      - generic [ref=e4180]:
+                        - link "> View Details" [ref=e4181] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4201
+                        - link "> Contact Info" [ref=e4182] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e4183]:
+                    - generic [ref=e4185]:
+                      - checkbox "By Goodluck India Limited / Good Luck Steel Tubes" [ref=e4186]
+                      - text: By Goodluck India Limited / Good Luck Steel Tubes
+                    - generic [ref=e4188]:
+                      - generic [ref=e4189]:
+                        - heading "Goodluck India Limited / Good Luck Steel Tubes" [level=4] [ref=e4190]:
+                          - generic [ref=e4192]: Goodluck India Limited / Good Luck Steel Tubes
+                        - generic [ref=e4193]:
+                          - paragraph [ref=e4194]: "Location : Uttar Pradesh"
+                          - paragraph [ref=e4195]: "About : Goodluck India Limited, commonly known as Goodluck Steel Tubes was established in 1986. They are a prominent manufacturer and exporter of ERW Steel Pipes, Hollow Sections, CR Coils, CRCA Sheets and Pipes, Galvanized Coils, CDW Tubes, Forgings & Flanges, Telecom & Transmission Line Towers, Substation Structure, Bridges for Road & Railways and Road Safety Equipment's."
+                      - generic [ref=e4196]:
+                        - link "> View Details" [ref=e4197] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=318
+                        - link "> Contact Info" [ref=e4198] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e4199]:
+                    - generic [ref=e4201]:
+                      - checkbox "By AGARWAL BROTHERS" [ref=e4202]
+                      - text: By AGARWAL BROTHERS
+                    - generic [ref=e4204]:
+                      - generic [ref=e4205]:
+                        - heading "AGARWAL BROTHERS" [level=4] [ref=e4206]:
+                          - generic [ref=e4208]: AGARWAL BROTHERS
+                        - generic [ref=e4209]:
+                          - paragraph [ref=e4210]: "Location : Angul, Odisha"
+                          - paragraph [ref=e4211]: "About : Agarwal Brothers is involved in the supplier and trader."
+                      - generic [ref=e4212]:
+                        - link "> View Details" [ref=e4213] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3900
+                        - link "> Contact Info" [ref=e4214] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e4215]:
+                    - generic [ref=e4217]:
+                      - checkbox "By Ghasiram Baijnath Group" [ref=e4218]
+                      - text: By Ghasiram Baijnath Group
+                    - generic [ref=e4220]:
+                      - generic [ref=e4221]:
+                        - heading "Ghasiram Baijnath Group" [level=4] [ref=e4222]:
+                          - generic [ref=e4224]: Ghasiram Baijnath Group
+                        - generic [ref=e4225]:
+                          - paragraph [ref=e4226]: "Location : Gwalior, Madhya Pradesh"
+                          - paragraph [ref=e4227]: "About : Ghasiram Baijnath is a prominent steel trading and fabrication company based in Gwalior, Madhya Pradesh, India. They specialize in providing high-quality steel products and services."
+                      - generic [ref=e4228]:
+                        - link "> View Details" [ref=e4229] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3923
+                        - link "> Contact Info" [ref=e4230] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e4231]:
+                    - generic [ref=e4233]:
+                      - checkbox "By KUNJ FORGINGS PVT. LTD" [ref=e4234]
+                      - text: By KUNJ FORGINGS PVT. LTD
+                    - generic [ref=e4236]:
+                      - generic [ref=e4237]:
+                        - heading "KUNJ FORGINGS PVT. LTD" [level=4] [ref=e4238]:
+                          - generic [ref=e4240]: KUNJ FORGINGS PVT. LTD
+                        - generic [ref=e4241]:
+                          - paragraph [ref=e4242]: "Location : Uttar Pradesh"
+                          - paragraph [ref=e4243]: "About : Kunj Forgings was established in the year of 1981.Kunj Forgings is one of the technology leaders in the forging industry providing the highest quality of products and services and being a one stop solution to cater to all your forging needs."
+                      - generic [ref=e4244]:
+                        - link "> View Details" [ref=e4245] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=191
+                        - link "> Contact Info" [ref=e4246] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e4247]:
+                    - generic [ref=e4249]:
+                      - checkbox "By JK And Sons" [ref=e4250]
+                      - text: By JK And Sons
+                    - generic [ref=e4252]:
+                      - generic [ref=e4253]:
+                        - heading "JK And Sons" [level=4] [ref=e4254]:
+                          - generic [ref=e4256]: JK And Sons
+                        - generic [ref=e4257]:
+                          - paragraph [ref=e4258]: "Location : Rawatbhata, Rajasthan"
+                          - paragraph [ref=e4259]: "About : J.K. And Sons are known for their expertise in the wholesale of construction materials, hardware, plumbing, and heating equipment and supplies. They also manufacture basic iron and steel products."
+                      - generic [ref=e4260]:
+                        - link "> View Details" [ref=e4261] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3806
+                        - link "> Contact Info" [ref=e4262] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e4263]:
+                    - generic [ref=e4265]:
+                      - checkbox "By SteelonClick Services Pvt Ltd." [ref=e4266]
+                      - text: By SteelonClick Services Pvt Ltd.
+                    - generic [ref=e4268]:
+                      - generic [ref=e4269]:
+                        - heading "SteelonClick Services Pvt Ltd." [level=4] [ref=e4270]:
+                          - generic [ref=e4272]: SteelonClick Services Pvt Ltd.
+                        - generic [ref=e4273]:
+                          - paragraph [ref=e4274]: "Location : New Delhi, Delhi"
+                          - paragraph [ref=e4275]: "About : SteelonClick Services Pvt Ltd. is a modern steel marketplace based in New Delhi, India. Established in 2022, the company aims to revolutionize the traditional steel purchasing process."
+                      - generic [ref=e4276]:
+                        - link "> View Details" [ref=e4277] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4112
+                        - link "> Contact Info" [ref=e4278] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e4279]:
+                    - generic [ref=e4281]:
+                      - checkbox "By BHEESHMA METALS" [ref=e4282]
+                      - text: By BHEESHMA METALS
+                    - generic [ref=e4284]:
+                      - generic [ref=e4285]:
+                        - heading "BHEESHMA METALS" [level=4] [ref=e4286]:
+                          - generic [ref=e4288]: BHEESHMA METALS
+                        - generic [ref=e4289]:
+                          - paragraph [ref=e4290]: "Location : Bengaluru, Karnataka"
+                          - paragraph [ref=e4291]: "About : BHEESHMA METALS, established in 2012, is a leading supplier and prominent stockist of a diverse range of steel products, offering over 500 varieties including Angles, Channels, Beams, MS Black Pipes, TMT Bars, MS Plates, Sheets, and Coils."
+                      - generic [ref=e4292]:
+                        - link "> View Details" [ref=e4293] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3718
+                        - link "> Contact Info" [ref=e4294] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e4295]:
+                    - generic [ref=e4297]:
+                      - checkbox "By ARM Sons" [ref=e4298]
+                      - text: By ARM Sons
+                    - generic [ref=e4300]:
+                      - generic [ref=e4301]:
+                        - heading "ARM Sons" [level=4] [ref=e4302]:
+                          - generic [ref=e4304]: ARM Sons
+                        - generic [ref=e4305]:
+                          - paragraph [ref=e4306]: "Location : Pudukkottai, Tamil Nadu"
+                          - paragraph [ref=e4307]: "About : ARM Sons, Pudukkottai’s largest steel and cement dealer since 1976."
+                      - generic [ref=e4308]:
+                        - link "> View Details" [ref=e4309] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4069
+                        - link "> Contact Info" [ref=e4310] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e4311]:
+                    - generic [ref=e4313]:
+                      - checkbox "By Sara Sae Private Limited (REGISTERED OFFICE, DELHI)" [ref=e4314]
+                      - text: By Sara Sae Private Limited (REGISTERED OFFICE, DELHI)
+                    - generic [ref=e4316]:
+                      - generic [ref=e4317]:
+                        - heading "Sara Sae Private Limited (REGISTERED OFFICE, DELHI)" [level=4] [ref=e4318]:
+                          - generic [ref=e4320]: Sara Sae Private Limited (REGISTERED OFFICE, DELHI)
+                        - paragraph [ref=e4322]: "About : Sara Sae Private Limited, specializes in manufacturing oilfield equipment like hammer unions, swivel joints, and hydraulic tongs, adhering to API standards for global distribution."
+                      - generic [ref=e4323]:
+                        - link "> View Details" [ref=e4324] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4835
+                        - link "> Contact Info" [ref=e4325] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e4326]:
+                    - generic [ref=e4328]:
+                      - checkbox "By DEEPAK ENTERPRISES, RANCHI (C.P. OF KEI Industries Ltd.)" [ref=e4329]
+                      - text: By DEEPAK ENTERPRISES, RANCHI (C.P. OF KEI Industries Ltd.)
+                    - generic [ref=e4331]:
+                      - generic [ref=e4332]:
+                        - heading "DEEPAK ENTERPRISES, RANCHI (C.P. OF KEI Industries Ltd.)" [level=4] [ref=e4333]:
+                          - generic [ref=e4335]: DEEPAK ENTERPRISES, RANCHI (C.P. OF KEI Industries Ltd.)
+                        - generic [ref=e4336]:
+                          - paragraph [ref=e4337]: "Location : Ranchi, Jharkhand"
+                          - paragraph [ref=e4338]: "About : DEEPAK ENTERPRISES, RANCHI is a Channel Partner of KEI Industries Ltd."
+                      - generic [ref=e4339]:
+                        - link "> View Details" [ref=e4340] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=9339
+                        - link "> Contact Info" [ref=e4341] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e4342]:
+                    - generic [ref=e4344]:
+                      - checkbox "By Sree Durga Steels" [ref=e4345]
+                      - text: By Sree Durga Steels
+                    - generic [ref=e4347]:
+                      - generic [ref=e4348]:
+                        - heading "Sree Durga Steels" [level=4] [ref=e4349]:
+                          - generic [ref=e4351]: Sree Durga Steels
+                        - generic [ref=e4352]:
+                          - paragraph [ref=e4353]: "Location : Bengaluru, Karnataka"
+                          - paragraph [ref=e4354]: "About : Sree Durga Steels is an authorized dealer of Tata Structura products, specializing in steel construction materials."
+                      - generic [ref=e4355]:
+                        - link "> View Details" [ref=e4356] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3955
+                        - link "> Contact Info" [ref=e4357] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e4358]:
+                    - generic [ref=e4360]:
+                      - checkbox "By BHARAT FORGE & PRESS INDUSTRIES BARODA" [ref=e4361]
+                      - text: By BHARAT FORGE & PRESS INDUSTRIES BARODA
+                    - generic [ref=e4363]:
+                      - generic [ref=e4364]:
+                        - heading "BHARAT FORGE & PRESS INDUSTRIES BARODA" [level=4] [ref=e4365]:
+                          - generic [ref=e4367]: BHARAT FORGE & PRESS INDUSTRIES BARODA
+                        - generic [ref=e4368]:
+                          - paragraph [ref=e4369]: "Location : Vadodara, Gujarat"
+                          - paragraph [ref=e4370]: "About : Bharat Forge & Press Industries is a leading manufacturer that deals with pipe fittings, flanges, and other products."
+                      - generic [ref=e4371]:
+                        - link "> View Details" [ref=e4372] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=758
+                        - link "> Contact Info" [ref=e4373] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e4374]:
+                    - generic [ref=e4376]:
+                      - checkbox "By Manish Hardware" [ref=e4377]
+                      - text: By Manish Hardware
+                    - generic [ref=e4379]:
+                      - generic [ref=e4380]:
+                        - heading "Manish Hardware" [level=4] [ref=e4381]:
+                          - generic [ref=e4383]: Manish Hardware
+                        - generic [ref=e4384]:
+                          - paragraph [ref=e4385]: "Location : Washim, Maharashtra"
+                          - paragraph [ref=e4386]: "About : Wholesale of construction materials, hardware, plumbing and heating equipment and supplies ."
+                      - generic [ref=e4387]:
+                        - link "> View Details" [ref=e4388] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3887
+                        - link "> Contact Info" [ref=e4389] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e4390]:
+                    - generic [ref=e4392]:
+                      - checkbox "By ANGGERIK LAKSANA (I) PVT. LTD" [ref=e4393]
+                      - text: By ANGGERIK LAKSANA (I) PVT. LTD
+                    - generic [ref=e4395]:
+                      - generic [ref=e4396]:
+                        - heading "ANGGERIK LAKSANA (I) PVT. LTD" [level=4] [ref=e4397]:
+                          - generic [ref=e4399]: ANGGERIK LAKSANA (I) PVT. LTD
+                        - generic [ref=e4400]:
+                          - paragraph [ref=e4401]: "Location : Mumbai, Maharashtra"
+                          - paragraph [ref=e4402]: "About : Anggerik Laksana (India) Private Limited was incorporated on 2012. They specializes in producing a wide range of Pipe Fittings and Flanges for the Oil & Gas market in India and its sub-continents."
+                      - generic [ref=e4403]:
+                        - link "> View Details" [ref=e4404] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=1918
+                        - link "> Contact Info" [ref=e4405] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e4406]:
+                    - generic [ref=e4408]:
+                      - checkbox "By Moti Ram Rattan Lal TMT Bar" [ref=e4409]
+                      - text: By Moti Ram Rattan Lal TMT Bar
+                    - generic [ref=e4411]:
+                      - generic [ref=e4412]:
+                        - heading "Moti Ram Rattan Lal TMT Bar" [level=4] [ref=e4413]:
+                          - generic [ref=e4415]: Moti Ram Rattan Lal TMT Bar
+                        - generic [ref=e4416]:
+                          - paragraph [ref=e4417]: "Location : Firozpur, Punjab"
+                          - paragraph [ref=e4418]: "About : Punjab Iron & Cement Store is a well-known business based in Mullanpur, Ludhiana, Punjab, India. They specialize in the wholesale and retail distribution of various iron and cement products."
+                      - generic [ref=e4419]:
+                        - link "> View Details" [ref=e4420] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4238
+                        - link "> Contact Info" [ref=e4421] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e4422]:
+                    - generic [ref=e4424]:
+                      - checkbox "By R.N.GUPTA & CO. LTD" [ref=e4425]
+                      - text: By R.N.GUPTA & CO. LTD
+                    - generic [ref=e4427]:
+                      - generic [ref=e4428]:
+                        - heading "R.N.GUPTA & CO. LTD" [level=4] [ref=e4429]:
+                          - generic [ref=e4431]: R.N.GUPTA & CO. LTD
+                        - generic [ref=e4432]:
+                          - paragraph [ref=e4433]: "Location : Ludhiana, Punjab"
+                          - paragraph [ref=e4434]: "About : R.N.Gupta and Company Limited operates as a manufacturer and exporter of steel products.The Company provides forging and machine parts, flanges and pipe fittings, automotive axles, and construction and material handling components."
+                      - generic [ref=e4435]:
+                        - link "> View Details" [ref=e4436] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3346
+                        - link "> Contact Info" [ref=e4437] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e4438]:
+                    - generic [ref=e4440]:
+                      - checkbox "By Uma Shanker Khandelwal Forging Limited" [ref=e4441]
+                      - text: By Uma Shanker Khandelwal Forging Limited
+                    - generic [ref=e4443]:
+                      - generic [ref=e4444]:
+                        - heading "Uma Shanker Khandelwal Forging Limited" [level=4] [ref=e4445]:
+                          - generic [ref=e4447]: Uma Shanker Khandelwal Forging Limited
+                        - generic [ref=e4448]:
+                          - paragraph [ref=e4449]: "Location : New Delhi, Delhi"
+                          - paragraph [ref=e4450]: "About : Uma Shanker Khandelwal Forging Limited was incepted in 1994. They specialize in manufacturing steel forgings, carbon steel forgings, and alloy steel forgings."
+                      - generic [ref=e4451]:
+                        - link "> View Details" [ref=e4452] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=2396
+                        - link "> Contact Info" [ref=e4453] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e4454]:
+                    - generic [ref=e4456]:
+                      - checkbox "By Vp Enterprises" [ref=e4457]
+                      - text: By Vp Enterprises
+                    - generic [ref=e4459]:
+                      - generic [ref=e4460]:
+                        - heading "Vp Enterprises" [level=4] [ref=e4461]:
+                          - generic [ref=e4463]: Vp Enterprises
+                        - generic [ref=e4464]:
+                          - paragraph [ref=e4465]: "Location : Bengaluru, Karnataka"
+                          - paragraph [ref=e4466]: "About : Vp Enterprises providing a commendable range of highly durable TMT bars."
+                      - generic [ref=e4467]:
+                        - link "> View Details" [ref=e4468] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3695
+                        - link "> Contact Info" [ref=e4469] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e4470]:
+                    - generic [ref=e4472]:
+                      - checkbox "By FitTech Industries Pvt. Ltd. (THANE)" [ref=e4473]
+                      - text: By FitTech Industries Pvt. Ltd. (THANE)
+                    - generic [ref=e4475]:
+                      - generic [ref=e4476]:
+                        - heading "FitTech Industries Pvt. Ltd. (THANE)" [level=4] [ref=e4477]:
+                          - generic [ref=e4479]: FitTech Industries Pvt. Ltd. (THANE)
+                        - generic [ref=e4480]:
+                          - paragraph [ref=e4481]: "Location : Thane, Maharashtra"
+                          - paragraph [ref=e4482]: "About : FitTech Industries was established in 1982. That company specializes in manufacturing stainless steel, carbon steel, and alloy steel pipe fittings and flanges."
+                      - generic [ref=e4483]:
+                        - link "> View Details" [ref=e4484] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=813
+                        - link "> Contact Info" [ref=e4485] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e4486]:
+                    - generic [ref=e4488]:
+                      - checkbox "By SRI KUMARAN STEELS INDIA PRIVATE LIMITED" [ref=e4489]
+                      - text: By SRI KUMARAN STEELS INDIA PRIVATE LIMITED
+                    - generic [ref=e4491]:
+                      - generic [ref=e4492]:
+                        - heading "SRI KUMARAN STEELS INDIA PRIVATE LIMITED" [level=4] [ref=e4493]:
+                          - generic [ref=e4495]: SRI KUMARAN STEELS INDIA PRIVATE LIMITED
+                        - generic [ref=e4496]:
+                          - paragraph [ref=e4497]: "Location : Tiruppur, Tamil Nadu"
+                          - paragraph [ref=e4498]: "About : SRI KUMARAN TMT, the crown jewel of Steel manufacturing is a renowned brand that produces solid elegant steel bars."
+                      - generic [ref=e4499]:
+                        - link "> View Details" [ref=e4500] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4002
+                        - link "> Contact Info" [ref=e4501] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e4502]:
+                    - generic [ref=e4504]:
+                      - checkbox "By Varma Steels Pvt. Ltd." [ref=e4505]
+                      - text: By Varma Steels Pvt. Ltd.
+                    - generic [ref=e4507]:
+                      - generic [ref=e4508]:
+                        - heading "Varma Steels Pvt. Ltd." [level=4] [ref=e4509]:
+                          - generic [ref=e4511]: Varma Steels Pvt. Ltd.
+                        - generic [ref=e4512]:
+                          - paragraph [ref=e4513]: "Location : Hyderabad, Telangana"
+                          - paragraph [ref=e4514]: "About : Varma Steels Pvt LTD was Established in 1998 . Varma TMT Fe 500 Steel is a leading Indian manufacturer, known for high-quality steel, excellent service, and competitive pricing, supplying building materials."
+                      - generic [ref=e4515]:
+                        - link "> View Details" [ref=e4516] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4167
+                        - link "> Contact Info" [ref=e4517] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e4518]:
+                    - generic [ref=e4520]:
+                      - checkbox "By MG Trade Services ( India ) Private Limited (OFFICIAL DISTRIBUTOR OF MGI)" [ref=e4521]
+                      - text: By MG Trade Services ( India ) Private Limited (OFFICIAL DISTRIBUTOR OF MGI)
+                    - generic [ref=e4523]:
+                      - generic [ref=e4524]:
+                        - heading "MG Trade Services ( India ) Private Limited (OFFICIAL DISTRIBUTOR OF MGI)" [level=4] [ref=e4525]:
+                          - generic [ref=e4527]: MG Trade Services ( India ) Private Limited (OFFICIAL DISTRIBUTOR OF MGI)
+                        - generic [ref=e4528]:
+                          - paragraph [ref=e4529]: "Location : Noida, Uttar Pradesh"
+                          - paragraph [ref=e4530]: "About : MG Trade Services (India) Pvt. Ltd. (in short mg india) was established in New Delhi in September 1984."
+                      - generic [ref=e4531]:
+                        - link "> View Details" [ref=e4532] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=7877
+                        - link "> Contact Info" [ref=e4533] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e4534]:
+                    - generic [ref=e4536]:
+                      - checkbox "By Alleima" [ref=e4537]
+                      - text: By Alleima
+                    - generic [ref=e4539]:
+                      - generic [ref=e4540]:
+                        - heading "Alleima" [level=4] [ref=e4541]:
+                          - generic [ref=e4543]: Alleima
+                        - paragraph [ref=e4545]: "About : They develop high value-added products in advanced stainless steels as well as products for industrial heating."
+                      - generic [ref=e4546]:
+                        - link "> View Details" [ref=e4547] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4817
+                        - link "> Contact Info" [ref=e4548] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e4549]:
+                    - generic [ref=e4551]:
+                      - checkbox "By Brandstock Solutions LLP" [ref=e4552]
+                      - text: By Brandstock Solutions LLP
+                    - generic [ref=e4554]:
+                      - generic [ref=e4555]:
+                        - heading "Brandstock Solutions LLP" [level=4] [ref=e4556]:
+                          - generic [ref=e4558]: Brandstock Solutions LLP
+                        - generic [ref=e4559]:
+                          - paragraph [ref=e4560]: "Location : Thane, Maharashtra"
+                          - paragraph [ref=e4561]: "About : Brandstock Solutions LLP is a highly acclaimed manufacturer and supplier of all ferrous and non-ferrous metal products like Pipes, Tubes, Flanges, Buttwelded Pipe Fittings, Forged Fittings, Tube Fittings, Sheets, Plates & Coils, Bars, Fastners etc."
+                      - generic [ref=e4562]:
+                        - link "> View Details" [ref=e4563] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=7364
+                        - link "> Contact Info" [ref=e4564] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e4565]:
+                    - generic [ref=e4567]:
+                      - checkbox "By Norma (India) Limited" [ref=e4568]
+                      - text: By Norma (India) Limited
+                    - generic [ref=e4570]:
+                      - generic [ref=e4571]:
+                        - heading "Norma (India) Limited" [level=4] [ref=e4572]:
+                          - generic [ref=e4574]: Norma (India) Limited
+                        - generic [ref=e4575]:
+                          - paragraph [ref=e4576]: "Location : Ghaziabad, Uttar Pradesh"
+                          - paragraph [ref=e4577]: "About : Norma (India) Limited, based in Uttar Pradesh, specializes in manufacturing heavy and large forgings, including a variety of flanges for diverse industries. Established in 1985,"
+                      - generic [ref=e4578]:
+                        - link "> View Details" [ref=e4579] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=1830
+                        - link "> Contact Info" [ref=e4580] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e4581]:
+                    - generic [ref=e4583]:
+                      - checkbox "By Ramdev Steel India" [ref=e4584]
+                      - text: By Ramdev Steel India
+                    - generic [ref=e4586]:
+                      - generic [ref=e4587]:
+                        - heading "Ramdev Steel India" [level=4] [ref=e4588]:
+                          - generic [ref=e4590]: Ramdev Steel India
+                        - generic [ref=e4591]:
+                          - paragraph [ref=e4592]: "Location : Ankleshwar, Gujarat"
+                          - paragraph [ref=e4593]: "About : Ramdev Steel India, established in 2008, supplies stainless steel, carbon steel, alloy steel, and non-ferrous products. They offer pipes, tubes, fittings, flanges, and fasteners, serving industrial projects with ISO-certified quality and tailored solutions across India."
+                          - paragraph [ref=e4594]: "Website : www.ramdevsteelind.com"
+                      - generic [ref=e4595]:
+                        - link "> View Details" [ref=e4596] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=14202
+                        - link "> Contact Info" [ref=e4597] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e4598]:
+                    - generic [ref=e4600]:
+                      - checkbox "By Mittal Iron Store Dholpur" [ref=e4601]
+                      - text: By Mittal Iron Store Dholpur
+                    - generic [ref=e4603]:
+                      - generic [ref=e4604]:
+                        - heading "Mittal Iron Store Dholpur" [level=4] [ref=e4605]:
+                          - generic [ref=e4607]: Mittal Iron Store Dholpur
+                        - generic [ref=e4608]:
+                          - paragraph [ref=e4609]: "Location : Rajasthan"
+                          - paragraph [ref=e4610]: "About : Mittal Iron Store is a reputable business based in Dholpur, Rajasthan, India. They specialize in the wholesale and retail distribution of iron and steel products."
+                      - generic [ref=e4611]:
+                        - link "> View Details" [ref=e4612] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3893
+                        - link "> Contact Info" [ref=e4613] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e4614]:
+                    - generic [ref=e4616]:
+                      - checkbox "By Poddar Traders" [ref=e4617]
+                      - text: By Poddar Traders
+                    - generic [ref=e4619]:
+                      - generic [ref=e4620]:
+                        - heading "Poddar Traders" [level=4] [ref=e4621]:
+                          - generic [ref=e4623]: Poddar Traders
+                        - generic [ref=e4624]:
+                          - paragraph [ref=e4625]: "Location : Bokaro Steel City, Jharkhand"
+                          - paragraph [ref=e4626]: "About : Poddar Traders specialize in a variety of construction materials."
+                      - generic [ref=e4627]:
+                        - link "> View Details" [ref=e4628] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4051
+                        - link "> Contact Info" [ref=e4629] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e4630]:
+                    - generic [ref=e4632]:
+                      - checkbox "By SRS Ispatt Private Limited" [ref=e4633]
+                      - text: By SRS Ispatt Private Limited
+                    - generic [ref=e4635]:
+                      - generic [ref=e4636]:
+                        - heading "SRS Ispatt Private Limited" [level=4] [ref=e4637]:
+                          - generic [ref=e4639]: SRS Ispatt Private Limited
+                        - generic [ref=e4640]:
+                          - paragraph [ref=e4641]: "Location : Salem, Tamil Nadu"
+                          - paragraph [ref=e4642]: "About : SRS Ispatt Private Limited provide a wide range of brands in TMT Bars, Structurals, and HR Coils/Sheets."
+                      - generic [ref=e4643]:
+                        - link "> View Details" [ref=e4644] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4054
+                        - link "> Contact Info" [ref=e4645] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e4646]:
+                    - generic [ref=e4648]:
+                      - checkbox "By RAKSHA TRADERS (MENGALURU)" [ref=e4649]
+                      - text: By RAKSHA TRADERS (MENGALURU)
+                    - generic [ref=e4651]:
+                      - generic [ref=e4652]:
+                        - heading "RAKSHA TRADERS (MENGALURU)" [level=4] [ref=e4653]:
+                          - generic [ref=e4655]: RAKSHA TRADERS (MENGALURU)
+                        - generic [ref=e4656]:
+                          - paragraph [ref=e4657]: "Location : Mangaluru, Karnataka"
+                          - paragraph [ref=e4658]: "About : RAKSHA TRADERS is a dealer of LAKSHYA POWERTECH LTD."
+                      - generic [ref=e4659]:
+                        - link "> View Details" [ref=e4660] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=10963
+                        - link "> Contact Info" [ref=e4661] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e4662]:
+                    - generic [ref=e4664]:
+                      - checkbox "By Sri Ganapathy Enterprises" [ref=e4665]
+                      - text: By Sri Ganapathy Enterprises
+                    - generic [ref=e4667]:
+                      - generic [ref=e4668]:
+                        - heading "Sri Ganapathy Enterprises" [level=4] [ref=e4669]:
+                          - generic [ref=e4671]: Sri Ganapathy Enterprises
+                        - generic [ref=e4672]:
+                          - paragraph [ref=e4673]: "Location : Chennai, Tamil Nadu"
+                          - paragraph [ref=e4674]: "About : Sri Ganapathy Enterprises, with 25 years of expertise, supplies cement, ready-mix concrete, pre-cast products, steel, sand, bricks, and construction aggregates."
+                      - generic [ref=e4675]:
+                        - link "> View Details" [ref=e4676] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4036
+                        - link "> Contact Info" [ref=e4677] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e4678]:
+                    - generic [ref=e4680]:
+                      - checkbox "By MERCURY STEEL COMPANY" [ref=e4681]
+                      - text: By MERCURY STEEL COMPANY
+                    - generic [ref=e4683]:
+                      - generic [ref=e4684]:
+                        - heading "MERCURY STEEL COMPANY" [level=4] [ref=e4685]:
+                          - generic [ref=e4687]: MERCURY STEEL COMPANY
+                        - generic [ref=e4688]:
+                          - paragraph [ref=e4689]: "Location : Erode, Tamil Nadu"
+                          - paragraph [ref=e4690]: "About : Mercury Steel Company is basically an authorized dealer, stockiest and supplier of steel, ferrous and non-ferrous metals in tubes, pipes and pipe-fittings, available in different grades, textures, sizes (metric and inch) and materials."
+                      - generic [ref=e4691]:
+                        - link "> View Details" [ref=e4692] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4121
+                        - link "> Contact Info" [ref=e4693] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e4694]:
+                    - generic [ref=e4696]:
+                      - checkbox "By JAY JAGANNATH REROLLING & STEEELS (P) LTD" [ref=e4697]
+                      - text: By JAY JAGANNATH REROLLING & STEEELS (P) LTD
+                    - generic [ref=e4699]:
+                      - generic [ref=e4700]:
+                        - heading "JAY JAGANNATH REROLLING & STEEELS (P) LTD" [level=4] [ref=e4701]:
+                          - generic [ref=e4703]: JAY JAGANNATH REROLLING & STEEELS (P) LTD
+                        - generic [ref=e4704]:
+                          - paragraph [ref=e4705]: "Location : Odisha"
+                          - paragraph [ref=e4706]: "About : Jay Jagannath Rerolling & Steels (P) Ltd was a prominent manufacturer in the steel industry."
+                      - generic [ref=e4707]:
+                        - link "> View Details" [ref=e4708] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3850
+                        - link "> Contact Info" [ref=e4709] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e4710]:
+                    - generic [ref=e4712]:
+                      - checkbox "By Abasi Flanges / Abasi Engineering Works" [ref=e4713]
+                      - text: By Abasi Flanges / Abasi Engineering Works
+                    - generic [ref=e4715]:
+                      - generic [ref=e4716]:
+                        - heading "Abasi Flanges / Abasi Engineering Works" [level=4] [ref=e4717]:
+                          - generic [ref=e4719]: Abasi Flanges / Abasi Engineering Works
+                        - generic [ref=e4720]:
+                          - paragraph [ref=e4721]: "Location : Chennai, Tamil Nadu"
+                          - paragraph [ref=e4722]: "About : Company specialist manufacture CARBON STEEL and STAINLESS STEEL, PLATE and FORGED FLANGES to International Standard namely ASME, AWWA, BS 4504, DIN, EN1092, JIS etc."
+                      - generic [ref=e4723]:
+                        - link "> View Details" [ref=e4724] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3341
+                        - link "> Contact Info" [ref=e4725] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e4726]:
+                    - generic [ref=e4728]:
+                      - checkbox "By SUMITOMO CORPORATION, JAPAN." [ref=e4729]
+                      - text: By SUMITOMO CORPORATION, JAPAN.
+                    - generic [ref=e4731]:
+                      - generic [ref=e4732]:
+                        - heading "SUMITOMO CORPORATION, JAPAN." [level=4] [ref=e4733]:
+                          - generic [ref=e4735]: SUMITOMO CORPORATION, JAPAN.
+                        - paragraph [ref=e4737]: "About : At the Sumitomo Corporation Group, the six business units, an initiative and regional organizations in Japan and abroad work closely together and leverage the Integrated Corporate Strength of the Group in a wide range of businesses performed globally. In various industries, we are expanding our business to cover upstream (resource development, manufacturing, etc.), midstream (distribution, etc.), and downstream (retailing and service, etc.) and developing a value chain."
+                      - generic [ref=e4738]:
+                        - link "> View Details" [ref=e4739] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=525
+                        - link "> Contact Info" [ref=e4740] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e4741]:
+                    - generic [ref=e4743]:
+                      - checkbox "By Sagar Sales Agency" [ref=e4744]
+                      - text: By Sagar Sales Agency
+                    - generic [ref=e4746]:
+                      - generic [ref=e4747]:
+                        - heading "Sagar Sales Agency" [level=4] [ref=e4748]:
+                          - generic [ref=e4750]: Sagar Sales Agency
+                        - generic [ref=e4751]:
+                          - paragraph [ref=e4752]: "Location : Guwahati, Assam"
+                          - paragraph [ref=e4753]: "About : Sagar Sales Agency is a partnership firm that engaged in the manufacturing of various articles that engaged in the manufacturing of various articles."
+                      - generic [ref=e4754]:
+                        - link "> View Details" [ref=e4755] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4041
+                        - link "> Contact Info" [ref=e4756] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e4757]:
+                    - generic [ref=e4759]:
+                      - checkbox "By Maxim Tubes Company Pvt. Ltd." [ref=e4760]
+                      - text: By Maxim Tubes Company Pvt. Ltd.
+                    - generic [ref=e4762]:
+                      - generic [ref=e4763]:
+                        - heading "Maxim Tubes Company Pvt. Ltd." [level=4] [ref=e4764]:
+                          - generic [ref=e4766]: Maxim Tubes Company Pvt. Ltd.
+                        - generic [ref=e4767]:
+                          - paragraph [ref=e4768]: "Location : Gandhinagar, Gujarat"
+                          - paragraph [ref=e4769]: "About : Maxim Tubes Company Pvt. Ltd started its operations in 2006. They are a stainless steel pipes and tubes manufacturing company based in Gandhinagar, Gujarat, India."
+                      - generic [ref=e4770]:
+                        - link "> View Details" [ref=e4771] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=1928
+                        - link "> Contact Info" [ref=e4772] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e4773]:
+                    - generic [ref=e4775]:
+                      - checkbox "By AMP STEELS" [ref=e4776]
+                      - text: By AMP STEELS
+                    - generic [ref=e4778]:
+                      - generic [ref=e4779]:
+                        - heading "AMP STEELS" [level=4] [ref=e4780]:
+                          - generic [ref=e4782]: AMP STEELS
+                        - generic [ref=e4783]:
+                          - paragraph [ref=e4784]: "Location : New Delhi, Delhi"
+                          - paragraph [ref=e4785]: "About : AMP Steels is a privately owned company with over 45 years of experience in the iron and steel industry. They specialize in providing high-quality steel products and services to contractors and developers worldwide. Their product range includes: M.S. Tor & TMT Bars, M.S. Channel, M.S. Angle, M.S.Flat, Round, and Square, M.S.Beams and Tees, M.S.Sheet and Plate, M.S.Chequered Plates."
+                      - generic [ref=e4786]:
+                        - link "> View Details" [ref=e4787] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3964
+                        - link "> Contact Info" [ref=e4788] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e4789]:
+                    - generic [ref=e4791]:
+                      - checkbox "By Bhavin Trading" [ref=e4792]
+                      - text: By Bhavin Trading
+                    - generic [ref=e4794]:
+                      - generic [ref=e4795]:
+                        - heading "Bhavin Trading" [level=4] [ref=e4796]:
+                          - generic [ref=e4798]: Bhavin Trading
+                        - generic [ref=e4799]:
+                          - paragraph [ref=e4800]: "Location : Mumbai, Maharashtra"
+                          - paragraph [ref=e4801]: "About : Established in 2004, Bhavin Trading brings forth over two decades of extensive expertise in the supply and trade of steel products."
+                      - generic [ref=e4802]:
+                        - link "> View Details" [ref=e4803] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3743
+                        - link "> Contact Info" [ref=e4804] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e4805]:
+                    - generic [ref=e4807]:
+                      - checkbox "By Sakthi Steel Industries Limited" [ref=e4808]
+                      - text: By Sakthi Steel Industries Limited
+                    - generic [ref=e4810]:
+                      - generic [ref=e4811]:
+                        - heading "Sakthi Steel Industries Limited" [level=4] [ref=e4812]:
+                          - generic [ref=e4814]: Sakthi Steel Industries Limited
+                        - generic [ref=e4815]:
+                          - paragraph [ref=e4816]: "Location : Chennai, Tamil Nadu"
+                          - paragraph [ref=e4817]: "About : Sakthi Steel Industries Limited specializes in producing a wide range of steel products, with a focus on SSI TMT Bars."
+                      - generic [ref=e4818]:
+                        - link "> View Details" [ref=e4819] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4200
+                        - link "> Contact Info" [ref=e4820] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e4821]:
+                    - generic [ref=e4823]:
+                      - checkbox "By Batra Ji InfoTech Ltd" [ref=e4824]
+                      - text: By Batra Ji InfoTech Ltd
+                    - generic [ref=e4826]:
+                      - generic [ref=e4827]:
+                        - heading "Batra Ji InfoTech Ltd" [level=4] [ref=e4828]:
+                          - generic [ref=e4830]: Batra Ji InfoTech Ltd
+                        - paragraph [ref=e4832]: No information available
+                      - generic [ref=e4833]:
+                        - link "> View Details" [ref=e4834] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=12049
+                        - link "> Contact Info" [ref=e4835] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e4836]:
+                    - generic [ref=e4838]:
+                      - checkbox "By Prithvi Steel & Engineering Co." [ref=e4839]
+                      - text: By Prithvi Steel & Engineering Co.
+                    - generic [ref=e4841]:
+                      - generic [ref=e4842]:
+                        - heading "Prithvi Steel & Engineering Co." [level=4] [ref=e4843]:
+                          - generic [ref=e4845]: Prithvi Steel & Engineering Co.
+                        - generic [ref=e4846]:
+                          - paragraph [ref=e4847]: "Location : Mumbai, Maharashtra"
+                          - paragraph [ref=e4848]: "About : Prithvi Steel & Engineering Company is a prominent player in the steel industry. They specialize in trading, stockholding, and processing a wide range of metals etc."
+                      - generic [ref=e4849]:
+                        - link "> View Details" [ref=e4850] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3804
+                        - link "> Contact Info" [ref=e4851] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e4852]:
+                    - generic [ref=e4854]:
+                      - checkbox "By Daneshwari Engineering" [ref=e4855]
+                      - text: By Daneshwari Engineering
+                    - generic [ref=e4857]:
+                      - generic [ref=e4858]:
+                        - heading "Daneshwari Engineering" [level=4] [ref=e4859]:
+                          - generic [ref=e4861]: Daneshwari Engineering
+                        - generic [ref=e4862]:
+                          - paragraph [ref=e4863]: "Location : Karnataka"
+                          - paragraph [ref=e4864]: "About : Founded in 1996, the company specializes in producing industrial items such as C.I. Castings, EOF Shell Panels, Top Sliding Doors, Graded Alloy Castings, and Die Casting & Investment Castings."
+                      - generic [ref=e4865]:
+                        - link "> View Details" [ref=e4866] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3876
+                        - link "> Contact Info" [ref=e4867] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e4868]:
+                    - generic [ref=e4870]:
+                      - checkbox "By STEEL & INDUSTRIAL & FORGINGS LTD (SIFL)" [ref=e4871]
+                      - text: By STEEL & INDUSTRIAL & FORGINGS LTD (SIFL)
+                    - generic [ref=e4873]:
+                      - generic [ref=e4874]:
+                        - heading "STEEL & INDUSTRIAL & FORGINGS LTD (SIFL)" [level=4] [ref=e4875]:
+                          - generic [ref=e4877]: STEEL & INDUSTRIAL & FORGINGS LTD (SIFL)
+                        - generic [ref=e4878]:
+                          - paragraph [ref=e4879]: "Location : Thrissur, Kerala"
+                          - paragraph [ref=e4880]: "About : Steel & Industrial Forgings Limited (SIFL) was established in 1983. They also produce forgings from non-ferrous and special metals like titanium alloys, aluminum alloys, nickel alloys, and inconel."
+                      - generic [ref=e4881]:
+                        - link "> View Details" [ref=e4882] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=2735
+                        - link "> Contact Info" [ref=e4883] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e4884]:
+                    - generic [ref=e4886]:
+                      - checkbox "By MGE Graphic Systems India pvt Ltd (OFFICIAL DISTRIBUTOR OF MGI)" [ref=e4887]
+                      - text: By MGE Graphic Systems India pvt Ltd (OFFICIAL DISTRIBUTOR OF MGI)
+                    - generic [ref=e4889]:
+                      - generic [ref=e4890]:
+                        - heading "MGE Graphic Systems India pvt Ltd (OFFICIAL DISTRIBUTOR OF MGI)" [level=4] [ref=e4891]:
+                          - generic [ref=e4893]: MGE Graphic Systems India pvt Ltd (OFFICIAL DISTRIBUTOR OF MGI)
+                        - generic [ref=e4894]:
+                          - paragraph [ref=e4895]: "Location : Delhi"
+                          - paragraph [ref=e4896]: "About : MGE Graphic Systems India Pvt Ltd is a joint venture between MG Electric (Colchester) Ltd and Intelligraph Technology Pvt Ltd. The company has been set up in India specifically to manufacture MGE's PRESSMATE range of print products for supply to the Indian market and surrounding territories."
+                      - generic [ref=e4897]:
+                        - link "> View Details" [ref=e4898] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=7872
+                        - link "> Contact Info" [ref=e4899] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e4900]:
+                    - generic [ref=e4902]:
+                      - checkbox "By Federal Engineers" [ref=e4903]
+                      - text: By Federal Engineers
+                    - generic [ref=e4905]:
+                      - generic [ref=e4906]:
+                        - heading "Federal Engineers" [level=4] [ref=e4907]:
+                          - generic [ref=e4909]: Federal Engineers
+                        - generic [ref=e4910]:
+                          - paragraph [ref=e4911]: "Location : Mumbai, Maharashtra"
+                          - paragraph [ref=e4912]: "About : Established in 1973,the company specializes in producing high-quality cranes for steel plants, including EOT (Electric Overhead Traveling) cranes, gantry cranes, and other industrial cranes."
+                      - generic [ref=e4913]:
+                        - link "> View Details" [ref=e4914] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3770
+                        - link "> Contact Info" [ref=e4915] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e4916]:
+                    - generic [ref=e4918]:
+                      - checkbox "By Bafna Metal" [ref=e4919]
+                      - text: By Bafna Metal
+                    - generic [ref=e4921]:
+                      - generic [ref=e4922]:
+                        - heading "Bafna Metal" [level=4] [ref=e4923]:
+                          - generic [ref=e4925]: Bafna Metal
+                        - generic [ref=e4926]:
+                          - paragraph [ref=e4927]: "Location : Mumbai, Maharashtra"
+                          - paragraph [ref=e4928]: "About : Bafna Metal is Manufacturer, Supplier & Sockist of Round Bar, Pipe Fittings, Bright Bar, Black Bar, Polish Rod, Sheet & Plate, Pipe & Tube, Flanges, Flat Bar, Circle & Forged Ring."
+                          - paragraph [ref=e4929]: "Website : www.bafnametal.in"
+                      - generic [ref=e4930]:
+                        - link "> View Details" [ref=e4931] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=15078
+                        - link "> Contact Info" [ref=e4932] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e4933]:
+                    - generic [ref=e4935]:
+                      - checkbox "By REAL FORGE & FITTINGS" [ref=e4936]
+                      - text: By REAL FORGE & FITTINGS
+                    - generic [ref=e4938]:
+                      - generic [ref=e4939]:
+                        - heading "REAL FORGE & FITTINGS" [level=4] [ref=e4940]:
+                          - generic [ref=e4942]: REAL FORGE & FITTINGS
+                        - generic [ref=e4943]:
+                          - paragraph [ref=e4944]: "Location : Vadodara, Gujarat"
+                          - paragraph [ref=e4945]: "About : Real Forge is a leading Manufacturer Exporter & Supplier of Pipe Fitting , Forge Fitting , Flanges & Fastners. As a pioneer and leader in the manufacturing industry."
+                      - generic [ref=e4946]:
+                        - link "> View Details" [ref=e4947] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=2370
+                        - link "> Contact Info" [ref=e4948] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e4949]:
+                    - generic [ref=e4951]:
+                      - checkbox "By North India Ispat Pvt Ltd" [ref=e4952]
+                      - text: By North India Ispat Pvt Ltd
+                    - generic [ref=e4954]:
+                      - generic [ref=e4955]:
+                        - heading "North India Ispat Pvt Ltd" [level=4] [ref=e4956]:
+                          - generic [ref=e4958]: North India Ispat Pvt Ltd
+                        - generic [ref=e4959]:
+                          - paragraph [ref=e4960]: "Location : Hyderabad, Telangana"
+                          - paragraph [ref=e4961]: "About : North India Ispat Pvt Ltd, our vision is to be a premier trading company that offers a comprehensive range of high-quality iron and steel products sourced from reputable manufacturers in India and around the world."
+                      - generic [ref=e4962]:
+                        - link "> View Details" [ref=e4963] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4004
+                        - link "> Contact Info" [ref=e4964] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e4965]:
+                    - generic [ref=e4967]:
+                      - checkbox "By Bharat Forge Limited" [ref=e4968]
+                      - text: By Bharat Forge Limited
+                    - generic [ref=e4970]:
+                      - generic [ref=e4971]:
+                        - heading "Bharat Forge Limited" [level=4] [ref=e4972]:
+                          - generic [ref=e4974]: Bharat Forge Limited
+                        - generic [ref=e4975]:
+                          - paragraph [ref=e4976]: "Location : Pune, Maharashtra"
+                          - paragraph [ref=e4977]: "About : Bharat Forge manufactures an extensive array of critical and safety components for several sectors including Automobiles (across Commercial & Passenger Vehicle), Oil & Gas, Aerospace, Locomotives, Marine, Energy (across renewable and non-renewable sources), Construction, Mining and General Engineering."
+                      - generic [ref=e4978]:
+                        - link "> View Details" [ref=e4979] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=457
+                        - link "> Contact Info" [ref=e4980] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e4981]:
+                    - generic [ref=e4983]:
+                      - checkbox "By Shreenathji Steel" [ref=e4984]
+                      - text: By Shreenathji Steel
+                    - generic [ref=e4986]:
+                      - generic [ref=e4987]:
+                        - heading "Shreenathji Steel" [level=4] [ref=e4988]:
+                          - generic [ref=e4990]: Shreenathji Steel
+                        - generic [ref=e4991]:
+                          - paragraph [ref=e4992]: "Location : Rajkot, Gujarat"
+                          - paragraph [ref=e4993]: "About : Shreenathji Steel specialize in importing, trading, and wholesaling a wide range of steel products, including guide rails, steel decorative sheets, elevator components, structural steel, and carbon & alloy steel."
+                      - generic [ref=e4994]:
+                        - link "> View Details" [ref=e4995] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3688
+                        - link "> Contact Info" [ref=e4996] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e4997]:
+                    - generic [ref=e4999]:
+                      - checkbox "By RD Forge" [ref=e5000]
+                      - text: By RD Forge
+                    - generic [ref=e5002]:
+                      - generic [ref=e5003]:
+                        - heading "RD Forge" [level=4] [ref=e5004]:
+                          - generic [ref=e5006]: RD Forge
+                        - generic [ref=e5007]:
+                          - paragraph [ref=e5008]: "Location : Uttar Pradesh"
+                          - paragraph [ref=e5009]: "About : Established in 1992, RD Forge is a Ghaziabad (India) based steel forgings manufacturer in various grades of stainless steels,alloy steels and carbon steels. Their product range includes flanges, seamless rings, tube sheets, shafts, gear blanks, and custom forgings."
+                      - generic [ref=e5010]:
+                        - link "> View Details" [ref=e5011] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=603
+                        - link "> Contact Info" [ref=e5012] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e5013]:
+                    - generic [ref=e5015]:
+                      - checkbox "By LAXMI BHANDAR" [ref=e5016]
+                      - text: By LAXMI BHANDAR
+                    - generic [ref=e5018]:
+                      - generic [ref=e5019]:
+                        - heading "LAXMI BHANDAR" [level=4] [ref=e5020]:
+                          - generic [ref=e5022]: LAXMI BHANDAR
+                        - generic [ref=e5023]:
+                          - paragraph [ref=e5024]: "Location : Baleshwar Town, Odisha"
+                          - paragraph [ref=e5025]: "About : Laxmi Bhandar was a well-known dealer in the area."
+                      - generic [ref=e5026]:
+                        - link "> View Details" [ref=e5027] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3856
+                        - link "> Contact Info" [ref=e5028] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e5029]:
+                    - generic [ref=e5031]:
+                      - checkbox "By Dynamic Construction Solutions" [ref=e5032]
+                      - text: By Dynamic Construction Solutions
+                    - generic [ref=e5034]:
+                      - generic [ref=e5035]:
+                        - heading "Dynamic Construction Solutions" [level=4] [ref=e5036]:
+                          - generic [ref=e5038]: Dynamic Construction Solutions
+                        - generic [ref=e5039]:
+                          - listitem [ref=e5040]: "Quotes Recevied : 5"
+                          - paragraph [ref=e5041]: No information available
+                      - generic [ref=e5042]:
+                        - link "> View Details" [ref=e5043] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=991
+                        - link "> Contact Info" [ref=e5044] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e5045]:
+                    - generic [ref=e5047]:
+                      - checkbox "By Carl Stahl Süd GmbH, Standort Süßen" [ref=e5048]
+                      - text: By Carl Stahl Süd GmbH, Standort Süßen
+                    - generic [ref=e5050]:
+                      - generic [ref=e5051]:
+                        - heading "Carl Stahl Süd GmbH, Standort Süßen" [level=4] [ref=e5052]:
+                          - generic [ref=e5054]: Carl Stahl Süd GmbH, Standort Süßen
+                        - paragraph [ref=e5056]: "About : Carl Stahl, founded in 1880, is a global leader in lifting technology, offering innovative solutions in ergonomics, safety, and efficiency, with operations across 65 locations worldwide."
+                      - generic [ref=e5057]:
+                        - link "> View Details" [ref=e5058] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=5995
+                        - link "> Contact Info" [ref=e5059] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e5060]:
+                    - generic [ref=e5062]:
+                      - checkbox "By Shree Shantinath Steel" [ref=e5063]
+                      - text: By Shree Shantinath Steel
+                    - generic [ref=e5065]:
+                      - generic [ref=e5066]:
+                        - heading "Shree Shantinath Steel" [level=4] [ref=e5067]:
+                          - generic [ref=e5069]: Shree Shantinath Steel
+                        - generic [ref=e5070]:
+                          - paragraph [ref=e5071]: "Location : Indore, Madhya Pradesh"
+                          - paragraph [ref=e5072]: "About : Shree Shantinath Steel, with the most sophisticated Integrated Steel supplier in central India and is a major trader of sheets & plates and structurals."
+                      - generic [ref=e5073]:
+                        - link "> View Details" [ref=e5074] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3952
+                        - link "> Contact Info" [ref=e5075] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e5076]:
+                    - generic [ref=e5078]:
+                      - checkbox "By Sri Srinivasa Steel And Cement" [ref=e5079]
+                      - text: By Sri Srinivasa Steel And Cement
+                    - generic [ref=e5081]:
+                      - generic [ref=e5082]:
+                        - heading "Sri Srinivasa Steel And Cement" [level=4] [ref=e5083]:
+                          - generic [ref=e5085]: Sri Srinivasa Steel And Cement
+                        - generic [ref=e5086]:
+                          - paragraph [ref=e5087]: "Location : Bengaluru, Karnataka"
+                          - paragraph [ref=e5088]: "About : JSW Shoppe - Sri Srinivasa Steel and Cement is an authorized retailer of JSW Steel products.The store offers a comprehensive range of steel and cement products."
+                      - generic [ref=e5089]:
+                        - link "> View Details" [ref=e5090] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3957
+                        - link "> Contact Info" [ref=e5091] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e5092]:
+                    - generic [ref=e5094]:
+                      - checkbox "By Maars Technologies (HYDERABAD)" [ref=e5095]
+                      - text: By Maars Technologies (HYDERABAD)
+                    - generic [ref=e5097]:
+                      - generic [ref=e5098]:
+                        - heading "Maars Technologies (HYDERABAD)" [level=4] [ref=e5099]:
+                          - generic [ref=e5101]: Maars Technologies (HYDERABAD)
+                        - generic [ref=e5102]:
+                          - paragraph [ref=e5103]: "Location : Hyderabad, Telangana"
+                          - paragraph [ref=e5104]: "About : Maars Technologies, established in 2009 in Hyderabad, specializes in supplying and servicing instrumentation products like pressure, temperature, flow, and level devices, partnering with ABB, Trumen, and Gefran for quality solutions."
+                          - paragraph [ref=e5105]: "Website : www.maarstechnologies.com"
+                      - generic [ref=e5106]:
+                        - link "> View Details" [ref=e5107] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=14937
+                        - link "> Contact Info" [ref=e5108] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e5109]:
+                    - generic [ref=e5111]:
+                      - checkbox "By AMFORGE INDUSTRIES LTD." [ref=e5112]
+                      - text: By AMFORGE INDUSTRIES LTD.
+                    - generic [ref=e5114]:
+                      - generic [ref=e5115]:
+                        - heading "AMFORGE INDUSTRIES LTD." [level=4] [ref=e5116]:
+                          - generic [ref=e5118]: AMFORGE INDUSTRIES LTD.
+                        - generic [ref=e5119]:
+                          - paragraph [ref=e5120]: "Location : Mumbai, Maharashtra"
+                          - paragraph [ref=e5121]: "About : AMFORGE INDUSTRIES LTD are manufacturer of Forged Stainless Steel Flanges, Forged Alloy Steel Flanges, Forged Carbon Steel Flanges."
+                      - generic [ref=e5122]:
+                        - link "> View Details" [ref=e5123] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=1684
+                        - link "> Contact Info" [ref=e5124] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e5125]:
+                    - generic [ref=e5127]:
+                      - checkbox "By Madura Traders" [ref=e5128]
+                      - text: By Madura Traders
+                    - generic [ref=e5130]:
+                      - generic [ref=e5131]:
+                        - heading "Madura Traders" [level=4] [ref=e5132]:
+                          - generic [ref=e5134]: Madura Traders
+                        - generic [ref=e5135]:
+                          - paragraph [ref=e5136]: "Location : Madurai, Tamil Nadu"
+                          - paragraph [ref=e5137]: "About : Madura Traders is a trusted supplier of cement, TMT bars, and building materials in Madurai."
+                      - generic [ref=e5138]:
+                        - link "> View Details" [ref=e5139] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4091
+                        - link "> Contact Info" [ref=e5140] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e5141]:
+                    - generic [ref=e5143]:
+                      - checkbox "By ROLEX FITTINGS INDIA PVT. LTD." [ref=e5144]
+                      - text: By ROLEX FITTINGS INDIA PVT. LTD.
+                    - generic [ref=e5146]:
+                      - generic [ref=e5147]:
+                        - heading "ROLEX FITTINGS INDIA PVT. LTD." [level=4] [ref=e5148]:
+                          - generic [ref=e5150]: ROLEX FITTINGS INDIA PVT. LTD.
+                        - generic [ref=e5151]:
+                          - paragraph [ref=e5152]: "Location : Mumbai, Maharashtra"
+                          - paragraph [ref=e5153]: "About : Rolex Fittings India Pvt. Ltd. is a company that specializes in manufacturing pipe fittings, flanges, fasteners, and gaskets."
+                      - generic [ref=e5154]:
+                        - link "> View Details" [ref=e5155] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=195
+                        - link "> Contact Info" [ref=e5156] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e5157]:
+                    - generic [ref=e5159]:
+                      - checkbox "By Kaushalesh Steel" [ref=e5160]
+                      - text: By Kaushalesh Steel
+                    - generic [ref=e5162]:
+                      - generic [ref=e5163]:
+                        - heading "Kaushalesh Steel" [level=4] [ref=e5164]:
+                          - generic [ref=e5166]: Kaushalesh Steel
+                        - generic [ref=e5167]:
+                          - paragraph [ref=e5168]: "Location : Bengaluru, Karnataka"
+                          - paragraph [ref=e5169]: "About : Started in 1980 as a proprietary company with the name of Kaushalesh Steel are one of the best Dealers of steel and cement suppliers in Bangalore."
+                      - generic [ref=e5170]:
+                        - link "> View Details" [ref=e5171] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3709
+                        - link "> Contact Info" [ref=e5172] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e5173]:
+                    - generic [ref=e5175]:
+                      - checkbox "By JAYSHREE TOOLS AND ASSEMBLIES PRIVATE LIMITED" [ref=e5176]
+                      - text: By JAYSHREE TOOLS AND ASSEMBLIES PRIVATE LIMITED
+                    - generic [ref=e5178]:
+                      - generic [ref=e5179]:
+                        - heading "JAYSHREE TOOLS AND ASSEMBLIES PRIVATE LIMITED" [level=4] [ref=e5180]:
+                          - generic [ref=e5182]: JAYSHREE TOOLS AND ASSEMBLIES PRIVATE LIMITED
+                        - generic [ref=e5183]:
+                          - paragraph [ref=e5184]: "Location : Jamshedpur, Jharkhand"
+                          - paragraph [ref=e5185]: "About : Jayshree Tools and Assemblies Private Limited is a prominent dealer & manufacturer."
+                      - generic [ref=e5186]:
+                        - link "> View Details" [ref=e5187] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3970
+                        - link "> Contact Info" [ref=e5188] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e5189]:
+                    - generic [ref=e5191]:
+                      - checkbox "By Ranco Industries" [ref=e5192]
+                      - text: By Ranco Industries
+                    - generic [ref=e5194]:
+                      - generic [ref=e5195]:
+                        - heading "Ranco Industries" [level=4] [ref=e5196]:
+                          - generic [ref=e5198]: Ranco Industries
+                        - generic [ref=e5199]:
+                          - paragraph [ref=e5200]: "Location : Mumbai, Maharashtra"
+                          - paragraph [ref=e5201]: "About : Ranco Industries is a company that manages the distribution and supply of flanges and pipe fittings. They are known for their focus on quality, fast delivery, and competitive pricing, catering to a global customer base."
+                      - generic [ref=e5202]:
+                        - link "> View Details" [ref=e5203] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=7404
+                        - link "> Contact Info" [ref=e5204] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e5205]:
+                    - generic [ref=e5207]:
+                      - checkbox "By Shri Jothi Arul Electricals & Hardwares" [ref=e5208]
+                      - text: By Shri Jothi Arul Electricals & Hardwares
+                    - generic [ref=e5210]:
+                      - generic [ref=e5211]:
+                        - heading "Shri Jothi Arul Electricals & Hardwares" [level=4] [ref=e5212]:
+                          - generic [ref=e5214]: Shri Jothi Arul Electricals & Hardwares
+                        - generic [ref=e5215]:
+                          - paragraph [ref=e5216]: "Location : Coimbatore, Tamil Nadu"
+                          - paragraph [ref=e5217]: "About : Shri Jothi Arul Electricals & Hardwares, supplies quality electrical and hardware products."
+                      - generic [ref=e5218]:
+                        - link "> View Details" [ref=e5219] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4136
+                        - link "> Contact Info" [ref=e5220] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e5221]:
+                    - generic [ref=e5223]:
+                      - checkbox "By SHAH EXPANSION JOINTS BELLOWS MANUFACTURERS" [ref=e5224]
+                      - text: By SHAH EXPANSION JOINTS BELLOWS MANUFACTURERS
+                    - generic [ref=e5226]:
+                      - generic [ref=e5227]:
+                        - heading "SHAH EXPANSION JOINTS BELLOWS MANUFACTURERS" [level=4] [ref=e5228]:
+                          - generic [ref=e5230]: SHAH EXPANSION JOINTS BELLOWS MANUFACTURERS
+                        - generic [ref=e5231]:
+                          - paragraph [ref=e5232]: "Location : Gujarat"
+                          - paragraph [ref=e5233]: "About : SHAH EXPANSION JOINTS BELLOWS MANUFACTURERS specializes in producing high-quality hinged, gimbal, pressure-balanced, metallic, axial, and double bellows."
+                      - generic [ref=e5234]:
+                        - link "> View Details" [ref=e5235] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=10586
+                        - link "> Contact Info" [ref=e5236] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e5237]:
+                    - generic [ref=e5239]:
+                      - checkbox "By HYDROPACK (INDIA) PVT. LTD" [ref=e5240]
+                      - text: By HYDROPACK (INDIA) PVT. LTD
+                    - generic [ref=e5242]:
+                      - generic [ref=e5243]:
+                        - heading "HYDROPACK (INDIA) PVT. LTD" [level=4] [ref=e5244]:
+                          - generic [ref=e5246]: HYDROPACK (INDIA) PVT. LTD
+                        - generic [ref=e5247]:
+                          - paragraph [ref=e5248]: "Location : Belgaum, Karnataka"
+                          - paragraph [ref=e5249]: "About : Hydropack (India) Pvt. Ltd., established in 1989, is India's leading hydraulic equipment manufacturer, offering innovative solutions like hydraulic presses, jacks, cylinders, and power packs for diverse industries."
+                      - generic [ref=e5250]:
+                        - link "> View Details" [ref=e5251] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=5819
+                        - link "> Contact Info" [ref=e5252] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e5253]:
+                    - generic [ref=e5255]:
+                      - checkbox "By FLASH FORGE (P) LTD" [ref=e5256]
+                      - text: By FLASH FORGE (P) LTD
+                    - generic [ref=e5258]:
+                      - generic [ref=e5259]:
+                        - heading "FLASH FORGE (P) LTD" [level=4] [ref=e5260]:
+                          - generic [ref=e5262]: FLASH FORGE (P) LTD
+                        - generic [ref=e5263]:
+                          - paragraph [ref=e5264]: "Location : Visakhapatnam, Andhra Pradesh"
+                          - paragraph [ref=e5265]: "About : FF began 20 years ago as a specialty Forging company providing custom technical solutions in specialty materials to solve our clients most demanding requirements. They have since expanded their areas of operation, but all are under-pinned by their core expertise in material sourcing, precision manufacturing, advanced quality controls and the delivery of technically superior, forward looking custom solutions in exotic materials."
+                      - generic [ref=e5266]:
+                        - link "> View Details" [ref=e5267] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=824
+                        - link "> Contact Info" [ref=e5268] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e5269]:
+                    - generic [ref=e5271]:
+                      - checkbox "By Wilhelm Maass India Pvt Ltd." [ref=e5272]
+                      - text: By Wilhelm Maass India Pvt Ltd.
+                    - generic [ref=e5274]:
+                      - generic [ref=e5275]:
+                        - heading "Wilhelm Maass India Pvt Ltd." [level=4] [ref=e5276]:
+                          - generic [ref=e5278]: Wilhelm Maass India Pvt Ltd.
+                        - generic [ref=e5279]:
+                          - paragraph [ref=e5280]: "Location : Pune, Maharashtra"
+                          - paragraph [ref=e5281]: "About : Company are amongst the most diversified global flange manufacturers in the world by offering a complete line of material grades; Carbon, Stainless, Duplex, Low Alloy and Special Nickels in both small and large diameter sizes, combined with a full range of pressure classes."
+                      - generic [ref=e5282]:
+                        - link "> View Details" [ref=e5283] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3336
+                        - link "> Contact Info" [ref=e5284] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e5285]:
+                    - generic [ref=e5287]:
+                      - checkbox "By SRI MURUGAN HARDWARES" [ref=e5288]
+                      - text: By SRI MURUGAN HARDWARES
+                    - generic [ref=e5290]:
+                      - generic [ref=e5291]:
+                        - heading "SRI MURUGAN HARDWARES" [level=4] [ref=e5292]:
+                          - generic [ref=e5294]: SRI MURUGAN HARDWARES
+                        - generic [ref=e5295]:
+                          - paragraph [ref=e5296]: "Location : Chennai, Tamil Nadu"
+                          - paragraph [ref=e5297]: "About : SRI MURUGAN HARDWARES are a leading supplier of various type of Cement, Sand, Blue, Brick and Steel."
+                      - generic [ref=e5298]:
+                        - link "> View Details" [ref=e5299] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4005
+                        - link "> Contact Info" [ref=e5300] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e5301]:
+                    - generic [ref=e5303]:
+                      - checkbox "By SHIVA FERRIC PRIVATE LIMITED" [ref=e5304]
+                      - text: By SHIVA FERRIC PRIVATE LIMITED
+                    - generic [ref=e5306]:
+                      - generic [ref=e5307]:
+                        - heading "SHIVA FERRIC PRIVATE LIMITED" [level=4] [ref=e5308]:
+                          - generic [ref=e5310]: SHIVA FERRIC PRIVATE LIMITED
+                        - generic [ref=e5311]:
+                          - paragraph [ref=e5312]: "Location : Bengaluru, Karnataka"
+                          - paragraph [ref=e5313]: "About : SHIVA FERRIC PVT LTD one of the largest dealer and stockist of Iron & Steel products (both in Long & Flat Product) since 1993 in Bangalore"
+                      - generic [ref=e5314]:
+                        - link "> View Details" [ref=e5315] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3710
+                        - link "> Contact Info" [ref=e5316] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e5317]:
+                    - generic [ref=e5319]:
+                      - checkbox "By Ghanshyam Steel" [ref=e5320]
+                      - text: By Ghanshyam Steel
+                    - generic [ref=e5322]:
+                      - generic [ref=e5323]:
+                        - heading "Ghanshyam Steel" [level=4] [ref=e5324]:
+                          - generic [ref=e5326]: Ghanshyam Steel
+                        - generic [ref=e5327]:
+                          - paragraph [ref=e5328]: "Location : Hisar, Haryana"
+                          - paragraph [ref=e5329]: "About : Ghanshyam Steel is a reputable manufacturer and supplier of a wide variety of products, including MS Flanges, Profile Cutting products, Agricultural products, CNC Cutting Flanges, and CNC Cutting Circles."
+                      - generic [ref=e5330]:
+                        - link "> View Details" [ref=e5331] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4356
+                        - link "> Contact Info" [ref=e5332] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e5333]:
+                    - generic [ref=e5335]:
+                      - checkbox "By SATCO Co. Ltd (KOREA)" [ref=e5336]
+                      - text: By SATCO Co. Ltd (KOREA)
+                    - generic [ref=e5338]:
+                      - generic [ref=e5339]:
+                        - heading "SATCO Co. Ltd (KOREA)" [level=4] [ref=e5340]:
+                          - generic [ref=e5342]: SATCO Co. Ltd (KOREA)
+                        - generic [ref=e5343]:
+                          - paragraph [ref=e5344]: "Location : Seoul, Gyeonggi"
+                          - paragraph [ref=e5345]: "About : SATCO Co. Ltd. is a South Korean company specializing in the manufacturing and engineering of equipment, tubes, and pipes for various industries, including power plants, chemical and petrochemical plants, refineries, and environmental facilities."
+                      - generic [ref=e5346]:
+                        - link "> View Details" [ref=e5347] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=8460
+                        - link "> Contact Info" [ref=e5348] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e5349]:
+                    - generic [ref=e5351]:
+                      - checkbox "By Jalaram Ispat" [ref=e5352]
+                      - text: By Jalaram Ispat
+                    - generic [ref=e5354]:
+                      - generic [ref=e5355]:
+                        - heading "Jalaram Ispat" [level=4] [ref=e5356]:
+                          - generic [ref=e5358]: Jalaram Ispat
+                        - generic [ref=e5359]:
+                          - paragraph [ref=e5360]: "Location : Ahmedabad, Gujarat"
+                          - paragraph [ref=e5361]: "About : Jalaram Ispat is one of the pioneering firms in Gujarat for supplying Iron and Steel products since the year 1971."
+                      - generic [ref=e5362]:
+                        - link "> View Details" [ref=e5363] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3965
+                        - link "> Contact Info" [ref=e5364] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e5365]:
+                    - generic [ref=e5367]:
+                      - checkbox "By ULMA FORJA S.COOP." [ref=e5368]
+                      - text: By ULMA FORJA S.COOP.
+                    - generic [ref=e5370]:
+                      - generic [ref=e5371]:
+                        - heading "ULMA FORJA S.COOP." [level=4] [ref=e5372]:
+                          - generic [ref=e5374]: ULMA FORJA S.COOP.
+                        - paragraph [ref=e5376]: "About : ULMA FORJA S.COOP., now known as ULMA Forged Solutions established in 1962,A leading manufacturer of flanges and forged components for industries like Oil & Gas and Aerospace, recognized globally for high-quality and reliable products."
+                      - generic [ref=e5377]:
+                        - link "> View Details" [ref=e5378] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=1829
+                        - link "> Contact Info" [ref=e5379] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e5380]:
+                    - generic [ref=e5382]:
+                      - checkbox "By SRK INTERNATIONAL" [ref=e5383]
+                      - text: By SRK INTERNATIONAL
+                    - generic [ref=e5385]:
+                      - generic [ref=e5386]:
+                        - heading "SRK INTERNATIONAL" [level=4] [ref=e5387]:
+                          - generic [ref=e5389]: SRK INTERNATIONAL
+                        - generic [ref=e5390]:
+                          - paragraph [ref=e5391]: "Location : Chennai, Tamil Nadu"
+                          - paragraph [ref=e5392]: "About : SRK International is a leading dealer and supplier of steel, offering a comprehensive range of steel products, including Mild Steel Plates, Plate Cuttings, and Structural items like Angles, Channels, Joists, Rounds, Flats, and TMT."
+                      - generic [ref=e5393]:
+                        - link "> View Details" [ref=e5394] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3997
+                        - link "> Contact Info" [ref=e5395] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e5396]:
+                    - generic [ref=e5398]:
+                      - checkbox "By Bharat Iron Syndicate" [ref=e5399]
+                      - text: By Bharat Iron Syndicate
+                    - generic [ref=e5401]:
+                      - generic [ref=e5402]:
+                        - heading "Bharat Iron Syndicate" [level=4] [ref=e5403]:
+                          - generic [ref=e5405]: Bharat Iron Syndicate
+                        - generic [ref=e5406]:
+                          - paragraph [ref=e5407]: "Location : Pune, Maharashtra"
+                          - paragraph [ref=e5408]: "About : Bharat Iron Syndicate specialize in a wide range of steel products, including stainless steel slitting CRCA coils, MS heavy plates, mild steel rectangular plates, GP sheet coils, and steel bars, rods, plates, and sheets."
+                      - generic [ref=e5409]:
+                        - link "> View Details" [ref=e5410] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3735
+                        - link "> Contact Info" [ref=e5411] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e5412]:
+                    - generic [ref=e5414]:
+                      - checkbox "By Siddharth & Gautam Engineers Pvt. Ltd. / S&G Engineers Pvt Ltd" [ref=e5415]
+                      - text: By Siddharth & Gautam Engineers Pvt. Ltd. / S&G Engineers Pvt Ltd
+                    - generic [ref=e5417]:
+                      - generic [ref=e5418]:
+                        - heading "Siddharth & Gautam Engineers Pvt. Ltd. / S&G Engineers Pvt Ltd" [level=4] [ref=e5419]:
+                          - generic [ref=e5421]: Siddharth & Gautam Engineers Pvt. Ltd. / S&G Engineers Pvt Ltd
+                        - generic [ref=e5422]:
+                          - paragraph [ref=e5423]: "Location : Palwal, Haryana"
+                          - paragraph [ref=e5424]: "About : Siddharth & Gautam Engineers has come a long way since its inception in 1991. Progressively evolved as the leading manufacturer of piping fabrication and pipe-fittings."
+                      - generic [ref=e5425]:
+                        - link "> View Details" [ref=e5426] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=5655
+                        - link "> Contact Info" [ref=e5427] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e5428]:
+                    - generic [ref=e5430]:
+                      - checkbox "By RAJ IRON AND STEEL" [ref=e5431]
+                      - text: By RAJ IRON AND STEEL
+                    - generic [ref=e5433]:
+                      - generic [ref=e5434]:
+                        - heading "RAJ IRON AND STEEL" [level=4] [ref=e5435]:
+                          - generic [ref=e5437]: RAJ IRON AND STEEL
+                        - generic [ref=e5438]:
+                          - paragraph [ref=e5439]: "Location : Dewas, Madhya Pradesh"
+                          - paragraph [ref=e5440]: "About : RAJ IRON AND STEEL is a well-known iron and steel store. They specialize in supplying a wide range of steel products, including MS angles, channels, flats, pipes, beams, and TMT bars. The company is known for its commitment to delivering quality products at affordable rates and has a strong presence in the local market."
+                      - generic [ref=e5441]:
+                        - link "> View Details" [ref=e5442] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3945
+                        - link "> Contact Info" [ref=e5443] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e5444]:
+                    - generic [ref=e5446]:
+                      - checkbox "By FitTech Industries Pvt. Ltd. (FARIDABAD)" [ref=e5447]
+                      - text: By FitTech Industries Pvt. Ltd. (FARIDABAD)
+                    - generic [ref=e5449]:
+                      - generic [ref=e5450]:
+                        - heading "FitTech Industries Pvt. Ltd. (FARIDABAD)" [level=4] [ref=e5451]:
+                          - generic [ref=e5453]: FitTech Industries Pvt. Ltd. (FARIDABAD)
+                        - generic [ref=e5454]:
+                          - paragraph [ref=e5455]: "Location : Faridabad, Haryana"
+                          - paragraph [ref=e5456]: "About : FitTech Industries was established in 1982. That company specializes in manufacturing stainless steel, carbon steel, and alloy steel pipe fittings and flanges."
+                      - generic [ref=e5457]:
+                        - link "> View Details" [ref=e5458] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=6957
+                        - link "> Contact Info" [ref=e5459] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e5460]:
+                    - generic [ref=e5462]:
+                      - checkbox "By Shikhar Steel Corporation" [ref=e5463]
+                      - text: By Shikhar Steel Corporation
+                    - generic [ref=e5465]:
+                      - generic [ref=e5466]:
+                        - heading "Shikhar Steel Corporation" [level=4] [ref=e5467]:
+                          - generic [ref=e5469]: Shikhar Steel Corporation
+                        - paragraph [ref=e5471]: No information available
+                      - generic [ref=e5472]:
+                        - link "> View Details" [ref=e5473] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=2189
+                        - link "> Contact Info" [ref=e5474] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e5475]:
+                    - generic [ref=e5477]:
+                      - checkbox "By Khalsa Traders" [ref=e5478]
+                      - text: By Khalsa Traders
+                    - generic [ref=e5480]:
+                      - generic [ref=e5481]:
+                        - heading "Khalsa Traders" [level=4] [ref=e5482]:
+                          - generic [ref=e5484]: Khalsa Traders
+                        - generic [ref=e5485]:
+                          - paragraph [ref=e5486]: "Location : Uttar Pradesh"
+                          - paragraph [ref=e5487]: "About : Khalsa Traders is a well-established wholesale trading company based in India. They specialize in the distribution of various products, including safety products, welding accessories, welding machines, welding rods, and more."
+                      - generic [ref=e5488]:
+                        - link "> View Details" [ref=e5489] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4113
+                        - link "> Contact Info" [ref=e5490] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e5491]:
+                    - generic [ref=e5493]:
+                      - checkbox "By Maitri Enggtech" [ref=e5494]
+                      - text: By Maitri Enggtech
+                    - generic [ref=e5496]:
+                      - generic [ref=e5497]:
+                        - heading "Maitri Enggtech" [level=4] [ref=e5498]:
+                          - generic [ref=e5500]: Maitri Enggtech
+                        - generic [ref=e5501]:
+                          - paragraph [ref=e5502]: "Location : Mumbai, Maharashtra"
+                          - paragraph [ref=e5503]: "About : Maitri Enggtech specialize in high-grade industrial flanges, offering precision-engineered standard and custom designs suitable for high-pressure, high-temperature applications across diverse industries."
+                      - generic [ref=e5504]:
+                        - link "> View Details" [ref=e5505] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=7502
+                        - link "> Contact Info" [ref=e5506] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e5507]:
+                    - generic [ref=e5509]:
+                      - checkbox "By AMT CO., LTD" [ref=e5510]
+                      - text: By AMT CO., LTD
+                    - generic [ref=e5512]:
+                      - generic [ref=e5513]:
+                        - heading "AMT CO., LTD" [level=4] [ref=e5514]:
+                          - generic [ref=e5516]: AMT CO., LTD
+                        - paragraph [ref=e5518]: "About : AMT is supplying forgings and equipments demanded in the field of chemical and petrochemical plant, refinery, environment plant, power plant, and renewable energy."
+                      - generic [ref=e5519]:
+                        - link "> View Details" [ref=e5520] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=7485
+                        - link "> Contact Info" [ref=e5521] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e5522]:
+                    - generic [ref=e5524]:
+                      - checkbox "By Sara Sae Private Limited (DEHRADUN)" [ref=e5525]
+                      - text: By Sara Sae Private Limited (DEHRADUN)
+                    - generic [ref=e5527]:
+                      - generic [ref=e5528]:
+                        - heading "Sara Sae Private Limited (DEHRADUN)" [level=4] [ref=e5529]:
+                          - generic [ref=e5531]: Sara Sae Private Limited (DEHRADUN)
+                        - generic [ref=e5532]:
+                          - paragraph [ref=e5533]: "Location : Dehradun, Uttarakhand"
+                          - paragraph [ref=e5534]: "About : Sara Sae Private Limited, based in India, manufactures oilfield equipment like hammer unions, swivel joints, and hydraulic tongs, adhering to API standards, with a global distribution network."
+                      - generic [ref=e5535]:
+                        - link "> View Details" [ref=e5536] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4832
+                        - link "> Contact Info" [ref=e5537] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e5538]:
+                    - generic [ref=e5540]:
+                      - checkbox "By Vikas Steel & Engineering Co" [ref=e5541]
+                      - text: By Vikas Steel & Engineering Co
+                    - generic [ref=e5543]:
+                      - generic [ref=e5544]:
+                        - heading "Vikas Steel & Engineering Co" [level=4] [ref=e5545]:
+                          - generic [ref=e5547]: Vikas Steel & Engineering Co
+                        - generic [ref=e5548]:
+                          - paragraph [ref=e5549]: "Location : Pune, Maharashtra"
+                          - paragraph [ref=e5550]: "About : Vikas Steel & Engineering Co., established in 1982. They specialize in stainless steel rods, Inconel round bars, Monel tubes, and other high-quality products."
+                      - generic [ref=e5551]:
+                        - link "> View Details" [ref=e5552] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3954
+                        - link "> Contact Info" [ref=e5553] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e5554]:
+                    - generic [ref=e5556]:
+                      - checkbox "By CALCUTTA TUBE CENTRE(CTC)" [ref=e5557]
+                      - text: By CALCUTTA TUBE CENTRE(CTC)
+                    - generic [ref=e5559]:
+                      - generic [ref=e5560]:
+                        - heading "CALCUTTA TUBE CENTRE(CTC)" [level=4] [ref=e5561]:
+                          - generic [ref=e5563]: CALCUTTA TUBE CENTRE(CTC)
+                        - generic [ref=e5564]:
+                          - paragraph [ref=e5565]: "Location : Bengaluru, Karnataka"
+                          - paragraph [ref=e5566]: "About : Established in 1974, by Mr Sawarmal Agarwal, as a registered distributor for plumbing peripherals, CTC is now one of the largest distributors for the same in South India.They have also ventured into manufacturing with their in-house brand of roofing sheets called TruTuff."
+                      - generic [ref=e5567]:
+                        - link "> View Details" [ref=e5568] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3587
+                        - link "> Contact Info" [ref=e5569] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e5570]:
+                    - generic [ref=e5572]:
+                      - checkbox "By VIKAS TRADING CO." [ref=e5573]
+                      - text: By VIKAS TRADING CO.
+                    - generic [ref=e5575]:
+                      - generic [ref=e5576]:
+                        - heading "VIKAS TRADING CO." [level=4] [ref=e5577]:
+                          - generic [ref=e5579]: VIKAS TRADING CO.
+                        - generic [ref=e5580]:
+                          - paragraph [ref=e5581]: "Location : Bharuch, Gujarat"
+                          - paragraph [ref=e5582]: "About : VIKAS TRADING CO. is a dealer of Lakshya Powertech Limited."
+                      - generic [ref=e5583]:
+                        - link "> View Details" [ref=e5584] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=11085
+                        - link "> Contact Info" [ref=e5585] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e5586]:
+                    - generic [ref=e5588]:
+                      - checkbox "By BHARAT STEELS" [ref=e5589]
+                      - text: By BHARAT STEELS
+                    - generic [ref=e5591]:
+                      - generic [ref=e5592]:
+                        - heading "BHARAT STEELS" [level=4] [ref=e5593]:
+                          - generic [ref=e5595]: BHARAT STEELS
+                        - generic [ref=e5596]:
+                          - paragraph [ref=e5597]: "Location : Patiala, Punjab"
+                          - paragraph [ref=e5598]: "About : Bharat Steels is a well-known business based in Patiala, Punjab, India. They specialize in the wholesale and retail distribution of various iron and steel products."
+                      - generic [ref=e5599]:
+                        - link "> View Details" [ref=e5600] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4276
+                        - link "> Contact Info" [ref=e5601] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e5602]:
+                    - generic [ref=e5604]:
+                      - checkbox "By Agarwal Enterprises (DEALER OF KSB PUMPS LTD.)" [ref=e5605]
+                      - text: By Agarwal Enterprises (DEALER OF KSB PUMPS LTD.)
+                    - generic [ref=e5607]:
+                      - generic [ref=e5608]:
+                        - heading "Agarwal Enterprises (DEALER OF KSB PUMPS LTD.)" [level=4] [ref=e5609]:
+                          - generic [ref=e5611]: Agarwal Enterprises (DEALER OF KSB PUMPS LTD.)
+                        - generic [ref=e5612]:
+                          - paragraph [ref=e5613]: "Location : Agra, Uttar Pradesh"
+                          - paragraph [ref=e5614]: "About : Agarwal Enterprises is a dealer of KSB PUMPS LTD."
+                      - generic [ref=e5615]:
+                        - link "> View Details" [ref=e5616] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4463
+                        - link "> Contact Info" [ref=e5617] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e5618]:
+                    - generic [ref=e5620]:
+                      - checkbox "By KPS Forge (India) Private Limited" [ref=e5621]
+                      - text: By KPS Forge (India) Private Limited
+                    - generic [ref=e5623]:
+                      - generic [ref=e5624]:
+                        - heading "KPS Forge (India) Private Limited" [level=4] [ref=e5625]:
+                          - generic [ref=e5627]: KPS Forge (India) Private Limited
+                        - generic [ref=e5628]:
+                          - paragraph [ref=e5629]: "Location : Uttar Pradesh"
+                          - paragraph [ref=e5630]: "About : KPS Forge (India) Pvt. Ltd. specializes in high-quality custom forgings, including rings, round bars, tubesheets, flanges, and fittings, serving global industries since 2007"
+                      - generic [ref=e5631]:
+                        - link "> View Details" [ref=e5632] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3604
+                        - link "> Contact Info" [ref=e5633] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e5634]:
+                    - generic [ref=e5636]:
+                      - checkbox "By METAL FORGE INDIA" [ref=e5637]
+                      - text: By METAL FORGE INDIA
+                    - generic [ref=e5639]:
+                      - generic [ref=e5640]:
+                        - heading "METAL FORGE INDIA" [level=4] [ref=e5641]:
+                          - generic [ref=e5643]: METAL FORGE INDIA
+                        - generic [ref=e5644]:
+                          - paragraph [ref=e5645]: "Location : Mumbai, Maharashtra"
+                          - paragraph [ref=e5646]: "About : MetalForgeIndia is a micro-sized unit primarily committed to manufacturing of pipe fittings, flanges, fasteners and allied machined components."
+                      - generic [ref=e5647]:
+                        - link "> View Details" [ref=e5648] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=2627
+                        - link "> Contact Info" [ref=e5649] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e5650]:
+                    - generic [ref=e5652]:
+                      - checkbox "By SN.S. Steels" [ref=e5653]
+                      - text: By SN.S. Steels
+                    - generic [ref=e5655]:
+                      - generic [ref=e5656]:
+                        - heading "SN.S. Steels" [level=4] [ref=e5657]:
+                          - generic [ref=e5659]: SN.S. Steels
+                        - generic [ref=e5660]:
+                          - paragraph [ref=e5661]: "Location : Tiruchirappalli, Tamil Nadu"
+                          - paragraph [ref=e5662]: "About : SN.S. Steels, an authorized dealer of steel and cement products."
+                      - generic [ref=e5663]:
+                        - link "> View Details" [ref=e5664] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4065
+                        - link "> Contact Info" [ref=e5665] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e5666]:
+                    - generic [ref=e5668]:
+                      - checkbox "By Simplex Trading Company" [ref=e5669]
+                      - text: By Simplex Trading Company
+                    - generic [ref=e5671]:
+                      - generic [ref=e5672]:
+                        - heading "Simplex Trading Company" [level=4] [ref=e5673]:
+                          - generic [ref=e5675]: Simplex Trading Company
+                        - generic [ref=e5676]:
+                          - paragraph [ref=e5677]: "Location : Mumbai, Maharashtra"
+                          - paragraph [ref=e5678]: "About : Simplex Trading Company is a leading supplier of high-end industrial tubes, pipes, and structural steel in both Indian and overseas markets."
+                      - generic [ref=e5679]:
+                        - link "> View Details" [ref=e5680] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3820
+                        - link "> Contact Info" [ref=e5681] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e5682]:
+                    - generic [ref=e5684]:
+                      - checkbox "By Kakode Trading LLP" [ref=e5685]
+                      - text: By Kakode Trading LLP
+                    - generic [ref=e5687]:
+                      - generic [ref=e5688]:
+                        - heading "Kakode Trading LLP" [level=4] [ref=e5689]:
+                          - generic [ref=e5691]: Kakode Trading LLP
+                        - generic [ref=e5692]:
+                          - paragraph [ref=e5693]: "Location : Margao, Goa"
+                          - paragraph [ref=e5694]: "About : Kakode Trading LLP is a leading distributor of construction materials and equipment in Goa, India.They offer a wide range of products, including steel, cement etc."
+                      - generic [ref=e5695]:
+                        - link "> View Details" [ref=e5696] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3889
+                        - link "> Contact Info" [ref=e5697] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e5698]:
+                    - generic [ref=e5700]:
+                      - checkbox "By G.C Steels India Pvt. Ltd. (DISTRIBUTOR OF JSW STEEL LIMITED)" [ref=e5701]
+                      - text: By G.C Steels India Pvt. Ltd. (DISTRIBUTOR OF JSW STEEL LIMITED)
+                    - generic [ref=e5703]:
+                      - generic [ref=e5704]:
+                        - heading "G.C Steels India Pvt. Ltd. (DISTRIBUTOR OF JSW STEEL LIMITED)" [level=4] [ref=e5705]:
+                          - generic [ref=e5707]: G.C Steels India Pvt. Ltd. (DISTRIBUTOR OF JSW STEEL LIMITED)
+                        - generic [ref=e5708]:
+                          - paragraph [ref=e5709]: "Location : Ambala, Haryana"
+                          - paragraph [ref=e5710]: "About : G.C Steels India Pvt. Ltd. is authorised distributor of JSW Steel Limited."
+                      - generic [ref=e5711]:
+                        - link "> View Details" [ref=e5712] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=9363
+                        - link "> Contact Info" [ref=e5713] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e5714]:
+                    - generic [ref=e5716]:
+                      - checkbox "By RBS ENTERPRISES" [ref=e5717]
+                      - text: By RBS ENTERPRISES
+                    - generic [ref=e5719]:
+                      - generic [ref=e5720]:
+                        - heading "RBS ENTERPRISES" [level=4] [ref=e5721]:
+                          - generic [ref=e5723]: RBS ENTERPRISES
+                        - generic [ref=e5724]:
+                          - paragraph [ref=e5725]: "Location : Yamunanagar, Haryana"
+                          - paragraph [ref=e5726]: "About : RBS Enterprises, located on Workshop Road, Industrial Area, Opp. Jyoti Palace, is engaged in trading, wholesaling/distribution, and manufacturing of industrial products and components."
+                      - generic [ref=e5727]:
+                        - link "> View Details" [ref=e5728] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=12158
+                        - link "> Contact Info" [ref=e5729] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e5730]:
+                    - generic [ref=e5732]:
+                      - checkbox "By VALVITALIA SPA / Nuova Giungas" [ref=e5733]
+                      - text: By VALVITALIA SPA / Nuova Giungas
+                    - generic [ref=e5735]:
+                      - generic [ref=e5736]:
+                        - heading "VALVITALIA SPA / Nuova Giungas" [level=4] [ref=e5737]:
+                          - generic [ref=e5739]: VALVITALIA SPA / Nuova Giungas
+                        - paragraph [ref=e5741]: "About : They are an Italian multinational group specialized in the design, production and global supply of valves, gas and fire-fighting systems, fittings, for the energy, marine and civil industries since 1965."
+                      - generic [ref=e5742]:
+                        - link "> View Details" [ref=e5743] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=369
+                        - link "> Contact Info" [ref=e5744] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e5745]:
+                    - generic [ref=e5747]:
+                      - checkbox "By Dynamic Forge & Fittings (I) Pvt. Ltd." [ref=e5748]
+                      - text: By Dynamic Forge & Fittings (I) Pvt. Ltd.
+                    - generic [ref=e5750]:
+                      - generic [ref=e5751]:
+                        - heading "Dynamic Forge & Fittings (I) Pvt. Ltd." [level=4] [ref=e5752]:
+                          - generic [ref=e5754]: Dynamic Forge & Fittings (I) Pvt. Ltd.
+                        - generic [ref=e5755]:
+                          - paragraph [ref=e5756]: "Location : Mumbai, Maharashtra"
+                          - paragraph [ref=e5757]: "About : Since 2005, Dynamic Forge & Fittings (I) P. Limited has manufactured flange, elbow, tee, reduction, reducers, caps, cross, stubend / lapjoint, forged fitting materials"
+                      - generic [ref=e5758]:
+                        - link "> View Details" [ref=e5759] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=1950
+                        - link "> Contact Info" [ref=e5760] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e5761]:
+                    - generic [ref=e5763]:
+                      - checkbox "By PRIMIER STEELS" [ref=e5764]
+                      - text: By PRIMIER STEELS
+                    - generic [ref=e5766]:
+                      - generic [ref=e5767]:
+                        - heading "PRIMIER STEELS" [level=4] [ref=e5768]:
+                          - generic [ref=e5770]: PRIMIER STEELS
+                        - generic [ref=e5771]:
+                          - paragraph [ref=e5772]: "Location : Tiruppur, Tamil Nadu"
+                          - paragraph [ref=e5773]: "About : Premier Steels, supplies high-quality steel products."
+                      - generic [ref=e5774]:
+                        - link "> View Details" [ref=e5775] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4111
+                        - link "> Contact Info" [ref=e5776] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e5777]:
+                    - generic [ref=e5779]:
+                      - checkbox "By Rajkrupa Metal Industries (DISTRIBUTOR OF Special Flanges)" [ref=e5780]
+                      - text: By Rajkrupa Metal Industries (DISTRIBUTOR OF Special Flanges)
+                    - generic [ref=e5782]:
+                      - generic [ref=e5783]:
+                        - heading "Rajkrupa Metal Industries (DISTRIBUTOR OF Special Flanges)" [level=4] [ref=e5784]:
+                          - generic [ref=e5786]: Rajkrupa Metal Industries (DISTRIBUTOR OF Special Flanges)
+                        - generic [ref=e5787]:
+                          - paragraph [ref=e5788]: "Location : Mumbai, Maharashtra"
+                          - paragraph [ref=e5789]: "About : Rajkrupa Metal Industries have a wide range of specialized products.known widely as one of the top manufacturers of round Bar, Wire Mesh, Perforated Sheets, Phosphor Bronze, Aluminium Bronze, Lead Gun Metal, Naval Brass, etc."
+                      - generic [ref=e5790]:
+                        - link "> View Details" [ref=e5791] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=7889
+                        - link "> Contact Info" [ref=e5792] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e5793]:
+                    - generic [ref=e5795]:
+                      - checkbox "By Meenakshi Cements Suppliers (MCS)" [ref=e5796]
+                      - text: By Meenakshi Cements Suppliers (MCS)
+                    - generic [ref=e5798]:
+                      - generic [ref=e5799]:
+                        - heading "Meenakshi Cements Suppliers (MCS)" [level=4] [ref=e5800]:
+                          - generic [ref=e5802]: Meenakshi Cements Suppliers (MCS)
+                        - generic [ref=e5803]:
+                          - paragraph [ref=e5804]: "Location : Bengaluru, Karnataka"
+                          - paragraph [ref=e5805]: "About : Established in 2001, Meenakshi Cements Suppliers (MCS) is a leading wholesale and retail dealership specializing in high-quality TMT bars, cements, and various other construction materials."
+                      - generic [ref=e5806]:
+                        - link "> View Details" [ref=e5807] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3949
+                        - link "> Contact Info" [ref=e5808] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e5809]:
+                    - generic [ref=e5811]:
+                      - checkbox "By Sankalp Engineers" [ref=e5812]
+                      - text: By Sankalp Engineers
+                    - generic [ref=e5814]:
+                      - generic [ref=e5815]:
+                        - heading "Sankalp Engineers" [level=4] [ref=e5816]:
+                          - generic [ref=e5818]: Sankalp Engineers
+                        - generic [ref=e5819]:
+                          - paragraph [ref=e5820]: "Location : Pune, Maharashtra"
+                          - paragraph [ref=e5821]: "About : Sankalp Engineers leading manufacturer in the field of Flanges, Fittings, Flow Elements, Steam Header and Piping, PRDS, Valves and allied products."
+                      - generic [ref=e5822]:
+                        - link "> View Details" [ref=e5823] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=7458
+                        - link "> Contact Info" [ref=e5824] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e5825]:
+                    - generic [ref=e5827]:
+                      - checkbox "By Engineering Service Enterprise (KOLKATA)" [ref=e5828]
+                      - text: By Engineering Service Enterprise (KOLKATA)
+                    - generic [ref=e5830]:
+                      - generic [ref=e5831]:
+                        - heading "Engineering Service Enterprise (KOLKATA)" [level=4] [ref=e5832]:
+                          - generic [ref=e5834]: Engineering Service Enterprise (KOLKATA)
+                        - generic [ref=e5835]:
+                          - paragraph [ref=e5836]: "Location : Kolkata, West Bengal"
+                          - paragraph [ref=e5837]: "About : Established in 1993, Engineering Service Enterprise is a manufacturer and exporter of pipe fittings, flanges, gaskets, valves, and fabricated items."
+                      - generic [ref=e5838]:
+                        - link "> View Details" [ref=e5839] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=7823
+                        - link "> Contact Info" [ref=e5840] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e5841]:
+                    - generic [ref=e5843]:
+                      - checkbox "By PETRO CHEM INDUSTRIES" [ref=e5844]
+                      - text: By PETRO CHEM INDUSTRIES
+                    - generic [ref=e5846]:
+                      - generic [ref=e5847]:
+                        - heading "PETRO CHEM INDUSTRIES" [level=4] [ref=e5848]:
+                          - generic [ref=e5850]: PETRO CHEM INDUSTRIES
+                        - generic [ref=e5851]:
+                          - paragraph [ref=e5852]: "Location : Vadodara, Gujarat"
+                          - paragraph [ref=e5853]: "About : From a beginning in 1978, the company has grown to be one of the leading manufacturer under “ONE-ROOF” for Skids, Pre-fabricated piping spools, Header/ Strainer, Special Fabrication, Seamless/Welded Butt weld Fittings, Forged Fittings, Forged/Plate Flanges, LR Bends & Special Forging."
+                      - generic [ref=e5854]:
+                        - link "> View Details" [ref=e5855] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=784
+                        - link "> Contact Info" [ref=e5856] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e5857]:
+                    - generic [ref=e5859]:
+                      - checkbox "By BISHAMBHERNATH JINESH CHAND JAIN" [ref=e5860]
+                      - text: By BISHAMBHERNATH JINESH CHAND JAIN
+                    - generic [ref=e5862]:
+                      - generic [ref=e5863]:
+                        - heading "BISHAMBHERNATH JINESH CHAND JAIN" [level=4] [ref=e5864]:
+                          - generic [ref=e5866]: BISHAMBHERNATH JINESH CHAND JAIN
+                        - generic [ref=e5867]:
+                          - paragraph [ref=e5868]: "Location : Jagraon, Uttar Pradesh"
+                          - paragraph [ref=e5869]: "About : BISHAMBHERNATH JINESH CHAND JAIN, based in Agra, Uttar Pradesh, is a manufacturing company specializing in fabricated metal products since 2011, catering to industrial needs."
+                      - generic [ref=e5870]:
+                        - link "> View Details" [ref=e5871] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=1956
+                        - link "> Contact Info" [ref=e5872] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e5873]:
+                    - generic [ref=e5875]:
+                      - checkbox "By Dhan Laxmi Traders" [ref=e5876]
+                      - text: By Dhan Laxmi Traders
+                    - generic [ref=e5878]:
+                      - generic [ref=e5879]:
+                        - heading "Dhan Laxmi Traders" [level=4] [ref=e5880]:
+                          - generic [ref=e5882]: Dhan Laxmi Traders
+                        - generic [ref=e5883]:
+                          - paragraph [ref=e5884]: "Location : Haridwar, Uttarakhand"
+                          - paragraph [ref=e5885]: "About : Dhan Laxmi Traders is a business based in Haridwar, Uttarakhand, India. They specialize in trading and distributing various products, including construction materials and hardware supplies."
+                      - generic [ref=e5886]:
+                        - link "> View Details" [ref=e5887] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4182
+                        - link "> Contact Info" [ref=e5888] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e5889]:
+                    - generic [ref=e5891]:
+                      - checkbox "By Sanghvi Enterprise" [ref=e5892]
+                      - text: By Sanghvi Enterprise
+                    - generic [ref=e5894]:
+                      - generic [ref=e5895]:
+                        - heading "Sanghvi Enterprise" [level=4] [ref=e5896]:
+                          - generic [ref=e5898]: Sanghvi Enterprise
+                        - generic [ref=e5899]:
+                          - paragraph [ref=e5900]: "Location : Mumbai, Maharashtra"
+                          - paragraph [ref=e5901]: "About : Sanghvi Enterprise company specialize in manufacturing and supplying stainless steel materials such as round bars, plates, pipes, perforated sheets, and coils."
+                      - generic [ref=e5902]:
+                        - link "> View Details" [ref=e5903] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3809
+                        - link "> Contact Info" [ref=e5904] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e5905]:
+                    - generic [ref=e5907]:
+                      - checkbox "By Oriental Export Corporation (OFFICIAL DISTRIBUTOR SCHULZ EXPORT GMBH)" [ref=e5908]
+                      - text: By Oriental Export Corporation (OFFICIAL DISTRIBUTOR SCHULZ EXPORT GMBH)
+                    - generic [ref=e5910]:
+                      - generic [ref=e5911]:
+                        - heading "Oriental Export Corporation (OFFICIAL DISTRIBUTOR SCHULZ EXPORT GMBH)" [level=4] [ref=e5912]:
+                          - generic [ref=e5914]: Oriental Export Corporation (OFFICIAL DISTRIBUTOR SCHULZ EXPORT GMBH)
+                        - generic [ref=e5915]:
+                          - paragraph [ref=e5916]: "Location : Mumbai, Maharashtra"
+                          - paragraph [ref=e5917]: "About : OEC(ORIENTAL EXPORT CORPORATION) is a family owned company established in the year 1974 and engaged in manufacturing of Electrical Connectors and Brass Fittings."
+                      - generic [ref=e5918]:
+                        - link "> View Details" [ref=e5919] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=7879
+                        - link "> Contact Info" [ref=e5920] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e5921]:
+                    - generic [ref=e5923]:
+                      - checkbox "By ITM S.R.L." [ref=e5924]
+                      - text: By ITM S.R.L.
+                    - generic [ref=e5926]:
+                      - generic [ref=e5927]:
+                        - heading "ITM S.R.L." [level=4] [ref=e5928]:
+                          - generic [ref=e5930]: ITM S.R.L.
+                        - paragraph [ref=e5932]: "About : ITM SRL is one of the most important realities for the design, realization and service of machinery and equipment second hand for the drawing and all the machines for metallic wire and non ferrous wire."
+                      - generic [ref=e5933]:
+                        - link "> View Details" [ref=e5934] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=468
+                        - link "> Contact Info" [ref=e5935] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e5936]:
+                    - generic [ref=e5938]:
+                      - checkbox "By SCA INTERNATIONAL ISPAT PRIVATE LIMITED" [ref=e5939]
+                      - text: By SCA INTERNATIONAL ISPAT PRIVATE LIMITED
+                    - generic [ref=e5941]:
+                      - generic [ref=e5942]:
+                        - heading "SCA INTERNATIONAL ISPAT PRIVATE LIMITED" [level=4] [ref=e5943]:
+                          - generic [ref=e5945]: SCA INTERNATIONAL ISPAT PRIVATE LIMITED
+                        - generic [ref=e5946]:
+                          - paragraph [ref=e5947]: "Location : Mumbai, Maharashtra"
+                          - paragraph [ref=e5948]: "About : SCA International Ispat Private Limited is a private limited company based in Mumbai, Maharashtra, India."
+                      - generic [ref=e5949]:
+                        - link "> View Details" [ref=e5950] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3814
+                        - link "> Contact Info" [ref=e5951] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e5952]:
+                    - generic [ref=e5954]:
+                      - checkbox "By CD INDUSTRIES" [ref=e5955]
+                      - text: By CD INDUSTRIES
+                    - generic [ref=e5957]:
+                      - generic [ref=e5958]:
+                        - heading "CD INDUSTRIES" [level=4] [ref=e5959]:
+                          - generic [ref=e5961]: CD INDUSTRIES
+                        - generic [ref=e5962]:
+                          - paragraph [ref=e5963]: "Location : Uttar Pradesh"
+                          - paragraph [ref=e5964]: "About : CD INDUSTRIES are a Forging manufacturing company, located in Ghaziabad .They manufacture a wide-range of high-quality forged flanges including Blind Flange, Slip on Flange, Spectacle Lap Joint Flange, Threaded Flange, Long Weld Neck Flange, and Socket Weld Neck Flange.They also produce Gears, Forged Rings, Rolls, Crankshafts, Hollow Bars and Self-Reinforced Nozzles."
+                      - generic [ref=e5965]:
+                        - link "> View Details" [ref=e5966] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=1694
+                        - link "> Contact Info" [ref=e5967] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e5968]:
+                    - generic [ref=e5970]:
+                      - checkbox "By New Forge and Fittings" [ref=e5971]
+                      - text: By New Forge and Fittings
+                    - generic [ref=e5973]:
+                      - generic [ref=e5974]:
+                        - heading "New Forge and Fittings" [level=4] [ref=e5975]:
+                          - generic [ref=e5977]: New Forge and Fittings
+                        - generic [ref=e5978]:
+                          - paragraph [ref=e5979]: "Location : Mumbai, Maharashtra"
+                          - paragraph [ref=e5980]: "About : New Forge And Fittings provides wide range of pipe couplings, hot rolled coils, hot rolled steel coil, stainless steel angle, stainless steel shapes & steel section"
+                      - generic [ref=e5981]:
+                        - link "> View Details" [ref=e5982] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=7382
+                        - link "> Contact Info" [ref=e5983] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e5984]:
+                    - generic [ref=e5986]:
+                      - checkbox "By Surajmal Tansukhrai" [ref=e5987]
+                      - text: By Surajmal Tansukhrai
+                    - generic [ref=e5989]:
+                      - generic [ref=e5990]:
+                        - heading "Surajmal Tansukhrai" [level=4] [ref=e5991]:
+                          - generic [ref=e5993]: Surajmal Tansukhrai
+                        - generic [ref=e5994]:
+                          - paragraph [ref=e5995]: "Location : Ajmer, Rajasthan"
+                          - paragraph [ref=e5996]: "About : Wholesale of construction supplies."
+                      - generic [ref=e5997]:
+                        - link "> View Details" [ref=e5998] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3678
+                        - link "> Contact Info" [ref=e5999] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e6000]:
+                    - generic [ref=e6002]:
+                      - checkbox "By G. R. FORGING" [ref=e6003]
+                      - text: By G. R. FORGING
+                    - generic [ref=e6005]:
+                      - generic [ref=e6006]:
+                        - heading "G. R. FORGING" [level=4] [ref=e6007]:
+                          - generic [ref=e6009]: G. R. FORGING
+                        - generic [ref=e6010]:
+                          - paragraph [ref=e6011]: "Location : West Bengal"
+                          - paragraph [ref=e6012]: "About : G.R.FORGING unifies its trading, manufacturing, importing, and exporting actions under a single roof. They provide product solutions to various industry needs"
+                      - generic [ref=e6013]:
+                        - link "> View Details" [ref=e6014] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=204
+                        - link "> Contact Info" [ref=e6015] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e6016]:
+                    - generic [ref=e6018]:
+                      - checkbox "By SIDHARTH & GAUTAM ENGINEERS PVT. LTD." [ref=e6019]
+                      - text: By SIDHARTH & GAUTAM ENGINEERS PVT. LTD.
+                    - generic [ref=e6021]:
+                      - generic [ref=e6022]:
+                        - heading "SIDHARTH & GAUTAM ENGINEERS PVT. LTD." [level=4] [ref=e6023]:
+                          - generic [ref=e6025]: SIDHARTH & GAUTAM ENGINEERS PVT. LTD.
+                        - generic [ref=e6026]:
+                          - paragraph [ref=e6027]: "Location : Palwal, Haryana"
+                          - paragraph [ref=e6028]: "About : Siddharth & Gautam Engineers has come a long way since its inception in 1991. Progressively evolved as the leading manufacturer of piping fabrication and pipe-fittings, S&G maintains a position of market leadership with the most diverse product offerings."
+                      - generic [ref=e6029]:
+                        - link "> View Details" [ref=e6030] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=818
+                        - link "> Contact Info" [ref=e6031] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e6032]:
+                    - generic [ref=e6034]:
+                      - checkbox "By SRI ADITYA TRADERS" [ref=e6035]
+                      - text: By SRI ADITYA TRADERS
+                    - generic [ref=e6037]:
+                      - generic [ref=e6038]:
+                        - heading "SRI ADITYA TRADERS" [level=4] [ref=e6039]:
+                          - generic [ref=e6041]: SRI ADITYA TRADERS
+                        - generic [ref=e6042]:
+                          - paragraph [ref=e6043]: "Location : Odisha"
+                          - paragraph [ref=e6044]: "About : Sri Aditya Traders in Ganjam, Odisha, is a dealer, stockist and trader."
+                      - generic [ref=e6045]:
+                        - link "> View Details" [ref=e6046] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3826
+                        - link "> Contact Info" [ref=e6047] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e6048]:
+                    - generic [ref=e6050]:
+                      - checkbox "By AIRA EURO AUTOMATION PVT. LTD." [ref=e6051]
+                      - text: By AIRA EURO AUTOMATION PVT. LTD.
+                    - generic [ref=e6053]:
+                      - generic [ref=e6054]:
+                        - heading "AIRA EURO AUTOMATION PVT. LTD." [level=4] [ref=e6055]:
+                          - generic [ref=e6057]: AIRA EURO AUTOMATION PVT. LTD.
+                        - generic [ref=e6058]:
+                          - paragraph [ref=e6059]: "Location : Ahmedabad, Gujarat"
+                          - paragraph [ref=e6060]: "About : Established year 1996.Aira Euro Automation Pvt. Ltd has gained success in the market by manufacturing and exporting a remarkable gamut of Pneumatic Ball Valve, Pneumatic Butterfly Valve, Pneumatic Control Valve, Solenoid Valve, etc."
+                      - generic [ref=e6061]:
+                        - link "> View Details" [ref=e6062] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=536
+                        - link "> Contact Info" [ref=e6063] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e6064]:
+                    - generic [ref=e6066]:
+                      - checkbox "By Power Trading Company" [ref=e6067]
+                      - text: By Power Trading Company
+                    - generic [ref=e6069]:
+                      - generic [ref=e6070]:
+                        - heading "Power Trading Company" [level=4] [ref=e6071]:
+                          - generic [ref=e6073]: Power Trading Company
+                        - generic [ref=e6074]:
+                          - paragraph [ref=e6075]: "Location : Tiruchirappalli, Tamil Nadu"
+                          - paragraph [ref=e6076]: "About : Power Trading Company stands out as a leading provider of both Trade and Non-Trade bulkers, standard bags, TMT bars, sand, and paints."
+                      - generic [ref=e6077]:
+                        - link "> View Details" [ref=e6078] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4048
+                        - link "> Contact Info" [ref=e6079] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e6080]:
+                    - generic [ref=e6082]:
+                      - checkbox "By Spire Industries Pvt. Ltd. (HALOL)" [ref=e6083]
+                      - text: By Spire Industries Pvt. Ltd. (HALOL)
+                    - generic [ref=e6085]:
+                      - generic [ref=e6086]:
+                        - heading "Spire Industries Pvt. Ltd. (HALOL)" [level=4] [ref=e6087]:
+                          - generic [ref=e6089]: Spire Industries Pvt. Ltd. (HALOL)
+                        - generic [ref=e6090]:
+                          - paragraph [ref=e6091]: "Location : Halol, Gujarat"
+                          - paragraph [ref=e6092]: "About : Spire Industries Pvt. Ltd. is a leading Manufacturer of Forged and Machined Components."
+                      - generic [ref=e6093]:
+                        - link "> View Details" [ref=e6094] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=7523
+                        - link "> Contact Info" [ref=e6095] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e6096]:
+                    - generic [ref=e6098]:
+                      - checkbox "By KISAAN DIE TECH PVT LTD" [ref=e6099]
+                      - text: By KISAAN DIE TECH PVT LTD
+                    - generic [ref=e6101]:
+                      - generic [ref=e6102]:
+                        - heading "KISAAN DIE TECH PVT LTD" [level=4] [ref=e6103]:
+                          - generic [ref=e6105]: KISAAN DIE TECH PVT LTD
+                        - generic [ref=e6106]:
+                          - paragraph [ref=e6107]: "Location : Ghaziabad, Uttar Pradesh"
+                          - paragraph [ref=e6108]: "About : Kisaan Die Tech, founded in 2005 in Ghaziabad, India, specializes in forging and machining flanges, custom parts, and more, with facilities in India and Canada for global precision solutions."
+                          - listitem [ref=e6109]: "Quote Recevied : 1"
+                      - generic [ref=e6110]:
+                        - link "> View Details" [ref=e6111] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=2497
+                        - link "> Contact Info" [ref=e6112] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e6113]:
+                    - generic [ref=e6115]:
+                      - checkbox "By ABAJ TRADING COMPANY" [ref=e6116]
+                      - text: By ABAJ TRADING COMPANY
+                    - generic [ref=e6118]:
+                      - generic [ref=e6119]:
+                        - heading "ABAJ TRADING COMPANY" [level=4] [ref=e6120]:
+                          - generic [ref=e6122]: ABAJ TRADING COMPANY
+                        - generic [ref=e6123]:
+                          - paragraph [ref=e6124]: "Location : Ahmedabad, Gujarat"
+                          - paragraph [ref=e6125]: "About : ABAJ TRADING COMPANY is a dealer of Lakshya Powertech Limited."
+                      - generic [ref=e6126]:
+                        - link "> View Details" [ref=e6127] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=10639
+                        - link "> Contact Info" [ref=e6128] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e6129]:
+                    - generic [ref=e6131]:
+                      - checkbox "By Pan India Consultants Pvt. Ltd (CP OF HOLMATRO)" [ref=e6132]
+                      - text: By Pan India Consultants Pvt. Ltd (CP OF HOLMATRO)
+                    - generic [ref=e6134]:
+                      - generic [ref=e6135]:
+                        - heading "Pan India Consultants Pvt. Ltd (CP OF HOLMATRO)" [level=4] [ref=e6136]:
+                          - generic [ref=e6138]: Pan India Consultants Pvt. Ltd (CP OF HOLMATRO)
+                        - generic [ref=e6139]:
+                          - paragraph [ref=e6140]: "Location : Gurgaon, Haryana"
+                          - paragraph [ref=e6141]: "About : Pan India Consultants Pvt. Ltd., established in 1985, specializes in engineering, GIS, remote sensing, and system integration, representing global OEMs and offering advanced solutions across diverse industries"
+                      - generic [ref=e6142]:
+                        - link "> View Details" [ref=e6143] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=5806
+                        - link "> Contact Info" [ref=e6144] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e6145]:
+                    - generic [ref=e6147]:
+                      - checkbox "By Eckhardt Steel & Alloys" [ref=e6148]
+                      - text: By Eckhardt Steel & Alloys
+                    - generic [ref=e6150]:
+                      - generic [ref=e6151]:
+                        - heading "Eckhardt Steel & Alloys" [level=4] [ref=e6152]:
+                          - generic [ref=e6154]: Eckhardt Steel & Alloys
+                        - generic [ref=e6155]:
+                          - paragraph [ref=e6156]: "Location : Mumbai, Maharashtra"
+                          - paragraph [ref=e6157]: "About : Founded in 2004, Eckhardt Steel & Alloys is an ISO-certified company from Mumbai, Maharahtra, engaged in Manufacturing, Exporting and Supplying Steel Products."
+                      - generic [ref=e6158]:
+                        - link "> View Details" [ref=e6159] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=7361
+                        - link "> Contact Info" [ref=e6160] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e6161]:
+                    - generic [ref=e6163]:
+                      - checkbox "By Stewards and Lloyds of India Ltd." [ref=e6164]
+                      - text: By Stewards and Lloyds of India Ltd.
+                    - generic [ref=e6166]:
+                      - generic [ref=e6167]:
+                        - heading "Stewards and Lloyds of India Ltd." [level=4] [ref=e6168]:
+                          - generic [ref=e6170]: Stewards and Lloyds of India Ltd.
+                        - generic [ref=e6171]:
+                          - paragraph [ref=e6172]: "Location : West Bengal"
+                          - paragraph [ref=e6173]: "About : Stewards and Lloyds of India Ltd. (in Liquidation), a subsidiary company of Indian Oil Tanking Ltd having seven decades of extensive experience in the area of piping engineering and one of the leaders in piping and fluid handling, backed by expertise in welding."
+                      - generic [ref=e6174]:
+                        - link "> View Details" [ref=e6175] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=2577
+                        - link "> Contact Info" [ref=e6176] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e6177]:
+                    - generic [ref=e6179]:
+                      - checkbox "By Pelican Metal Inc" [ref=e6180]
+                      - text: By Pelican Metal Inc
+                    - generic [ref=e6182]:
+                      - generic [ref=e6183]:
+                        - heading "Pelican Metal Inc" [level=4] [ref=e6184]:
+                          - generic [ref=e6186]: Pelican Metal Inc
+                        - generic [ref=e6187]:
+                          - paragraph [ref=e6188]: "Location : Mumbai, Maharashtra"
+                          - paragraph [ref=e6189]: "About : Pelican Metal Inc. is a supplier and provider of industrial raw materials based in India. The company specializes in stainless steel (SS) products, including pipes, tubes, sheets, plates."
+                      - generic [ref=e6190]:
+                        - link "> View Details" [ref=e6191] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=11234
+                        - link "> Contact Info" [ref=e6192] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e6193]:
+                    - generic [ref=e6195]:
+                      - checkbox "By Agarwal Enterprises (DEALER OF KSB PUMPS LTD.)" [ref=e6196]
+                      - text: By Agarwal Enterprises (DEALER OF KSB PUMPS LTD.)
+                    - generic [ref=e6198]:
+                      - generic [ref=e6199]:
+                        - heading "Agarwal Enterprises (DEALER OF KSB PUMPS LTD.)" [level=4] [ref=e6200]:
+                          - generic [ref=e6202]: Agarwal Enterprises (DEALER OF KSB PUMPS LTD.)
+                        - generic [ref=e6203]:
+                          - paragraph [ref=e6204]: "Location : Balaghat, Madhya Pradesh"
+                          - paragraph [ref=e6205]: "About : Agarwal Enterprises is a dealer of KSB PUMPS LTD."
+                      - generic [ref=e6206]:
+                        - link "> View Details" [ref=e6207] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=5298
+                        - link "> Contact Info" [ref=e6208] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e6209]:
+                    - generic [ref=e6211]:
+                      - checkbox "By CHANDAN STEEL LIMITED" [ref=e6212]
+                      - text: By CHANDAN STEEL LIMITED
+                    - generic [ref=e6214]:
+                      - generic [ref=e6215]:
+                        - heading "CHANDAN STEEL LIMITED" [level=4] [ref=e6216]:
+                          - generic [ref=e6218]: CHANDAN STEEL LIMITED
+                        - generic [ref=e6219]:
+                          - paragraph [ref=e6220]: "Location : Mumbai, Maharashtra"
+                          - paragraph [ref=e6221]: "About : Chandan Steel Limited thrives on strong relationships, skilled technicians, and a leadership structure focused on effective sales, design, manufacturing, and logistics."
+                      - generic [ref=e6222]:
+                        - link "> View Details" [ref=e6223] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=1925
+                        - link "> Contact Info" [ref=e6224] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e6225]:
+                    - generic [ref=e6227]:
+                      - checkbox "By Devaki steels" [ref=e6228]
+                      - text: By Devaki steels
+                    - generic [ref=e6230]:
+                      - generic [ref=e6231]:
+                        - heading "Devaki steels" [level=4] [ref=e6232]:
+                          - generic [ref=e6234]: Devaki steels
+                        - generic [ref=e6235]:
+                          - paragraph [ref=e6236]: "Location : Goa"
+                          - paragraph [ref=e6237]: "About : Devaki Steels is a prominent steel supplier based in Goa, India. Established in 1985.Devaki Steels is an authorized dealer for Tata Tiscon steel, tubes, and pipes."
+                      - generic [ref=e6238]:
+                        - link "> View Details" [ref=e6239] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3884
+                        - link "> Contact Info" [ref=e6240] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e6241]:
+                    - generic [ref=e6243]:
+                      - checkbox "By Asvin Constructions" [ref=e6244]
+                      - text: By Asvin Constructions
+                    - generic [ref=e6246]:
+                      - generic [ref=e6247]:
+                        - heading "Asvin Constructions" [level=4] [ref=e6248]:
+                          - generic [ref=e6250]: Asvin Constructions
+                        - generic [ref=e6251]:
+                          - paragraph [ref=e6252]: "Location : Coimbatore, Tamil Nadu"
+                          - paragraph [ref=e6253]: "About : Asvin Constructions specialize in construction, design, and project management across industrial, commercial, and residential sectors, offering TMT bars, steel structures, sheets, pipes, plates, and binding wire for high-quality, efficient project execution."
+                      - generic [ref=e6254]:
+                        - link "> View Details" [ref=e6255] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4132
+                        - link "> Contact Info" [ref=e6256] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e6257]:
+                    - generic [ref=e6259]:
+                      - checkbox "By Nomaan Brothers" [ref=e6260]
+                      - text: By Nomaan Brothers
+                    - generic [ref=e6262]:
+                      - generic [ref=e6263]:
+                        - heading "Nomaan Brothers" [level=4] [ref=e6264]:
+                          - generic [ref=e6266]: Nomaan Brothers
+                        - generic [ref=e6267]:
+                          - paragraph [ref=e6268]: "Location : Kolkata, West Bengal"
+                          - paragraph [ref=e6269]: "About : Nomaan Brothers is a trusted partner in industrial project services, specializing in fabrication, installation, and contracting for heavy industries, delivering quality and timely solutions to clients."
+                      - generic [ref=e6270]:
+                        - link "> View Details" [ref=e6271] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=966
+                        - link "> Contact Info" [ref=e6272] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e6273]:
+                    - generic [ref=e6275]:
+                      - checkbox "By XPERT ENGINEERING (DEALER OF EL-O-MATIC(INDIA) PVT. LTD. / INTERVALVE POONAWALLA LTD.)" [ref=e6276]
+                      - text: By XPERT ENGINEERING (DEALER OF EL-O-MATIC(INDIA) PVT. LTD. / INTERVALVE POONAWALLA LTD.)
+                    - generic [ref=e6278]:
+                      - generic [ref=e6279]:
+                        - heading "XPERT ENGINEERING (DEALER OF EL-O-MATIC(INDIA) PVT. LTD. / INTERVALVE POONAWALLA LTD.)" [level=4] [ref=e6280]:
+                          - generic [ref=e6282]: XPERT ENGINEERING (DEALER OF EL-O-MATIC(INDIA) PVT. LTD. / INTERVALVE POONAWALLA LTD.)
+                        - generic [ref=e6283]:
+                          - paragraph [ref=e6284]: "Location : Ahmedabad, Gujarat"
+                          - paragraph [ref=e6285]: "About : XPERT ENGINEERING is a dealer of EL-O-MATIC(INDIA) PVT. LTD."
+                      - generic [ref=e6286]:
+                        - link "> View Details" [ref=e6287] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=6411
+                        - link "> Contact Info" [ref=e6288] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e6289]:
+                    - generic [ref=e6291]:
+                      - checkbox "By F M Traders ,KURLA,MUMBAI" [ref=e6292]
+                      - text: By F M Traders ,KURLA,MUMBAI
+                    - generic [ref=e6294]:
+                      - generic [ref=e6295]:
+                        - heading "F M Traders ,KURLA,MUMBAI" [level=4] [ref=e6296]:
+                          - generic [ref=e6298]: F M Traders ,KURLA,MUMBAI
+                        - generic [ref=e6299]:
+                          - paragraph [ref=e6300]: "Location : Mumbai, Maharashtra"
+                          - paragraph [ref=e6301]: "About : F M Traders is a one stop solution for your entire requirement to avail a huge assortment of pipes, elbow, valves, carbon steel, alloy steel,Stainless Steel Pipe Fittings, Forge Fittings, Flanges, HVAC and FIRE products."
+                      - generic [ref=e6302]:
+                        - link "> View Details" [ref=e6303] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=10392
+                        - link "> Contact Info" [ref=e6304] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e6305]:
+                    - generic [ref=e6307]:
+                      - checkbox "By Gupta Cement Depot" [ref=e6308]
+                      - text: By Gupta Cement Depot
+                    - generic [ref=e6310]:
+                      - generic [ref=e6311]:
+                        - heading "Gupta Cement Depot" [level=4] [ref=e6312]:
+                          - generic [ref=e6314]: Gupta Cement Depot
+                        - generic [ref=e6315]:
+                          - paragraph [ref=e6316]: "Location : Amravati, Maharashtra"
+                          - paragraph [ref=e6317]: "About : Wholesale of metals and metal ores ."
+                      - generic [ref=e6318]:
+                        - link "> View Details" [ref=e6319] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3892
+                        - link "> Contact Info" [ref=e6320] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e6321]:
+                    - generic [ref=e6323]:
+                      - checkbox "By POWERMASTER LTD" [ref=e6324]
+                      - text: By POWERMASTER LTD
+                    - generic [ref=e6326]:
+                      - generic [ref=e6327]:
+                        - heading "POWERMASTER LTD" [level=4] [ref=e6328]:
+                          - generic [ref=e6330]: POWERMASTER LTD
+                        - generic [ref=e6331]:
+                          - paragraph [ref=e6332]: "Location : Navi Mumbai, Maharashtra"
+                          - paragraph [ref=e6333]: "About : Powermaster Ltd., based in Navi Mumbai, India, specializes in manufacturing tube tools, bolting tools, and spring balancers, offering innovative solutions for industrial and engineering applications globally."
+                      - generic [ref=e6334]:
+                        - link "> View Details" [ref=e6335] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=5840
+                        - link "> Contact Info" [ref=e6336] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e6337]:
+                    - generic [ref=e6339]:
+                      - checkbox "By NexGen Technologies Inc." [ref=e6340]
+                      - text: By NexGen Technologies Inc.
+                    - generic [ref=e6342]:
+                      - generic [ref=e6343]:
+                        - heading "NexGen Technologies Inc." [level=4] [ref=e6344]:
+                          - generic [ref=e6346]: NexGen Technologies Inc.
+                        - paragraph [ref=e6348]: "About : hdydhhhyt"
+                      - generic [ref=e6349]:
+                        - link "> View Details" [ref=e6350] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=976
+                        - link "> Contact Info" [ref=e6351] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e6352]:
+                    - generic [ref=e6354]:
+                      - checkbox "By KAY DEE IRON TRADERS" [ref=e6355]
+                      - text: By KAY DEE IRON TRADERS
+                    - generic [ref=e6357]:
+                      - generic [ref=e6358]:
+                        - heading "KAY DEE IRON TRADERS" [level=4] [ref=e6359]:
+                          - generic [ref=e6361]: KAY DEE IRON TRADERS
+                        - generic [ref=e6362]:
+                          - paragraph [ref=e6363]: "Location : New Delhi, Delhi"
+                          - paragraph [ref=e6364]: "About : Kay Dee Iron Traders is a well-established wholesale trading company based in New Delhi, India. They specialize in the distribution of various steel products, catering to the needs of different industries. Their product range includes: Galvanized Corrugated Iron Sheets, Mild Steel Joist Beams, Mild Steel Round Pipes, Mild Steel Angles, Steel Bars, Rods, Plates & Sheets"
+                      - generic [ref=e6365]:
+                        - link "> View Details" [ref=e6366] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4103
+                        - link "> Contact Info" [ref=e6367] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e6368]:
+                    - generic [ref=e6370]:
+                      - checkbox "By MGI (India) Pvt. Ltd. (OFFICIAL DISTRIBUTOR OF MGI)" [ref=e6371]
+                      - text: By MGI (India) Pvt. Ltd. (OFFICIAL DISTRIBUTOR OF MGI)
+                    - generic [ref=e6373]:
+                      - generic [ref=e6374]:
+                        - heading "MGI (India) Pvt. Ltd. (OFFICIAL DISTRIBUTOR OF MGI)" [level=4] [ref=e6375]:
+                          - generic [ref=e6377]: MGI (India) Pvt. Ltd. (OFFICIAL DISTRIBUTOR OF MGI)
+                        - generic [ref=e6378]:
+                          - paragraph [ref=e6379]: "Location : New Delhi, Delhi"
+                          - paragraph [ref=e6380]: "About : MGI (India) Pvt. Ltd. was set up in 2001 as an Indian venture of one of the world’s foremost medical engineering groups. It provides full technical support and design services, understanding the customer’s needs and providing a complete, safe, maintainable and cost effective system."
+                      - generic [ref=e6381]:
+                        - link "> View Details" [ref=e6382] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=7866
+                        - link "> Contact Info" [ref=e6383] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e6384]:
+                    - generic [ref=e6386]:
+                      - checkbox "By THE PUNJAB STEEL WORKS" [ref=e6387]
+                      - text: By THE PUNJAB STEEL WORKS
+                    - generic [ref=e6389]:
+                      - generic [ref=e6390]:
+                        - heading "THE PUNJAB STEEL WORKS" [level=4] [ref=e6391]:
+                          - generic [ref=e6393]: THE PUNJAB STEEL WORKS
+                        - generic [ref=e6394]:
+                          - paragraph [ref=e6395]: "Location : New Delhi, Delhi"
+                          - paragraph [ref=e6396]: "About : Established in the year 1938, THE PUNJAB STEEL WORKS, known better as PSW, has been manufacturig forged & fittings etc. As per International Standards, catering to the requirement of Nuclear, Defence, Chemical, Fertilizer, Petrochemicals, Pharmaceutical and other related Industries."
+                      - generic [ref=e6397]:
+                        - link "> View Details" [ref=e6398] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=2798
+                        - link "> Contact Info" [ref=e6399] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e6400]:
+                    - generic [ref=e6402]:
+                      - checkbox "By PRADEEP METAL LTD." [ref=e6403]
+                      - text: By PRADEEP METAL LTD.
+                    - generic [ref=e6405]:
+                      - generic [ref=e6406]:
+                        - heading "PRADEEP METAL LTD." [level=4] [ref=e6407]:
+                          - generic [ref=e6409]: PRADEEP METAL LTD.
+                        - generic [ref=e6410]:
+                          - paragraph [ref=e6411]: "Location : Maharashtra"
+                          - paragraph [ref=e6412]: "About : Pradeep Metals Limited was founded in 1983. They manufacture closed-die forgings for the Valve, Instrumentation, Petrochemical, and General Engineering sectors."
+                      - generic [ref=e6413]:
+                        - link "> View Details" [ref=e6414] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=1665
+                        - link "> Contact Info" [ref=e6415] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e6416]:
+                    - generic [ref=e6418]:
+                      - checkbox "By Supreme Offshore Construction & Technical Services LTD" [ref=e6419]
+                      - text: By Supreme Offshore Construction & Technical Services LTD
+                    - generic [ref=e6421]:
+                      - generic [ref=e6422]:
+                        - heading "Supreme Offshore Construction & Technical Services LTD" [level=4] [ref=e6423]:
+                          - generic [ref=e6425]: Supreme Offshore Construction & Technical Services LTD
+                        - generic [ref=e6426]:
+                          - paragraph [ref=e6427]: "Location : Mumbai, Maharashtra"
+                          - paragraph [ref=e6428]: "About : Supreme Offshore Construction & Technical Services LTD is a Mumbai-based company providing procurement, fabrication, installation, and commissioning services for upstream oil and natural gas operators."
+                      - generic [ref=e6429]:
+                        - link "> View Details" [ref=e6430] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=1838
+                        - link "> Contact Info" [ref=e6431] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e6432]:
+                    - generic [ref=e6434]:
+                      - checkbox "By Enerpac India Private Limited / Hydratight Ltd. (CP OF ENERPAC)" [ref=e6435]
+                      - text: By Enerpac India Private Limited / Hydratight Ltd. (CP OF ENERPAC)
+                    - generic [ref=e6437]:
+                      - generic [ref=e6438]:
+                        - heading "Enerpac India Private Limited / Hydratight Ltd. (CP OF ENERPAC)" [level=4] [ref=e6439]:
+                          - generic [ref=e6441]: Enerpac India Private Limited / Hydratight Ltd. (CP OF ENERPAC)
+                        - generic [ref=e6442]:
+                          - paragraph [ref=e6443]: "Location : Bengaluru, Karnataka"
+                          - paragraph [ref=e6444]: "About : Enerpac India Private Limited specializes in high-pressure hydraulic tools and systems, offering advanced solutions for lifting, bolting, and industrial applications, tailored to Indian market demands."
+                      - generic [ref=e6445]:
+                        - link "> View Details" [ref=e6446] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=5773
+                        - link "> Contact Info" [ref=e6447] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e6448]:
+                    - generic [ref=e6450]:
+                      - checkbox "By Vamsi Steels" [ref=e6451]
+                      - text: By Vamsi Steels
+                    - generic [ref=e6453]:
+                      - generic [ref=e6454]:
+                        - heading "Vamsi Steels" [level=4] [ref=e6455]:
+                          - generic [ref=e6457]: Vamsi Steels
+                        - generic [ref=e6458]:
+                          - paragraph [ref=e6459]: "Location : Bhimavaram, Andhra Pradesh"
+                          - paragraph [ref=e6460]: "About : Vamsi Steels, is a trusted steel supplier offering high-quality steel products."
+                      - generic [ref=e6461]:
+                        - link "> View Details" [ref=e6462] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4162
+                        - link "> Contact Info" [ref=e6463] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e6464]:
+                    - generic [ref=e6466]:
+                      - checkbox "By Arunachala Agencies" [ref=e6467]
+                      - text: By Arunachala Agencies
+                    - generic [ref=e6469]:
+                      - generic [ref=e6470]:
+                        - heading "Arunachala Agencies" [level=4] [ref=e6471]:
+                          - generic [ref=e6473]: Arunachala Agencies
+                        - generic [ref=e6474]:
+                          - paragraph [ref=e6475]: "Location : Erode, Tamil Nadu"
+                          - paragraph [ref=e6476]: "About : Arunachala Agencies is leading wholesale dealer of Steel, Cement & Other Building Materials etc."
+                      - generic [ref=e6477]:
+                        - link "> View Details" [ref=e6478] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4114
+                        - link "> Contact Info" [ref=e6479] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e6480]:
+                    - generic [ref=e6482]:
+                      - checkbox "By Rishabh Steel Supplier" [ref=e6483]
+                      - text: By Rishabh Steel Supplier
+                    - generic [ref=e6485]:
+                      - generic [ref=e6486]:
+                        - heading "Rishabh Steel Supplier" [level=4] [ref=e6487]:
+                          - generic [ref=e6489]: Rishabh Steel Supplier
+                        - generic [ref=e6490]:
+                          - paragraph [ref=e6491]: "Location : Gandhidham, Gujarat"
+                          - paragraph [ref=e6492]: "About : Since 2008,Rishabh Steel Supplier is a wholesaler based in Gandhidham, Gujarat, India.They offer a variety of products including barbed wire, stainless steel flats etc."
+                      - generic [ref=e6493]:
+                        - link "> View Details" [ref=e6494] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3700
+                        - link "> Contact Info" [ref=e6495] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e6496]:
+                    - generic [ref=e6498]:
+                      - checkbox "By AMBIKA STEEL SOLUTIONS" [ref=e6499]
+                      - text: By AMBIKA STEEL SOLUTIONS
+                    - generic [ref=e6501]:
+                      - generic [ref=e6502]:
+                        - heading "AMBIKA STEEL SOLUTIONS" [level=4] [ref=e6503]:
+                          - generic [ref=e6505]: AMBIKA STEEL SOLUTIONS
+                        - generic [ref=e6506]:
+                          - paragraph [ref=e6507]: "Location : Mumbai, Maharashtra"
+                          - paragraph [ref=e6508]: "About : Ambika Steel Solutions are renowned in the field of Manufacturing and Supplying steel products since 1989 and are now even into exporting products fasteners, flanges, pipes & tubes, fittings, round bars or hex bars, forged fitting, valves, and compression."
+                      - generic [ref=e6509]:
+                        - link "> View Details" [ref=e6510] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=7463
+                        - link "> Contact Info" [ref=e6511] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e6512]:
+                    - generic [ref=e6514]:
+                      - checkbox "By Trouvay & Cauvin" [ref=e6515]
+                      - text: By Trouvay & Cauvin
+                    - generic [ref=e6517]:
+                      - generic [ref=e6518]:
+                        - heading "Trouvay & Cauvin" [level=4] [ref=e6519]:
+                          - generic [ref=e6521]: Trouvay & Cauvin
+                        - paragraph [ref=e6523]: "About : Trouvay & Cauvin is a French company established in 1881, specializing in the supply of pipes, valves, fittings, and structural steel for various industries."
+                      - generic [ref=e6524]:
+                        - link "> View Details" [ref=e6525] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4086
+                        - link "> Contact Info" [ref=e6526] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e6527]:
+                    - generic [ref=e6529]:
+                      - checkbox "By PARAS FITTINGS PVT. LTD" [ref=e6530]
+                      - text: By PARAS FITTINGS PVT. LTD
+                    - generic [ref=e6532]:
+                      - generic [ref=e6533]:
+                        - heading "PARAS FITTINGS PVT. LTD" [level=4] [ref=e6534]:
+                          - generic [ref=e6536]: PARAS FITTINGS PVT. LTD
+                        - generic [ref=e6537]:
+                          - paragraph [ref=e6538]: "Location : Thane, Maharashtra"
+                          - paragraph [ref=e6539]: "About : Paras Fittings Pvt. Ltd. is a specialized manufacturer of top-of-the-line Pipe Fittings, Flanges & Bends. Paras Fittings Pvt. Ltd. basket includes all types of quality pipe fittings & flanges."
+                      - generic [ref=e6540]:
+                        - link "> View Details" [ref=e6541] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3205
+                        - link "> Contact Info" [ref=e6542] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e6543]:
+                    - generic [ref=e6545]:
+                      - checkbox "By SUNDARI TRADERS" [ref=e6546]
+                      - text: By SUNDARI TRADERS
+                    - generic [ref=e6548]:
+                      - generic [ref=e6549]:
+                        - heading "SUNDARI TRADERS" [level=4] [ref=e6550]:
+                          - generic [ref=e6552]: SUNDARI TRADERS
+                        - generic [ref=e6553]:
+                          - paragraph [ref=e6554]: "Location : Odisha"
+                          - paragraph [ref=e6555]: "About : Sundari Traders, located in Kodala, Ganjam, Odisha, specializes in supplying and trading immersion rods."
+                      - generic [ref=e6556]:
+                        - link "> View Details" [ref=e6557] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3831
+                        - link "> Contact Info" [ref=e6558] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e6559]:
+                    - generic [ref=e6561]:
+                      - checkbox "By Amit Ispat Ltd." [ref=e6562]
+                      - text: By Amit Ispat Ltd.
+                    - generic [ref=e6564]:
+                      - generic [ref=e6565]:
+                        - heading "Amit Ispat Ltd." [level=4] [ref=e6566]:
+                          - generic [ref=e6568]: Amit Ispat Ltd.
+                        - generic [ref=e6569]:
+                          - paragraph [ref=e6570]: "Location : Raipur, Chhattisgarh"
+                          - paragraph [ref=e6571]: "About : Founded in 1994,Company deal in a variety of steel products, including TMT Bars, HR Coils, CR Sheets, GP Sheets, GC Sheets, MS Plates, Flats, Angles, Channels, Beams."
+                      - generic [ref=e6572]:
+                        - link "> View Details" [ref=e6573] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3994
+                        - link "> Contact Info" [ref=e6574] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e6575]:
+                    - generic [ref=e6577]:
+                      - checkbox "By Tritorc Equipments Pvt Ltd. (CP OF TRITORC INC.)" [ref=e6578]
+                      - text: By Tritorc Equipments Pvt Ltd. (CP OF TRITORC INC.)
+                    - generic [ref=e6580]:
+                      - generic [ref=e6581]:
+                        - heading "Tritorc Equipments Pvt Ltd. (CP OF TRITORC INC.)" [level=4] [ref=e6582]:
+                          - generic [ref=e6584]: Tritorc Equipments Pvt Ltd. (CP OF TRITORC INC.)
+                        - generic [ref=e6585]:
+                          - paragraph [ref=e6586]: "Location : Thane, Maharashtra"
+                          - paragraph [ref=e6587]: "About : Tritorc has been a manufacturer of various types of Torque Wrenches, Torque Multipliers, Bolt Tensioners, Impact Sockets, On-site Machining Equipment, Turbines Tools & Heat Exchanger Tools."
+                      - generic [ref=e6588]:
+                        - link "> View Details" [ref=e6589] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3592
+                        - link "> Contact Info" [ref=e6590] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e6591]:
+                    - generic [ref=e6593]:
+                      - checkbox "By M. S. Fittings Manufacturing Co. Pvt. Ltd (KOLKATA)" [ref=e6594]
+                      - text: By M. S. Fittings Manufacturing Co. Pvt. Ltd (KOLKATA)
+                    - generic [ref=e6596]:
+                      - generic [ref=e6597]:
+                        - heading "M. S. Fittings Manufacturing Co. Pvt. Ltd (KOLKATA)" [level=4] [ref=e6598]:
+                          - generic [ref=e6600]: M. S. Fittings Manufacturing Co. Pvt. Ltd (KOLKATA)
+                        - generic [ref=e6601]:
+                          - paragraph [ref=e6602]: "Location : Kolkata, West Bengal"
+                          - paragraph [ref=e6603]: "About : M.S. Fittings Manufacturing Co. Pvt. Ltd., established in Kolkata, is an ISO-certified company that manufactures IBR pipe fittings and flanges. It primarily serves refineries, petrochemical, fertilizer, and power industries, working with major TPI agencies."
+                      - generic [ref=e6604]:
+                        - link "> View Details" [ref=e6605] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=8133
+                        - link "> Contact Info" [ref=e6606] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e6607]:
+                    - generic [ref=e6609]:
+                      - checkbox "By RIDDHI STEELS" [ref=e6610]
+                      - text: By RIDDHI STEELS
+                    - generic [ref=e6612]:
+                      - generic [ref=e6613]:
+                        - heading "RIDDHI STEELS" [level=4] [ref=e6614]:
+                          - generic [ref=e6616]: RIDDHI STEELS
+                        - generic [ref=e6617]:
+                          - paragraph [ref=e6618]: "Location : New Delhi, Delhi"
+                          - paragraph [ref=e6619]: "About : RIDDHI STEELS, Authorised dealer of steel authority of india ltd located at Loha Mandi-naraina, Delhi, are a reputed name engaged in providing a commendable range of highly durable TMT bars,angle, channels,joist(structures),m.s pipe ."
+                      - generic [ref=e6620]:
+                        - link "> View Details" [ref=e6621] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4028
+                        - link "> Contact Info" [ref=e6622] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e6623]:
+                    - generic [ref=e6625]:
+                      - checkbox "By Mico Steel & Engg.co.(MSEC)" [ref=e6626]
+                      - text: By Mico Steel & Engg.co.(MSEC)
+                    - generic [ref=e6628]:
+                      - generic [ref=e6629]:
+                        - heading "Mico Steel & Engg.co.(MSEC)" [level=4] [ref=e6630]:
+                          - generic [ref=e6632]: Mico Steel & Engg.co.(MSEC)
+                        - generic [ref=e6633]:
+                          - paragraph [ref=e6634]: "Location : Mumbai, Maharashtra"
+                          - paragraph [ref=e6635]: "About : Mico Steel & Engg.co.(MSEC) is reputed India based organization. They are one of the reliable importers, stockist, manufacturers and suppliers of Stainless Steel Forge Fittings & Flanges"
+                      - generic [ref=e6636]:
+                        - link "> View Details" [ref=e6637] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3791
+                        - link "> Contact Info" [ref=e6638] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e6639]:
+                    - generic [ref=e6641]:
+                      - checkbox "By Shree Garg Iron Corporation" [ref=e6642]
+                      - text: By Shree Garg Iron Corporation
+                    - generic [ref=e6644]:
+                      - generic [ref=e6645]:
+                        - heading "Shree Garg Iron Corporation" [level=4] [ref=e6646]:
+                          - generic [ref=e6648]: Shree Garg Iron Corporation
+                        - generic [ref=e6649]:
+                          - paragraph [ref=e6650]: "Location : Rewari, Haryana"
+                          - paragraph [ref=e6651]: "About : Shree Garg Iron Corporation is a trader of Jindal Panther TMT Rebars."
+                      - generic [ref=e6652]:
+                        - link "> View Details" [ref=e6653] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4346
+                        - link "> Contact Info" [ref=e6654] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e6655]:
+                    - generic [ref=e6657]:
+                      - checkbox "By Golden Steel Enterprise" [ref=e6658]
+                      - text: By Golden Steel Enterprise
+                    - generic [ref=e6660]:
+                      - generic [ref=e6661]:
+                        - heading "Golden Steel Enterprise" [level=4] [ref=e6662]:
+                          - generic [ref=e6664]: Golden Steel Enterprise
+                        - generic [ref=e6665]:
+                          - paragraph [ref=e6666]: "Location : Tiruchirappalli, Tamil Nadu"
+                          - paragraph [ref=e6667]: "About : Golden Steel Enterprises was established in the year 2010 and they are one of the leading traders and suppliers of iron and steel products. Their company offers a comprehensive range of steel products which encompasses of Cold Rolled Steels (cr sheets), Tmt Bars, Mild Steel chequered plates, Ms Flat Bars, Mild Steel Plates, Mild Steel Angles, Mild Steel Beams, Mild Steel Channels etc."
+                      - generic [ref=e6668]:
+                        - link "> View Details" [ref=e6669] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4042
+                        - link "> Contact Info" [ref=e6670] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e6671]:
+                    - generic [ref=e6673]:
+                      - checkbox "By JAV FORGINGS & ENGINEERINGS PRIVATE LIMITED" [ref=e6674]
+                      - text: By JAV FORGINGS & ENGINEERINGS PRIVATE LIMITED
+                    - generic [ref=e6676]:
+                      - generic [ref=e6677]:
+                        - heading "JAV FORGINGS & ENGINEERINGS PRIVATE LIMITED" [level=4] [ref=e6678]:
+                          - generic [ref=e6680]: JAV FORGINGS & ENGINEERINGS PRIVATE LIMITED
+                        - generic [ref=e6681]:
+                          - paragraph [ref=e6682]: "Location : Faridabad, Haryana"
+                          - paragraph [ref=e6683]: "About : Well known manufacturer of small, medium & heavy steel forgings, J.A.V. Forgings Pvt. Ltd. was established in 1984. Thoroughly familiar with all the international standards, J.A.V. manufactures all types of Flanges, Nozzles Flanges, Tube sheets, self re-enforced Nozzle, Forged Fittings, Crank Shafts, Connecting Rods and other forged components. All these items from half kilogram to three and half tonnes of finish-weight can be supplied in as forged, proof machined & fully machined conditions."
+                      - generic [ref=e6684]:
+                        - link "> View Details" [ref=e6685] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=604
+                        - link "> Contact Info" [ref=e6686] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e6687]:
+                    - generic [ref=e6689]:
+                      - checkbox "By Shreenathji Group" [ref=e6690]
+                      - text: By Shreenathji Group
+                    - generic [ref=e6692]:
+                      - generic [ref=e6693]:
+                        - heading "Shreenathji Group" [level=4] [ref=e6694]:
+                          - generic [ref=e6696]: Shreenathji Group
+                        - generic [ref=e6697]:
+                          - paragraph [ref=e6698]: "Location : Ahmedabad, Gujarat"
+                          - paragraph [ref=e6699]: "About : Shreenathji Group, established by Mr Gopal Parikh, is known for its esteemed engagement in the sphere of Cement and Steel Business since 1985 ."
+                      - generic [ref=e6700]:
+                        - link "> View Details" [ref=e6701] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3980
+                        - link "> Contact Info" [ref=e6702] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e6703]:
+                    - generic [ref=e6705]:
+                      - checkbox "By Fusion Manufacturing Co." [ref=e6706]
+                      - text: By Fusion Manufacturing Co.
+                    - generic [ref=e6708]:
+                      - generic [ref=e6709]:
+                        - heading "Fusion Manufacturing Co." [level=4] [ref=e6710]:
+                          - generic [ref=e6712]: Fusion Manufacturing Co.
+                        - generic [ref=e6713]:
+                          - listitem [ref=e6714]: "Quotes Recevied : 6"
+                          - paragraph [ref=e6715]: No information available
+                      - generic [ref=e6716]:
+                        - link "> View Details" [ref=e6717] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=996
+                        - link "> Contact Info" [ref=e6718] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e6719]:
+                    - generic [ref=e6721]:
+                      - checkbox "By SHREEPAD ENGINEERING CO." [ref=e6722]
+                      - text: By SHREEPAD ENGINEERING CO.
+                    - generic [ref=e6724]:
+                      - generic [ref=e6725]:
+                        - heading "SHREEPAD ENGINEERING CO." [level=4] [ref=e6726]:
+                          - generic [ref=e6728]: SHREEPAD ENGINEERING CO.
+                        - generic [ref=e6729]:
+                          - paragraph [ref=e6730]: "Location : Gujarat"
+                          - paragraph [ref=e6731]: "About : The Company Was Established in 1982 . They Started Manufacturing Gear Operators for Operating Indstrial Valves. They then started making Cast Steel Hammer Blind Valves."
+                      - generic [ref=e6732]:
+                        - link "> View Details" [ref=e6733] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=349
+                        - link "> Contact Info" [ref=e6734] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e6735]:
+                    - generic [ref=e6737]:
+                      - checkbox "By Gauri Shankar Arvind Kumar" [ref=e6738]
+                      - text: By Gauri Shankar Arvind Kumar
+                    - generic [ref=e6740]:
+                      - generic [ref=e6741]:
+                        - heading "Gauri Shankar Arvind Kumar" [level=4] [ref=e6742]:
+                          - generic [ref=e6744]: Gauri Shankar Arvind Kumar
+                        - generic [ref=e6745]:
+                          - paragraph [ref=e6746]: "Location : Bulandshahr, Uttar Pradesh"
+                          - paragraph [ref=e6747]: "About : Gauri Shankar Arvind Kumar is a business based in Bulandshahar, Uttar Pradesh, India. They are registered as a proprietorship and are involved in trading and distribution."
+                      - generic [ref=e6748]:
+                        - link "> View Details" [ref=e6749] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4218
+                        - link "> Contact Info" [ref=e6750] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e6751]:
+                    - generic [ref=e6753]:
+                      - checkbox "By Steel Sales Trading Company" [ref=e6754]
+                      - text: By Steel Sales Trading Company
+                    - generic [ref=e6756]:
+                      - generic [ref=e6757]:
+                        - heading "Steel Sales Trading Company" [level=4] [ref=e6758]:
+                          - generic [ref=e6760]: Steel Sales Trading Company
+                        - generic [ref=e6761]:
+                          - paragraph [ref=e6762]: "Location : Nagpur, Maharashtra"
+                          - paragraph [ref=e6763]: "About : Wholesale of metals and metal ores ."
+                      - generic [ref=e6764]:
+                        - link "> View Details" [ref=e6765] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3858
+                        - link "> Contact Info" [ref=e6766] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e6767]:
+                    - generic [ref=e6769]:
+                      - checkbox "By Metallica Metals India ((DISTRIBUTOR OF Special Flanges)" [ref=e6770]
+                      - text: By Metallica Metals India ((DISTRIBUTOR OF Special Flanges)
+                    - generic [ref=e6772]:
+                      - generic [ref=e6773]:
+                        - heading "Metallica Metals India ((DISTRIBUTOR OF Special Flanges)" [level=4] [ref=e6774]:
+                          - generic [ref=e6776]: Metallica Metals India ((DISTRIBUTOR OF Special Flanges)
+                        - generic [ref=e6777]:
+                          - paragraph [ref=e6778]: "Location : Kolkata, West Bengal"
+                          - paragraph [ref=e6779]: "About : Metallica Metals Group is a steel pipe manufacturer and processor based in India that was founded in 1975."
+                      - generic [ref=e6780]:
+                        - link "> View Details" [ref=e6781] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=7891
+                        - link "> Contact Info" [ref=e6782] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e6783]:
+                    - generic [ref=e6785]:
+                      - checkbox "By CD ENGINEERING CO" [ref=e6786]
+                      - text: By CD ENGINEERING CO
+                    - generic [ref=e6788]:
+                      - generic [ref=e6789]:
+                        - heading "CD ENGINEERING CO" [level=4] [ref=e6790]:
+                          - generic [ref=e6792]: CD ENGINEERING CO
+                        - generic [ref=e6793]:
+                          - paragraph [ref=e6794]: "Location : Ghaziabad, Uttar Pradesh"
+                          - paragraph [ref=e6795]: "About : CD Engineering Co. specialize in producing forged flanges, rings, and brass nozzles, primarily catering to the oil and gas industry. The company is part of the Utsah Group and has been in operation since 1995."
+                      - generic [ref=e6796]:
+                        - link "> View Details" [ref=e6797] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3154
+                        - link "> Contact Info" [ref=e6798] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e6799]:
+                    - generic [ref=e6801]:
+                      - checkbox "By Kalikund Steel & Engineering Co" [ref=e6802]
+                      - text: By Kalikund Steel & Engineering Co
+                    - generic [ref=e6804]:
+                      - generic [ref=e6805]:
+                        - heading "Kalikund Steel & Engineering Co" [level=4] [ref=e6806]:
+                          - generic [ref=e6808]: Kalikund Steel & Engineering Co
+                        - generic [ref=e6809]:
+                          - paragraph [ref=e6810]: "Location : Mumbai, Maharashtra"
+                          - paragraph [ref=e6811]: "About : Kalikund Steel & Engineering Company (KSEC) is a manufacturer, supplier, exporter, and stockist of ferrous and non-ferrous metal products in Mumbai, India. The company was established in 2008."
+                          - paragraph [ref=e6812]: "Website : www.kalikundsteel.com"
+                      - generic [ref=e6813]:
+                        - link "> View Details" [ref=e6814] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=1852
+                        - link "> Contact Info" [ref=e6815] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e6816]:
+                    - generic [ref=e6818]:
+                      - checkbox "By MAHODAYA STEEL" [ref=e6819]
+                      - text: By MAHODAYA STEEL
+                    - generic [ref=e6821]:
+                      - generic [ref=e6822]:
+                        - heading "MAHODAYA STEEL" [level=4] [ref=e6823]:
+                          - generic [ref=e6825]: MAHODAYA STEEL
+                        - generic [ref=e6826]:
+                          - paragraph [ref=e6827]: "Location : Mumbai, Maharashtra"
+                          - paragraph [ref=e6828]: "About : The Mahodaya Steel is India's leading stockist and supplier and also is well-recognized and registered company that is specialized in the sales of varieties of stainless steel materials and products. Like stainless steel tubes, stainless steel pipes, stainless steel pipe-fittings and stainless steel flanges, stainless steel sheets, stainless steel elbows etc. available in different grades, textures, sizes (metric and inch) and materials."
+                      - generic [ref=e6829]:
+                        - link "> View Details" [ref=e6830] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3595
+                        - link "> Contact Info" [ref=e6831] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e6832]:
+                    - generic [ref=e6834]:
+                      - checkbox "By Millennium Impex" [ref=e6835]
+                      - text: By Millennium Impex
+                    - generic [ref=e6837]:
+                      - generic [ref=e6838]:
+                        - heading "Millennium Impex" [level=4] [ref=e6839]:
+                          - generic [ref=e6841]: Millennium Impex
+                        - generic [ref=e6842]:
+                          - paragraph [ref=e6843]: "Location : Rajkot, Gujarat"
+                          - paragraph [ref=e6844]: No information available
+                      - generic [ref=e6845]:
+                        - link "> View Details" [ref=e6846] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4007
+                        - link "> Contact Info" [ref=e6847] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e6848]:
+                    - generic [ref=e6850]:
+                      - checkbox "By VEER ENTERPRISE (MUMBAI)" [ref=e6851]
+                      - text: By VEER ENTERPRISE (MUMBAI)
+                    - generic [ref=e6853]:
+                      - generic [ref=e6854]:
+                        - heading "VEER ENTERPRISE (MUMBAI)" [level=4] [ref=e6855]:
+                          - generic [ref=e6857]: VEER ENTERPRISE (MUMBAI)
+                        - generic [ref=e6858]:
+                          - paragraph [ref=e6859]: "Location : Mumbai, Maharashtra"
+                          - paragraph [ref=e6860]: "About : Veer Enterprises, located in Mumbai, Maharashtra, is a manufacturer and importer of industrial products, including bearings, couplings, and hydraulic valves"
+                          - paragraph [ref=e6861]: "Website : WWW.veerenterprise.com"
+                      - generic [ref=e6862]:
+                        - link "> View Details" [ref=e6863] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=15266
+                        - link "> Contact Info" [ref=e6864] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e6865]:
+                    - generic [ref=e6867]:
+                      - checkbox "By SIDDHIVINAYAK TRADERS" [ref=e6868]
+                      - text: By SIDDHIVINAYAK TRADERS
+                    - generic [ref=e6870]:
+                      - generic [ref=e6871]:
+                        - heading "SIDDHIVINAYAK TRADERS" [level=4] [ref=e6872]:
+                          - generic [ref=e6874]: SIDDHIVINAYAK TRADERS
+                        - generic [ref=e6875]:
+                          - paragraph [ref=e6876]: "Location : Haridwar, Uttarakhand"
+                          - paragraph [ref=e6877]: "About : Dealer of Jindal Partner."
+                      - generic [ref=e6878]:
+                        - link "> View Details" [ref=e6879] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4156
+                        - link "> Contact Info" [ref=e6880] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e6881]:
+                    - generic [ref=e6883]:
+                      - checkbox "By BALKRISHNA STEEL FORGE PVT LTD" [ref=e6884]
+                      - text: By BALKRISHNA STEEL FORGE PVT LTD
+                    - generic [ref=e6886]:
+                      - generic [ref=e6887]:
+                        - heading "BALKRISHNA STEEL FORGE PVT LTD" [level=4] [ref=e6888]:
+                          - generic [ref=e6890]: BALKRISHNA STEEL FORGE PVT LTD
+                        - generic [ref=e6891]:
+                          - paragraph [ref=e6892]: "Location : Rajkot, Gujarat"
+                          - paragraph [ref=e6893]: "About : Balkrishna Steel Forge Pvt. Ltd. established in year 2005 . Company manufacturing and export of forge flanges and valve components both raw and fully finished."
+                      - generic [ref=e6894]:
+                        - link "> View Details" [ref=e6895] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=1840
+                        - link "> Contact Info" [ref=e6896] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e6897]:
+                    - generic [ref=e6899]:
+                      - checkbox "By OFB TECH PRIVATE LIMITED" [ref=e6900]
+                      - text: By OFB TECH PRIVATE LIMITED
+                    - generic [ref=e6902]:
+                      - generic [ref=e6903]:
+                        - heading "OFB TECH PRIVATE LIMITED" [level=4] [ref=e6904]:
+                          - generic [ref=e6906]: OFB TECH PRIVATE LIMITED
+                        - generic [ref=e6907]:
+                          - paragraph [ref=e6908]: "Location : Gurgaon, Haryana"
+                          - paragraph [ref=e6909]: "About : OFB Tech Private Limited (OfBusiness) is a B2B platform providing raw material procurement, credit, and technology solutions for SMEs across manufacturing, construction, and industrial sectors, streamlining operations and enhancing growth."
+                      - generic [ref=e6910]:
+                        - link "> View Details" [ref=e6911] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=2355
+                        - link "> Contact Info" [ref=e6912] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e6913]:
+                    - generic [ref=e6915]:
+                      - checkbox "By Genesis Energy Pvt Ltd" [ref=e6916]
+                      - text: By Genesis Energy Pvt Ltd
+                    - generic [ref=e6918]:
+                      - generic [ref=e6919]:
+                        - heading "Genesis Energy Pvt Ltd" [level=4] [ref=e6920]:
+                          - generic [ref=e6922]: Genesis Energy Pvt Ltd
+                        - generic [ref=e6923]:
+                          - paragraph [ref=e6924]: "Location : Mumbai, Maharashtra"
+                          - paragraph [ref=e6925]: "About : Genesis Energy delivers innovative solutions for oil, gas, petrochemical and industrial sectors."
+                      - generic [ref=e6926]:
+                        - link "> View Details" [ref=e6927] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4707
+                        - link "> Contact Info" [ref=e6928] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e6929]:
+                    - generic [ref=e6931]:
+                      - checkbox "By PROMAT BD LTD MIDDLE EAST" [ref=e6932]
+                      - text: By PROMAT BD LTD MIDDLE EAST
+                    - generic [ref=e6934]:
+                      - generic [ref=e6935]:
+                        - heading "PROMAT BD LTD MIDDLE EAST" [level=4] [ref=e6936]:
+                          - generic [ref=e6938]: PROMAT BD LTD MIDDLE EAST
+                        - paragraph [ref=e6940]: "About : Promat BD is one of the leading suppliers of flanged products in the world."
+                      - generic [ref=e6941]:
+                        - link "> View Details" [ref=e6942] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=1657
+                        - link "> Contact Info" [ref=e6943] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e6944]:
+                    - generic [ref=e6946]:
+                      - checkbox "By INDIAN STEEL AND METALS" [ref=e6947]
+                      - text: By INDIAN STEEL AND METALS
+                    - generic [ref=e6949]:
+                      - generic [ref=e6950]:
+                        - heading "INDIAN STEEL AND METALS" [level=4] [ref=e6951]:
+                          - generic [ref=e6953]: INDIAN STEEL AND METALS
+                        - generic [ref=e6954]:
+                          - paragraph [ref=e6955]: "Location : Bengaluru, Karnataka"
+                          - paragraph [ref=e6956]: "About : Indian Steel And Metals, metal-based products are continually in high demand as they are used in every key industry. They have prioritized providing the most durable selection of metal products as a manufacturer, supplier, trader and exporter. Our wide range of goods includes Open Die Forging Ring, Sail Hard Steel Plate, Tool Steel Round Bar, Carbon Steel Flat, Rectangular Steel Plate, High Carbon Steel Bar, etc."
+                      - generic [ref=e6957]:
+                        - link "> View Details" [ref=e6958] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4157
+                        - link "> Contact Info" [ref=e6959] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e6960]:
+                    - generic [ref=e6962]:
+                      - checkbox "By ASBESTOS INDIA" [ref=e6963]
+                      - text: By ASBESTOS INDIA
+                    - generic [ref=e6965]:
+                      - generic [ref=e6966]:
+                        - heading "ASBESTOS INDIA" [level=4] [ref=e6967]:
+                          - generic [ref=e6969]: ASBESTOS INDIA
+                        - generic [ref=e6970]:
+                          - paragraph [ref=e6971]: "Location : Ahmedabad, Gujarat"
+                          - paragraph [ref=e6972]: "About : ASBESTOS INDIA is a dealer of Lakshya Powertech Limited."
+                      - generic [ref=e6973]:
+                        - link "> View Details" [ref=e6974] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=11078
+                        - link "> Contact Info" [ref=e6975] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e6976]:
+                    - generic [ref=e6978]:
+                      - checkbox "By CLADTEK HOLDINGS PTE LTD" [ref=e6979]
+                      - text: By CLADTEK HOLDINGS PTE LTD
+                    - generic [ref=e6981]:
+                      - generic [ref=e6982]:
+                        - heading "CLADTEK HOLDINGS PTE LTD" [level=4] [ref=e6983]:
+                          - generic [ref=e6985]: CLADTEK HOLDINGS PTE LTD
+                        - paragraph [ref=e6987]: "About : Cladtek is a global leader in providing Corrosion Resistant Alloy (CRA) solutions, specializing in weld overlay cladding and mechanically lined pipes (MLP)."
+                      - generic [ref=e6988]:
+                        - link "> View Details" [ref=e6989] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4898
+                        - link "> Contact Info" [ref=e6990] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e6991]:
+                    - generic [ref=e6993]:
+                      - checkbox "By FORGED INDUSTRIAL CORP" [ref=e6994]
+                      - text: By FORGED INDUSTRIAL CORP
+                    - generic [ref=e6996]:
+                      - generic [ref=e6997]:
+                        - heading "FORGED INDUSTRIAL CORP" [level=4] [ref=e6998]:
+                          - generic [ref=e7000]: FORGED INDUSTRIAL CORP
+                        - generic [ref=e7001]:
+                          - paragraph [ref=e7002]: "Location : Maharashtra"
+                          - paragraph [ref=e7003]: "About : Forged Industrial Corporation has been catering to various customers for the past 45 years. They are a leading manufacturer of butt weld fittings, forged fittings, flanges, and olets."
+                      - generic [ref=e7004]:
+                        - link "> View Details" [ref=e7005] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=1071
+                        - link "> Contact Info" [ref=e7006] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e7007]:
+                    - generic [ref=e7009]:
+                      - checkbox "By OFFICINE NICOLA GALPERTI FIGLIO S.P.A" [ref=e7010]
+                      - text: By OFFICINE NICOLA GALPERTI FIGLIO S.P.A
+                    - generic [ref=e7012]:
+                      - generic [ref=e7013]:
+                        - heading "OFFICINE NICOLA GALPERTI FIGLIO S.P.A" [level=4] [ref=e7014]:
+                          - generic [ref=e7016]: OFFICINE NICOLA GALPERTI FIGLIO S.P.A
+                        - paragraph [ref=e7018]: "About : The company is specialised in the production of standard and special steel flanges in accordance to International Standards and clients specifications. The production is vertically integrated going from forging, treatment and machining of the flanges."
+                      - generic [ref=e7019]:
+                        - link "> View Details" [ref=e7020] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=1938
+                        - link "> Contact Info" [ref=e7021] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e7022]:
+                    - generic [ref=e7024]:
+                      - checkbox "By Parmar Techno Forge" [ref=e7025]
+                      - text: By Parmar Techno Forge
+                    - generic [ref=e7027]:
+                      - generic [ref=e7028]:
+                        - heading "Parmar Techno Forge" [level=4] [ref=e7029]:
+                          - generic [ref=e7031]: Parmar Techno Forge
+                        - generic [ref=e7032]:
+                          - paragraph [ref=e7033]: "Location : Pune, Maharashtra"
+                          - paragraph [ref=e7034]: "About : Parmar Techno Forge leading manufacturer and stockist of pipe fittings and flanges"
+                      - generic [ref=e7035]:
+                        - link "> View Details" [ref=e7036] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=7425
+                        - link "> Contact Info" [ref=e7037] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e7038]:
+                    - generic [ref=e7040]:
+                      - checkbox "By Carlstahl Craftsman Enterprises Private Limited (CP OF CARTSTAHL SUD GMBH STANDORT SUBEN)" [ref=e7041]
+                      - text: By Carlstahl Craftsman Enterprises Private Limited (CP OF CARTSTAHL SUD GMBH STANDORT SUBEN)
+                    - generic [ref=e7043]:
+                      - generic [ref=e7044]:
+                        - heading "Carlstahl Craftsman Enterprises Private Limited (CP OF CARTSTAHL SUD GMBH STANDORT SUBEN)" [level=4] [ref=e7045]:
+                          - generic [ref=e7047]: Carlstahl Craftsman Enterprises Private Limited (CP OF CARTSTAHL SUD GMBH STANDORT SUBEN)
+                        - generic [ref=e7048]:
+                          - paragraph [ref=e7049]: "Location : Coimbatore, Tamil Nadu"
+                          - paragraph [ref=e7050]: "About : Carlstahl Craftsman, a 2007 joint venture of Carl Stahl GmbH and Craftsman Automation, specializes in innovative lifting solutions, offering high-quality hoists, cranes, and ergonomic systems in India."
+                      - generic [ref=e7051]:
+                        - link "> View Details" [ref=e7052] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=5998
+                        - link "> Contact Info" [ref=e7053] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e7054]:
+                    - generic [ref=e7056]:
+                      - checkbox "By SRK Traders" [ref=e7057]
+                      - text: By SRK Traders
+                    - generic [ref=e7059]:
+                      - generic [ref=e7060]:
+                        - heading "SRK Traders" [level=4] [ref=e7061]:
+                          - generic [ref=e7063]: SRK Traders
+                        - generic [ref=e7064]:
+                          - paragraph [ref=e7065]: "Location : Viluppuram, Tamil Nadu"
+                          - paragraph [ref=e7066]: "About : SRK Traders dealers and supplies all the necessary products for the construction industry, including retail, commercial and industrial sectors. It is a one-stop-shop for buying Steel, Cement, Electricals, Pipe, Paint, and Premium Tiles."
+                      - generic [ref=e7067]:
+                        - link "> View Details" [ref=e7068] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4033
+                        - link "> Contact Info" [ref=e7069] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e7070]:
+                    - generic [ref=e7072]:
+                      - checkbox "By Mech-Well Fittings Pvt. Ltd." [ref=e7073]
+                      - text: By Mech-Well Fittings Pvt. Ltd.
+                    - generic [ref=e7075]:
+                      - generic [ref=e7076]:
+                        - heading "Mech-Well Fittings Pvt. Ltd." [level=4] [ref=e7077]:
+                          - generic [ref=e7079]: Mech-Well Fittings Pvt. Ltd.
+                        - generic [ref=e7080]:
+                          - paragraph [ref=e7081]: "Location : Kalol, Gujarat"
+                          - paragraph [ref=e7082]: "About : Established In The Year 1994, “Mech-Well Fittings Pvt Ltd” Is Known For Manufacturing High Quality Pipe Fittings, Flanges And Fasteners With Reliability, Productive Capacity, Safety, And Service."
+                      - generic [ref=e7083]:
+                        - link "> View Details" [ref=e7084] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=7419
+                        - link "> Contact Info" [ref=e7085] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e7086]:
+                    - generic [ref=e7088]:
+                      - checkbox "By Bhagyalaxmi SteelTrade" [ref=e7089]
+                      - text: By Bhagyalaxmi SteelTrade
+                    - generic [ref=e7091]:
+                      - generic [ref=e7092]:
+                        - heading "Bhagyalaxmi SteelTrade" [level=4] [ref=e7093]:
+                          - generic [ref=e7095]: Bhagyalaxmi SteelTrade
+                        - generic [ref=e7096]:
+                          - paragraph [ref=e7097]: "Location : Ahmedabad, Gujarat"
+                          - paragraph [ref=e7098]: "About : Bhagyalaxmi SteelTrade, they specialize in the supply and distribution of high-quality metals and metal products, serving a wide array of industries across the globe. Our core activities encompass sourcing, stocking, processing, and delivering a diverse range of metal products ."
+                      - generic [ref=e7099]:
+                        - link "> View Details" [ref=e7100] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3927
+                        - link "> Contact Info" [ref=e7101] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e7102]:
+                    - generic [ref=e7104]:
+                      - checkbox "By RADIANT TUBES AND FITTINGS (MUMBAI)" [ref=e7105]
+                      - text: By RADIANT TUBES AND FITTINGS (MUMBAI)
+                    - generic [ref=e7107]:
+                      - generic [ref=e7108]:
+                        - heading "RADIANT TUBES AND FITTINGS (MUMBAI)" [level=4] [ref=e7109]:
+                          - generic [ref=e7111]: RADIANT TUBES AND FITTINGS (MUMBAI)
+                        - generic [ref=e7112]:
+                          - paragraph [ref=e7113]: "Location : Mumbai, Maharashtra"
+                          - paragraph [ref=e7114]: "About : Radiant Tubes And Fittings is a leading Manufacturer, Supplier, Stockist, and Exporter of stainless steel, mild steel, and alloy steel items."
+                      - generic [ref=e7115]:
+                        - link "> View Details" [ref=e7116] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=7533
+                        - link "> Contact Info" [ref=e7117] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e7118]:
+                    - generic [ref=e7120]:
+                      - checkbox "By Thoompunkal Hardware" [ref=e7121]
+                      - text: By Thoompunkal Hardware
+                    - generic [ref=e7123]:
+                      - generic [ref=e7124]:
+                        - heading "Thoompunkal Hardware" [level=4] [ref=e7125]:
+                          - generic [ref=e7127]: Thoompunkal Hardware
+                        - generic [ref=e7128]:
+                          - paragraph [ref=e7129]: "Location : Changanassery, Kerala"
+                          - paragraph [ref=e7130]: "About : Thoompunkal Hardware offers top-quality construction materials for new builds, renovations, and repairs, ensuring reliable solutions for every need."
+                      - generic [ref=e7131]:
+                        - link "> View Details" [ref=e7132] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4178
+                        - link "> Contact Info" [ref=e7133] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e7134]:
+                    - generic [ref=e7136]:
+                      - checkbox "By GUJARAT MARKETING (ANKLESHWAR)" [ref=e7137]
+                      - text: By GUJARAT MARKETING (ANKLESHWAR)
+                    - generic [ref=e7139]:
+                      - generic [ref=e7140]:
+                        - heading "GUJARAT MARKETING (ANKLESHWAR)" [level=4] [ref=e7141]:
+                          - generic [ref=e7143]: GUJARAT MARKETING (ANKLESHWAR)
+                        - generic [ref=e7144]:
+                          - paragraph [ref=e7145]: "Location : Bharuch, Gujarat"
+                          - paragraph [ref=e7146]: "About : Gujarat Marketing (Ankleshwar), established in 2001 in Ankleshwar, Gujarat, is known for supplying high-quality goods and services. The company focuses on customer satisfaction and offers reliable packaging-related products through its professional and service-oriented approach."
+                      - generic [ref=e7147]:
+                        - link "> View Details" [ref=e7148] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=11450
+                        - link "> Contact Info" [ref=e7149] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e7150]:
+                    - generic [ref=e7152]:
+                      - checkbox "By GEDORE (India) Pvt. Ltd (CP OF Gedore Tool Group)" [ref=e7153]
+                      - text: By GEDORE (India) Pvt. Ltd (CP OF Gedore Tool Group)
+                    - generic [ref=e7155]:
+                      - generic [ref=e7156]:
+                        - heading "GEDORE (India) Pvt. Ltd (CP OF Gedore Tool Group)" [level=4] [ref=e7157]:
+                          - generic [ref=e7159]: GEDORE (India) Pvt. Ltd (CP OF Gedore Tool Group)
+                        - generic [ref=e7160]:
+                          - paragraph [ref=e7161]: "Location : Gurgaon, Haryana"
+                          - paragraph [ref=e7162]: "About : GEDORE (India) Pvt. Ltd., based in Gurugram, Haryana, specializes in premium hand tools, offering innovative solutions for industrial, automotive, and aerospace sectors with unmatched quality and reliability."
+                      - generic [ref=e7163]:
+                        - link "> View Details" [ref=e7164] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=5814
+                        - link "> Contact Info" [ref=e7165] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e7166]:
+                    - generic [ref=e7168]:
+                      - checkbox "By METAVAL ENGINEERING PRIVATE LIMITED" [ref=e7169]
+                      - text: By METAVAL ENGINEERING PRIVATE LIMITED
+                    - generic [ref=e7171]:
+                      - generic [ref=e7172]:
+                        - heading "METAVAL ENGINEERING PRIVATE LIMITED" [level=4] [ref=e7173]:
+                          - generic [ref=e7175]: METAVAL ENGINEERING PRIVATE LIMITED
+                        - generic [ref=e7176]:
+                          - paragraph [ref=e7177]: "Location : Faridabad, Haryana"
+                          - paragraph [ref=e7178]: "About : Metaval Engineering Private Limited is a family-owned Australian engineering company that has been in business since 1967. They are one of the few engineering organizations in the world with manufacturing plants in India and the UAE. Metaval's business sector includes hot and cold forming, metal fabrication, and manufacturing of metallic products."
+                      - generic [ref=e7179]:
+                        - link "> View Details" [ref=e7180] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=1832
+                        - link "> Contact Info" [ref=e7181] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e7182]:
+                    - generic [ref=e7184]:
+                      - checkbox "By The Maitri Metals (P) Limited" [ref=e7185]
+                      - text: By The Maitri Metals (P) Limited
+                    - generic [ref=e7187]:
+                      - generic [ref=e7188]:
+                        - heading "The Maitri Metals (P) Limited" [level=4] [ref=e7189]:
+                          - generic [ref=e7191]: The Maitri Metals (P) Limited
+                        - generic [ref=e7192]:
+                          - paragraph [ref=e7193]: "Location : Mumbai, Maharashtra"
+                          - paragraph [ref=e7194]: "About : The Maitri Metals (P) Limited specializes in high-quality stainless steel products, including round bars, square bars, and flanges, serving various industries with a commitment to excellence since 2009"
+                      - generic [ref=e7195]:
+                        - link "> View Details" [ref=e7196] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3608
+                        - link "> Contact Info" [ref=e7197] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e7198]:
+                    - generic [ref=e7200]:
+                      - checkbox "By Golden Steel Company" [ref=e7201]
+                      - text: By Golden Steel Company
+                    - generic [ref=e7203]:
+                      - generic [ref=e7204]:
+                        - heading "Golden Steel Company" [level=4] [ref=e7205]:
+                          - generic [ref=e7207]: Golden Steel Company
+                        - generic [ref=e7208]:
+                          - paragraph [ref=e7209]: "Location : Tirupathur, Tamil Nadu"
+                          - paragraph [ref=e7210]: "About : Agni TMT, Surya Dev TMT, TATA TISCON TMT, JSW Colour Sheet, Tata Bar bend wire, Electrodes, Structurel materials like MS Pipes, round rod, square rod... and all type of sheets available here."
+                      - generic [ref=e7211]:
+                        - link "> View Details" [ref=e7212] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4024
+                        - link "> Contact Info" [ref=e7213] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e7214]:
+                    - generic [ref=e7216]:
+                      - checkbox "By MOHANTY ISPAT UDYOG" [ref=e7217]
+                      - text: By MOHANTY ISPAT UDYOG
+                    - generic [ref=e7219]:
+                      - generic [ref=e7220]:
+                        - heading "MOHANTY ISPAT UDYOG" [level=4] [ref=e7221]:
+                          - generic [ref=e7223]: MOHANTY ISPAT UDYOG
+                        - generic [ref=e7224]:
+                          - paragraph [ref=e7225]: "Location : Dharamsala, Odisha"
+                          - paragraph [ref=e7226]: "About : Mohanty Ispat Udyog, based in Berhampur, Odisha, specializes in the manufacturing and supply of construction materials."
+                      - generic [ref=e7227]:
+                        - link "> View Details" [ref=e7228] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3790
+                        - link "> Contact Info" [ref=e7229] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e7230]:
+                    - generic [ref=e7232]:
+                      - checkbox "By RAJVEER STAINLESS & ALLOYS" [ref=e7233]
+                      - text: By RAJVEER STAINLESS & ALLOYS
+                    - generic [ref=e7235]:
+                      - generic [ref=e7236]:
+                        - heading "RAJVEER STAINLESS & ALLOYS" [level=4] [ref=e7237]:
+                          - generic [ref=e7239]: RAJVEER STAINLESS & ALLOYS
+                        - generic [ref=e7240]:
+                          - paragraph [ref=e7241]: "Location : Mumbai, Maharashtra"
+                          - paragraph [ref=e7242]: "About : Rajveer Stainless & Alloys is a world-class stockists, supplier and exporter of High Quality Inconel Sheet / Plate, Stainless Steel Seamless and Welded Pipes, Tubes & U-tubes. We offer wide range of products in following Alloys."
+                      - generic [ref=e7243]:
+                        - link "> View Details" [ref=e7244] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=952
+                        - link "> Contact Info" [ref=e7245] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e7246]:
+                    - generic [ref=e7248]:
+                      - checkbox "By Ashmi Engineering And Advisory Services Private Limited" [ref=e7249]
+                      - text: By Ashmi Engineering And Advisory Services Private Limited
+                    - generic [ref=e7251]:
+                      - generic [ref=e7252]:
+                        - heading "Ashmi Engineering And Advisory Services Private Limited" [level=4] [ref=e7253]:
+                          - generic [ref=e7255]: Ashmi Engineering And Advisory Services Private Limited
+                        - generic [ref=e7256]:
+                          - paragraph [ref=e7257]: "Location : Kolkata, West Bengal"
+                          - paragraph [ref=e7258]: "About : Ashmi Engineering & Advisory Services Pvt. Ltd. – in short AEPL is famous for its Engineering services in the field of Civil/ Structural Engineering, Marine Engineering & US Joist/ Girder/ Deck detailing."
+                      - generic [ref=e7259]:
+                        - link "> View Details" [ref=e7260] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=690
+                        - link "> Contact Info" [ref=e7261] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e7262]:
+                    - generic [ref=e7264]:
+                      - checkbox "By NEOTECH STEEL INDIA" [ref=e7265]
+                      - text: By NEOTECH STEEL INDIA
+                    - generic [ref=e7267]:
+                      - generic [ref=e7268]:
+                        - heading "NEOTECH STEEL INDIA" [level=4] [ref=e7269]:
+                          - generic [ref=e7271]: NEOTECH STEEL INDIA
+                        - generic [ref=e7272]:
+                          - paragraph [ref=e7273]: "Location : Mumbai, Maharashtra"
+                          - paragraph [ref=e7274]: "About : Neotech Steel India is a leading manufacturer and supplier of pipe fittings, flanges, and piping products for industries like oil, gas, petrochemical, and nuclear."
+                      - generic [ref=e7275]:
+                        - link "> View Details" [ref=e7276] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=10828
+                        - link "> Contact Info" [ref=e7277] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e7278]:
+                    - generic [ref=e7280]:
+                      - checkbox "By TUBE PRODUCTS INCORPORATE" [ref=e7281]
+                      - text: By TUBE PRODUCTS INCORPORATE
+                    - generic [ref=e7283]:
+                      - generic [ref=e7284]:
+                        - heading "TUBE PRODUCTS INCORPORATE" [level=4] [ref=e7285]:
+                          - generic [ref=e7287]: TUBE PRODUCTS INCORPORATE
+                        - generic [ref=e7288]:
+                          - paragraph [ref=e7289]: "Location : Vadodara, Gujarat"
+                          - paragraph [ref=e7290]: "About : Tube Products Incorporate (TPI) was established in 1982. They specializes in manufacturing and exporting stainless steel, alloy steel, carbon steel, and LTCS pipe fittings and flanges."
+                      - generic [ref=e7291]:
+                        - link "> View Details" [ref=e7292] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=814
+                        - link "> Contact Info" [ref=e7293] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e7294]:
+                    - generic [ref=e7296]:
+                      - checkbox "By Viar Spa" [ref=e7297]
+                      - text: By Viar Spa
+                    - generic [ref=e7299]:
+                      - generic [ref=e7300]:
+                        - heading "Viar Spa" [level=4] [ref=e7301]:
+                          - generic [ref=e7303]: Viar Spa
+                        - generic [ref=e7304]:
+                          - paragraph [ref=e7305]: "Location : Sumirago, Varese"
+                          - paragraph [ref=e7306]: "About : They are particularly proud to be renowned as a reliable and dynamic partner in design, manufacture and supply of outlet fittings, special flanges, connectors and special forged pieces since 1980."
+                      - generic [ref=e7307]:
+                        - link "> View Details" [ref=e7308] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=5463
+                        - link "> Contact Info" [ref=e7309] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e7310]:
+                    - generic [ref=e7312]:
+                      - checkbox "By FORGE AND FORGE PVT. LTD." [ref=e7313]
+                      - text: By FORGE AND FORGE PVT. LTD.
+                    - generic [ref=e7315]:
+                      - generic [ref=e7316]:
+                        - heading "FORGE AND FORGE PVT. LTD." [level=4] [ref=e7317]:
+                          - generic [ref=e7319]: FORGE AND FORGE PVT. LTD.
+                        - generic [ref=e7320]:
+                          - paragraph [ref=e7321]: "Location : Rajkot, Gujarat"
+                          - paragraph [ref=e7322]: "About : Forge & Forge Pvt. Ltd. was incepted in 1974. They have been manufacturing closed die forgings and CNC machined components."
+                      - generic [ref=e7323]:
+                        - link "> View Details" [ref=e7324] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=2390
+                        - link "> Contact Info" [ref=e7325] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e7326]:
+                    - generic [ref=e7328]:
+                      - checkbox "By Janam Steels & Alloys" [ref=e7329]
+                      - text: By Janam Steels & Alloys
+                    - generic [ref=e7331]:
+                      - generic [ref=e7332]:
+                        - heading "Janam Steels & Alloys" [level=4] [ref=e7333]:
+                          - generic [ref=e7335]: Janam Steels & Alloys
+                        - generic [ref=e7336]:
+                          - paragraph [ref=e7337]: "Location : Bhavnagar, Gujarat"
+                          - paragraph [ref=e7338]: "About : Janam Steel & Alloys is a well-established trading house with a history spanning over 100 years.They have diversified into the supply of steel and alloys. They offer a wide range of steel products for construction and infrastructure projects."
+                      - generic [ref=e7339]:
+                        - link "> View Details" [ref=e7340] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3960
+                        - link "> Contact Info" [ref=e7341] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e7342]:
+                    - generic [ref=e7344]:
+                      - checkbox "By SANDVIK AB" [ref=e7345]
+                      - text: By SANDVIK AB
+                    - generic [ref=e7347]:
+                      - generic [ref=e7348]:
+                        - heading "SANDVIK AB" [level=4] [ref=e7349]:
+                          - generic [ref=e7351]: SANDVIK AB
+                        - generic [ref=e7352]:
+                          - paragraph [ref=e7353]: "Location : Stockholm, Stockholm"
+                          - paragraph [ref=e7354]: "About : Sandvik is a global, high-tech engineering group providing solutions that enhance productivity, profitability and sustainability for the manufacturing, mining and infrastructure industries."
+                      - generic [ref=e7355]:
+                        - link "> View Details" [ref=e7356] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=1894
+                        - link "> Contact Info" [ref=e7357] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e7358]:
+                    - generic [ref=e7360]:
+                      - checkbox "By Sri Bala Roofings" [ref=e7361]
+                      - text: By Sri Bala Roofings
+                    - generic [ref=e7363]:
+                      - generic [ref=e7364]:
+                        - heading "Sri Bala Roofings" [level=4] [ref=e7365]:
+                          - generic [ref=e7367]: Sri Bala Roofings
+                        - generic [ref=e7368]:
+                          - paragraph [ref=e7369]: "Location : Chennai, Tamil Nadu"
+                          - paragraph [ref=e7370]: "About : Since our beginning in 1989, the leading Industrial Roofing contractors and residential Roofing contractors in India."
+                      - generic [ref=e7371]:
+                        - link "> View Details" [ref=e7372] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4038
+                        - link "> Contact Info" [ref=e7373] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e7374]:
+                    - generic [ref=e7376]:
+                      - checkbox "By CHAMPION DEALERS PRIVATE LIMITED" [ref=e7377]
+                      - text: By CHAMPION DEALERS PRIVATE LIMITED
+                    - generic [ref=e7379]:
+                      - generic [ref=e7380]:
+                        - heading "CHAMPION DEALERS PRIVATE LIMITED" [level=4] [ref=e7381]:
+                          - generic [ref=e7383]: CHAMPION DEALERS PRIVATE LIMITED
+                        - generic [ref=e7384]:
+                          - paragraph [ref=e7385]: "Location : Pune, Maharashtra"
+                          - paragraph [ref=e7386]: "About : Champion Dealers Private Limited is a authorized wholesale dealers of cement, construction steel, and industrial steel. Their product range includes TMT bars, steel rods, cement, and various types of industrial steel."
+                      - generic [ref=e7387]:
+                        - link "> View Details" [ref=e7388] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3942
+                        - link "> Contact Info" [ref=e7389] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e7390]:
+                    - generic [ref=e7392]:
+                      - checkbox "By Tube Trading Co" [ref=e7393]
+                      - text: By Tube Trading Co
+                    - generic [ref=e7395]:
+                      - generic [ref=e7396]:
+                        - heading "Tube Trading Co" [level=4] [ref=e7397]:
+                          - generic [ref=e7399]: Tube Trading Co
+                        - generic [ref=e7400]:
+                          - paragraph [ref=e7401]: "Location : Vadodara, Gujarat"
+                          - paragraph [ref=e7402]: "About : Tube Trading Co. is a well-established distributor and dealer of structural steel pipes and tubes. They offer a wide range of products, including seamless pipes, ERW (Electric Resistance Welded) pipes, GI (Galvanized Iron) pipes, stainless steel pipes, and more."
+                      - generic [ref=e7403]:
+                        - link "> View Details" [ref=e7404] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3890
+                        - link "> Contact Info" [ref=e7405] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e7406]:
+                    - generic [ref=e7408]:
+                      - checkbox "By VAIVA TECHSERV PVT LTD" [ref=e7409]
+                      - text: By VAIVA TECHSERV PVT LTD
+                    - generic [ref=e7411]:
+                      - generic [ref=e7412]:
+                        - heading "VAIVA TECHSERV PVT LTD" [level=4] [ref=e7413]:
+                          - generic [ref=e7415]: VAIVA TECHSERV PVT LTD
+                        - generic [ref=e7416]:
+                          - paragraph [ref=e7417]: "Location : Ahmedabad, Gujarat"
+                          - paragraph [ref=e7418]: "About : VAIVA TECHSERV PVT LTD is a dealer of Laksha Powertech Ltd."
+                      - generic [ref=e7419]:
+                        - link "> View Details" [ref=e7420] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=12159
+                        - link "> Contact Info" [ref=e7421] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e7422]:
+                    - generic [ref=e7424]:
+                      - checkbox "By Sumitomo Corporation India Pvt. Ltd. (SUBSIDIARY OF SUMITOMO CORPORATION)" [ref=e7425]
+                      - text: By Sumitomo Corporation India Pvt. Ltd. (SUBSIDIARY OF SUMITOMO CORPORATION)
+                    - generic [ref=e7427]:
+                      - generic [ref=e7428]:
+                        - heading "Sumitomo Corporation India Pvt. Ltd. (SUBSIDIARY OF SUMITOMO CORPORATION)" [level=4] [ref=e7429]:
+                          - generic [ref=e7431]: Sumitomo Corporation India Pvt. Ltd. (SUBSIDIARY OF SUMITOMO CORPORATION)
+                        - generic [ref=e7432]:
+                          - paragraph [ref=e7433]: "Location : New Delhi, Delhi"
+                          - paragraph [ref=e7434]: "About : In fact, Sumitomo Corporation sent its first representative to Bombay (now Mumbai) in 1950, before the establishment of diplomatic relations between India and Japan in 1952."
+                      - generic [ref=e7435]:
+                        - link "> View Details" [ref=e7436] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=7860
+                        - link "> Contact Info" [ref=e7437] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e7438]:
+                    - generic [ref=e7440]:
+                      - checkbox "By FIT-WEL INDUSTRIES LLP" [ref=e7441]
+                      - text: By FIT-WEL INDUSTRIES LLP
+                    - generic [ref=e7443]:
+                      - generic [ref=e7444]:
+                        - heading "FIT-WEL INDUSTRIES LLP" [level=4] [ref=e7445]:
+                          - generic [ref=e7447]: FIT-WEL INDUSTRIES LLP
+                        - generic [ref=e7448]:
+                          - paragraph [ref=e7449]: "Location : Mumbai, Maharashtra"
+                          - paragraph [ref=e7450]: "About : FIT-WEL INDUSTRIES LLP is a dealer of Lakshya Powertech Limited."
+                      - generic [ref=e7451]:
+                        - link "> View Details" [ref=e7452] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=11151
+                        - link "> Contact Info" [ref=e7453] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e7454]:
+                    - generic [ref=e7456]:
+                      - checkbox "By SCHULZ EXPORT GMBH, GERMANY" [ref=e7457]
+                      - text: By SCHULZ EXPORT GMBH, GERMANY
+                    - generic [ref=e7459]:
+                      - generic [ref=e7460]:
+                        - heading "SCHULZ EXPORT GMBH, GERMANY" [level=4] [ref=e7461]:
+                          - generic [ref=e7463]: SCHULZ EXPORT GMBH, GERMANY
+                        - paragraph [ref=e7465]: "About : Schulz Export GmbH was founded in 1984. The Company's line of business includes the marketing of semifinished metal products."
+                      - generic [ref=e7466]:
+                        - link "> View Details" [ref=e7467] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=461
+                        - link "> Contact Info" [ref=e7468] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e7469]:
+                    - generic [ref=e7471]:
+                      - checkbox "By Kochappan Traders" [ref=e7472]
+                      - text: By Kochappan Traders
+                    - generic [ref=e7474]:
+                      - generic [ref=e7475]:
+                        - heading "Kochappan Traders" [level=4] [ref=e7476]:
+                          - generic [ref=e7478]: Kochappan Traders
+                        - generic [ref=e7479]:
+                          - paragraph [ref=e7480]: "Location : Thrissur, Kerala"
+                          - paragraph [ref=e7481]: "About : Kochappan Traders, a trusted name in construction materials, offers top brands like Tata and Jindal at competitive prices."
+                      - generic [ref=e7482]:
+                        - link "> View Details" [ref=e7483] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4187
+                        - link "> Contact Info" [ref=e7484] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e7485]:
+                    - generic [ref=e7487]:
+                      - checkbox "By Saikrupa Enterprises (PANVEL)" [ref=e7488]
+                      - text: By Saikrupa Enterprises (PANVEL)
+                    - generic [ref=e7490]:
+                      - generic [ref=e7491]:
+                        - heading "Saikrupa Enterprises (PANVEL)" [level=4] [ref=e7492]:
+                          - generic [ref=e7494]: Saikrupa Enterprises (PANVEL)
+                        - generic [ref=e7495]:
+                          - paragraph [ref=e7496]: "Location : Panvel, Maharashtra"
+                          - paragraph [ref=e7497]: "About : Saikrupa Enterprises is a manufacturer, supplier, and service provider specializing in industrial equipment and fabrication. Established in 2006, the company offers a wide range of products, including industrial silos, chimneys, storage tanks, pipe fittings, vessels, heat exchangers, pollution control equipment, and industrial piping systems."
+                      - generic [ref=e7498]:
+                        - link "> View Details" [ref=e7499] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=11347
+                        - link "> Contact Info" [ref=e7500] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e7501]:
+                    - generic [ref=e7503]:
+                      - checkbox "By Indian Steel Traders" [ref=e7504]
+                      - text: By Indian Steel Traders
+                    - generic [ref=e7506]:
+                      - generic [ref=e7507]:
+                        - heading "Indian Steel Traders" [level=4] [ref=e7508]:
+                          - generic [ref=e7510]: Indian Steel Traders
+                        - generic [ref=e7511]:
+                          - paragraph [ref=e7512]: "Location : Chennai, Tamil Nadu"
+                          - paragraph [ref=e7513]: "About : Indian Steel Traders which traded products like CTD bars, M.S. Wires, M.S. Rods and other structural products."
+                      - generic [ref=e7514]:
+                        - link "> View Details" [ref=e7515] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4022
+                        - link "> Contact Info" [ref=e7516] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e7517]:
+                    - generic [ref=e7519]:
+                      - checkbox "By MGI, FRANCE" [ref=e7520]
+                      - text: By MGI, FRANCE
+                    - generic [ref=e7522]:
+                      - generic [ref=e7523]:
+                        - heading "MGI, FRANCE" [level=4] [ref=e7524]:
+                          - generic [ref=e7526]: MGI, FRANCE
+                        - paragraph [ref=e7528]: "About : MGI Group is a French manufacturer of digital printing and finishing presses. They adopt the highest standards of Ethics and Corporate Social Responsibility on a daily basis"
+                      - generic [ref=e7529]:
+                        - link "> View Details" [ref=e7530] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=460
+                        - link "> Contact Info" [ref=e7531] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e7532]:
+                    - generic [ref=e7534]:
+                      - checkbox "By Shivang Enterprises" [ref=e7535]
+                      - text: By Shivang Enterprises
+                    - generic [ref=e7537]:
+                      - generic [ref=e7538]:
+                        - heading "Shivang Enterprises" [level=4] [ref=e7539]:
+                          - generic [ref=e7541]: Shivang Enterprises
+                        - generic [ref=e7542]:
+                          - paragraph [ref=e7543]: "Location : Indore, Madhya Pradesh"
+                          - paragraph [ref=e7544]: "About : Shivang Enterprises is a professional supplier of Iron & Steel products. Based on the standing better & faster service we have been the best suppliers."
+                      - generic [ref=e7545]:
+                        - link "> View Details" [ref=e7546] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3950
+                        - link "> Contact Info" [ref=e7547] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e7548]:
+                    - generic [ref=e7550]:
+                      - checkbox "By Griphold Engineering Pvt. Ltd. / Griphold Industrial Tools" [ref=e7551]
+                      - text: By Griphold Engineering Pvt. Ltd. / Griphold Industrial Tools
+                    - generic [ref=e7553]:
+                      - generic [ref=e7554]:
+                        - heading "Griphold Engineering Pvt. Ltd. / Griphold Industrial Tools" [level=4] [ref=e7555]:
+                          - generic [ref=e7557]: Griphold Engineering Pvt. Ltd. / Griphold Industrial Tools
+                        - generic [ref=e7558]:
+                          - paragraph [ref=e7559]: "Location : Vadodara, Gujarat"
+                          - paragraph [ref=e7560]: "About : GRIPHOLD excels in bolting solutions, offering manufacturing, exporting, renting, and custom product development. Renowned for smart solutions and quality service, we lead both Indian and international markets."
+                      - generic [ref=e7561]:
+                        - link "> View Details" [ref=e7562] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3537
+                        - link "> Contact Info" [ref=e7563] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e7564]:
+                    - generic [ref=e7566]:
+                      - checkbox "By Anbu Steels" [ref=e7567]
+                      - text: By Anbu Steels
+                    - generic [ref=e7569]:
+                      - generic [ref=e7570]:
+                        - heading "Anbu Steels" [level=4] [ref=e7571]:
+                          - generic [ref=e7573]: Anbu Steels
+                        - generic [ref=e7574]:
+                          - paragraph [ref=e7575]: "Location : Tiruvannamalai, Tamil Nadu"
+                          - paragraph [ref=e7576]: "About : Anbu Steels provide high-quality TMT bars, cement, roofing sheets, and steel products."
+                      - generic [ref=e7577]:
+                        - link "> View Details" [ref=e7578] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3998
+                        - link "> Contact Info" [ref=e7579] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e7580]:
+                    - generic [ref=e7582]:
+                      - checkbox "By Trio Steel (DISTRIBUTOR OF Special Flanges)" [ref=e7583]
+                      - text: By Trio Steel (DISTRIBUTOR OF Special Flanges)
+                    - generic [ref=e7585]:
+                      - generic [ref=e7586]:
+                        - heading "Trio Steel (DISTRIBUTOR OF Special Flanges)" [level=4] [ref=e7587]:
+                          - generic [ref=e7589]: Trio Steel (DISTRIBUTOR OF Special Flanges)
+                        - generic [ref=e7590]:
+                          - paragraph [ref=e7591]: "Location : Navi Mumbai, Maharashtra"
+                          - paragraph [ref=e7592]: "About : Trio Steel is a Leading API 5L Pipes Manufacturer and Exporter. Established in the year 1999, Trio Steel & Engineering LLP. headquartered in Mumbai, India started off as a specialist in the supply of API 5L Pipes & Carbon steel fittings to Oil & Gas, Onshore, Offshore, EPC & other varied industries."
+                      - generic [ref=e7593]:
+                        - link "> View Details" [ref=e7594] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=7885
+                        - link "> Contact Info" [ref=e7595] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e7596]:
+                    - generic [ref=e7598]:
+                      - checkbox "By BAJRANG ENTERPRISES" [ref=e7599]
+                      - text: By BAJRANG ENTERPRISES
+                    - generic [ref=e7601]:
+                      - generic [ref=e7602]:
+                        - heading "BAJRANG ENTERPRISES" [level=4] [ref=e7603]:
+                          - generic [ref=e7605]: BAJRANG ENTERPRISES
+                        - generic [ref=e7606]:
+                          - paragraph [ref=e7607]: "Location : Siliguri, West Bengal"
+                          - paragraph [ref=e7608]: "About : Bajrang Enterprises is a dealer and distributor of construction materials."
+                      - generic [ref=e7609]:
+                        - link "> View Details" [ref=e7610] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3944
+                        - link "> Contact Info" [ref=e7611] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e7612]:
+                    - generic [ref=e7614]:
+                      - checkbox "By Raja Traders, CHENNAI" [ref=e7615]
+                      - text: By Raja Traders, CHENNAI
+                    - generic [ref=e7617]:
+                      - generic [ref=e7618]:
+                        - heading "Raja Traders, CHENNAI" [level=4] [ref=e7619]:
+                          - generic [ref=e7621]: Raja Traders, CHENNAI
+                        - generic [ref=e7622]:
+                          - paragraph [ref=e7623]: "Location : Chennai, Tamil Nadu"
+                          - paragraph [ref=e7624]: "About : Raja Traders is one of leading traders engaged in offering a wide range of construction materials."
+                      - generic [ref=e7625]:
+                        - link "> View Details" [ref=e7626] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4088
+                        - link "> Contact Info" [ref=e7627] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e7628]:
+                    - generic [ref=e7630]:
+                      - checkbox "By SS Steel India Corporation" [ref=e7631]
+                      - text: By SS Steel India Corporation
+                    - generic [ref=e7633]:
+                      - generic [ref=e7634]:
+                        - heading "SS Steel India Corporation" [level=4] [ref=e7635]:
+                          - generic [ref=e7637]: SS Steel India Corporation
+                        - generic [ref=e7638]:
+                          - paragraph [ref=e7639]: "Location : Hosur, Tamil Nadu"
+                          - paragraph [ref=e7640]: "About : An Energetic and Dynamic Young company which specializes in the Retail and Wholesale of Iron and Steel Materials catering to the need of Civil Construction, Local Construction Fabricators, Industrial Fabricators, Manufacturer/Exporter of Heavy Equipments, etc."
+                      - generic [ref=e7641]:
+                        - link "> View Details" [ref=e7642] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3726
+                        - link "> Contact Info" [ref=e7643] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e7644]:
+                    - generic [ref=e7646]:
+                      - checkbox "By Kesar Steel Supplier" [ref=e7647]
+                      - text: By Kesar Steel Supplier
+                    - generic [ref=e7649]:
+                      - generic [ref=e7650]:
+                        - heading "Kesar Steel Supplier" [level=4] [ref=e7651]:
+                          - generic [ref=e7653]: Kesar Steel Supplier
+                        - generic [ref=e7654]:
+                          - paragraph [ref=e7655]: "Location : Vapi, Gujarat"
+                          - paragraph [ref=e7656]: "About : Kesar Steel Supplier, establish by Shree Maheshbhai Barot and now its manage by his son Shree Utsav Barot, they are among one of the leading Iron and Steel merchants in Gujarat."
+                      - generic [ref=e7657]:
+                        - link "> View Details" [ref=e7658] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3919
+                        - link "> Contact Info" [ref=e7659] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e7660]:
+                    - generic [ref=e7662]:
+                      - checkbox "By Arihant steel" [ref=e7663]
+                      - text: By Arihant steel
+                    - generic [ref=e7665]:
+                      - generic [ref=e7666]:
+                        - heading "Arihant steel" [level=4] [ref=e7667]:
+                          - generic [ref=e7669]: Arihant steel
+                        - generic [ref=e7670]:
+                          - paragraph [ref=e7671]: "Location : Bengaluru, Karnataka"
+                          - paragraph [ref=e7672]: "About : Arihant steel are providers of a huge number line items like carbon steel, stainless steel and alloy products etc."
+                      - generic [ref=e7673]:
+                        - link "> View Details" [ref=e7674] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3962
+                        - link "> Contact Info" [ref=e7675] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e7676]:
+                    - generic [ref=e7678]:
+                      - checkbox "By Ambuja Steel & Engg co." [ref=e7679]
+                      - text: By Ambuja Steel & Engg co.
+                    - generic [ref=e7681]:
+                      - generic [ref=e7682]:
+                        - heading "Ambuja Steel & Engg co." [level=4] [ref=e7683]:
+                          - generic [ref=e7685]: Ambuja Steel & Engg co.
+                        - generic [ref=e7686]:
+                          - paragraph [ref=e7687]: "Location : Mumbai, Maharashtra"
+                          - paragraph [ref=e7688]: "About : Ambuja Steel & Engg co. are a recognized manufacturer, supplier wholesaler and trader of Industrial Flanges, Industrial Fasteners, Pipe Fittings, and Alloy Steel Products."
+                      - generic [ref=e7689]:
+                        - link "> View Details" [ref=e7690] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=7355
+                        - link "> Contact Info" [ref=e7691] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e7692]:
+                    - generic [ref=e7694]:
+                      - checkbox "By JAIN STEEL TUBE CO" [ref=e7695]
+                      - text: By JAIN STEEL TUBE CO
+                    - generic [ref=e7697]:
+                      - generic [ref=e7698]:
+                        - heading "JAIN STEEL TUBE CO" [level=4] [ref=e7699]:
+                          - generic [ref=e7701]: JAIN STEEL TUBE CO
+                        - generic [ref=e7702]:
+                          - paragraph [ref=e7703]: "Location : Mumbai, Maharashtra"
+                          - paragraph [ref=e7704]: "About : Jain Steel Tube Co, established in 2004 in Mumbai, is a supplier and stockist of pipes, tubes, fittings, flanges, and valves, serving industries like FMCG, construction, oil and gas, plumbing, sugar, fire fighting, and paper."
+                      - generic [ref=e7705]:
+                        - link "> View Details" [ref=e7706] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=11254
+                        - link "> Contact Info" [ref=e7707] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e7708]:
+                    - generic [ref=e7710]:
+                      - checkbox "By Shree Shankar Engineering Works" [ref=e7711]
+                      - text: By Shree Shankar Engineering Works
+                    - generic [ref=e7713]:
+                      - generic [ref=e7714]:
+                        - heading "Shree Shankar Engineering Works" [level=4] [ref=e7715]:
+                          - generic [ref=e7717]: Shree Shankar Engineering Works
+                        - generic [ref=e7718]:
+                          - paragraph [ref=e7719]: "Location : West Bengal"
+                          - paragraph [ref=e7720]: "About : Shree Shankar Engineering Works is a specialized engineering company providing high-quality fabrication and machining services, catering to industries like energy, oil & gas, and construction with precision and reliability."
+                      - generic [ref=e7721]:
+                        - link "> View Details" [ref=e7722] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=924
+                        - link "> Contact Info" [ref=e7723] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e7724]:
+                    - generic [ref=e7726]:
+                      - checkbox "By Nexus Forge Industries" [ref=e7727]
+                      - text: By Nexus Forge Industries
+                    - generic [ref=e7729]:
+                      - generic [ref=e7730]:
+                        - heading "Nexus Forge Industries" [level=4] [ref=e7731]:
+                          - generic [ref=e7733]: Nexus Forge Industries
+                        - generic [ref=e7734]:
+                          - paragraph [ref=e7735]: "Location : Mumbai, Maharashtra"
+                          - paragraph [ref=e7736]: "About : Nexus Forge Industries established in 2013.A leading manufacturer and exporter of various metal products, including fittings, flanges, and pipes, catering to industries like oil, gas, petrochemical, and nuclear."
+                      - generic [ref=e7737]:
+                        - link "> View Details" [ref=e7738] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=1853
+                        - link "> Contact Info" [ref=e7739] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e7740]:
+                    - generic [ref=e7742]:
+                      - checkbox "By ADITYA FORGE LTD" [ref=e7743]
+                      - text: By ADITYA FORGE LTD
+                    - generic [ref=e7745]:
+                      - generic [ref=e7746]:
+                        - heading "ADITYA FORGE LTD" [level=4] [ref=e7747]:
+                          - generic [ref=e7749]: ADITYA FORGE LTD
+                        - generic [ref=e7750]:
+                          - paragraph [ref=e7751]: "Location : Vadodara, Gujarat"
+                          - paragraph [ref=e7752]: "About : ADITYA FORGE LTD are one of the most reputed companies engaged in manufacturing and exporting of Forged Flanges and Seamless Butt-weld Fittings. The capacities of Steel flanges and Carbon steel Butt welded fittings are 1500 MT/month & 600 MT/month respectively."
+                      - generic [ref=e7753]:
+                        - link "> View Details" [ref=e7754] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=2729
+                        - link "> Contact Info" [ref=e7755] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e7756]:
+                    - generic [ref=e7758]:
+                      - checkbox "By Advance Engineering Corporation" [ref=e7759]
+                      - text: By Advance Engineering Corporation
+                    - generic [ref=e7761]:
+                      - generic [ref=e7762]:
+                        - heading "Advance Engineering Corporation" [level=4] [ref=e7763]:
+                          - generic [ref=e7765]: Advance Engineering Corporation
+                        - generic [ref=e7766]:
+                          - paragraph [ref=e7767]: "Location : Kolkata, West Bengal"
+                          - paragraph [ref=e7768]: "About : Advance Engineering Corporation consistently brings new and innovative solutions to the market, helping industries improve their standards and operational performance."
+                          - listitem [ref=e7769]: "Quote Recevied : 1"
+                      - generic [ref=e7770]:
+                        - link "> View Details" [ref=e7771] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=205
+                        - link "> Contact Info" [ref=e7772] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e7773]:
+                    - generic [ref=e7775]:
+                      - checkbox "By KHANDELWAL STEEL & TIMBER" [ref=e7776]
+                      - text: By KHANDELWAL STEEL & TIMBER
+                    - generic [ref=e7778]:
+                      - generic [ref=e7779]:
+                        - heading "KHANDELWAL STEEL & TIMBER" [level=4] [ref=e7780]:
+                          - generic [ref=e7782]: KHANDELWAL STEEL & TIMBER
+                        - generic [ref=e7783]:
+                          - paragraph [ref=e7784]: "Location : New Delhi, Delhi"
+                          - paragraph [ref=e7785]: "About : Khandelwal Steel & Timber is a reputable iron and steel store located in New Delhi, India. They specialize in providing a wide range of steel and timber products to meet the needs of various industries and construction projects."
+                      - generic [ref=e7786]:
+                        - link "> View Details" [ref=e7787] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4101
+                        - link "> Contact Info" [ref=e7788] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e7789]:
+                    - generic [ref=e7791]:
+                      - checkbox "By SAIL" [ref=e7792]
+                      - text: By SAIL
+                    - generic [ref=e7794]:
+                      - generic [ref=e7795]:
+                        - heading "SAIL" [level=4] [ref=e7796]:
+                          - generic [ref=e7798]: SAIL
+                        - generic [ref=e7799]:
+                          - paragraph [ref=e7800]: "Location : Kolkata, West Bengal"
+                          - paragraph [ref=e7801]: "About : Steel Authority of India Limited (SAIL) is India's largest steel producer and a Central Public Sector Enterprise (CPSE). It was established in 1973 and is owned and operated by the Ministry of Steel, Government of India."
+                      - generic [ref=e7802]:
+                        - link "> View Details" [ref=e7803] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=209
+                        - link "> Contact Info" [ref=e7804] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e7805]:
+                    - generic [ref=e7807]:
+                      - checkbox "By PERFECTT SERVICES (MADRAS)" [ref=e7808]
+                      - text: By PERFECTT SERVICES (MADRAS)
+                    - generic [ref=e7810]:
+                      - generic [ref=e7811]:
+                        - heading "PERFECTT SERVICES (MADRAS)" [level=4] [ref=e7812]:
+                          - generic [ref=e7814]: PERFECTT SERVICES (MADRAS)
+                        - generic [ref=e7815]:
+                          - paragraph [ref=e7816]: "Location : Chennai, Tamil Nadu"
+                          - paragraph [ref=e7817]: "About : PERFECTT SERVICES (MADRAS) is an ISO 9001-certified company specializing in the manufacturing of Pipe Fittings, Forged Flanges, and Strainers."
+                      - generic [ref=e7818]:
+                        - link "> View Details" [ref=e7819] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=918
+                        - link "> Contact Info" [ref=e7820] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e7821]:
+                    - generic [ref=e7823]:
+                      - checkbox "By Rexino Stainless & Alloys" [ref=e7824]
+                      - text: By Rexino Stainless & Alloys
+                    - generic [ref=e7826]:
+                      - generic [ref=e7827]:
+                        - heading "Rexino Stainless & Alloys" [level=4] [ref=e7828]:
+                          - generic [ref=e7830]: Rexino Stainless & Alloys
+                        - generic [ref=e7831]:
+                          - paragraph [ref=e7832]: "Location : Mumbai, Maharashtra"
+                          - paragraph [ref=e7833]: "About : Rexino Stainless & Alloys is a manufacturer and exporter of steel flanges, sheets, plates, and coils in Mumbai, India. Rexino Stainless & Alloys was established in 2007 ."
+                      - generic [ref=e7834]:
+                        - link "> View Details" [ref=e7835] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=1851
+                        - link "> Contact Info" [ref=e7836] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e7837]:
+                    - generic [ref=e7839]:
+                      - checkbox "By Sapcon Steels Private Limited" [ref=e7840]
+                      - text: By Sapcon Steels Private Limited
+                    - generic [ref=e7842]:
+                      - generic [ref=e7843]:
+                        - heading "Sapcon Steels Private Limited" [level=4] [ref=e7844]:
+                          - generic [ref=e7846]: Sapcon Steels Private Limited
+                        - generic [ref=e7847]:
+                          - paragraph [ref=e7848]: "Location : Jammu, Jammu and Kashmir"
+                          - paragraph [ref=e7849]: "About : Sapcon Steels Private Limited is a renowned and trusted steel supplier for several turnkey projects across India. They specialize in the distribution and processing of various steel products, including: TMT & Rebars, Angles, Sheets & Plates, Beams."
+                      - generic [ref=e7850]:
+                        - link "> View Details" [ref=e7851] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4304
+                        - link "> Contact Info" [ref=e7852] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e7853]:
+                    - generic [ref=e7855]:
+                      - checkbox "By TOOLS CO" [ref=e7856]
+                      - text: By TOOLS CO
+                    - generic [ref=e7858]:
+                      - generic [ref=e7859]:
+                        - heading "TOOLS CO" [level=4] [ref=e7860]:
+                          - generic [ref=e7862]: TOOLS CO
+                        - generic [ref=e7863]:
+                          - paragraph [ref=e7864]: "Location : Bokaro Steel City, Jharkhand"
+                          - paragraph [ref=e7865]: "About : TOOLS CO, a trusted partner of LAKSHYA POWERTECH LTD."
+                      - generic [ref=e7866]:
+                        - link "> View Details" [ref=e7867] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=11187
+                        - link "> Contact Info" [ref=e7868] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e7869]:
+                    - generic [ref=e7871]:
+                      - checkbox "By P Raghava Chetty P. Narayanaswamy Chetty" [ref=e7872]
+                      - text: By P Raghava Chetty P. Narayanaswamy Chetty
+                    - generic [ref=e7874]:
+                      - generic [ref=e7875]:
+                        - heading "P Raghava Chetty P. Narayanaswamy Chetty" [level=4] [ref=e7876]:
+                          - generic [ref=e7878]: P Raghava Chetty P. Narayanaswamy Chetty
+                        - generic [ref=e7879]:
+                          - paragraph [ref=e7880]: "Location : Chennai, Tamil Nadu"
+                          - paragraph [ref=e7881]: "About : P Raghava Chetty P. Narayanaswamy Chetty are one of the leading stockists and suppliers for the products of SAIL and Vizag Steel. They deal in Construction Steel (TMT Bars etc), Structurals (Angles, Channels, Beams, Flats, Bars etc) and Flat Products (Sheets and Plates) of various sizes and grades."
+                      - generic [ref=e7882]:
+                        - link "> View Details" [ref=e7883] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3999
+                        - link "> Contact Info" [ref=e7884] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e7885]:
+                    - generic [ref=e7887]:
+                      - checkbox "By Shikha Metals Private Limited" [ref=e7888]
+                      - text: By Shikha Metals Private Limited
+                    - generic [ref=e7890]:
+                      - generic [ref=e7891]:
+                        - heading "Shikha Metals Private Limited" [level=4] [ref=e7892]:
+                          - generic [ref=e7894]: Shikha Metals Private Limited
+                        - generic [ref=e7895]:
+                          - paragraph [ref=e7896]: "Location : Kochi, Kerala"
+                          - paragraph [ref=e7897]: "About : Shikha Metals Private Limited (SMPL) is the leading Iron and Steel distributor and stockist throughout South India. SMPL is the structural steel distributor in Kerala for Jindal Steel (JSW) and also the authorized distributor / stockist of JSPL, SAIL, AM/NS, VIZAG, APL-APOLLO, etc."
+                      - generic [ref=e7898]:
+                        - link "> View Details" [ref=e7899] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4202
+                        - link "> Contact Info" [ref=e7900] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e7901]:
+                    - generic [ref=e7903]:
+                      - checkbox "By Kadavil Babu & Co." [ref=e7904]
+                      - text: By Kadavil Babu & Co.
+                    - generic [ref=e7906]:
+                      - generic [ref=e7907]:
+                        - heading "Kadavil Babu & Co." [level=4] [ref=e7908]:
+                          - generic [ref=e7910]: Kadavil Babu & Co.
+                        - generic [ref=e7911]:
+                          - paragraph [ref=e7912]: "Location : Kollam, Kerala"
+                          - paragraph [ref=e7913]: "About : Kadavil Groups are an established business group their building materials division is Kadavil Babu & Co."
+                      - generic [ref=e7914]:
+                        - link "> View Details" [ref=e7915] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4320
+                        - link "> Contact Info" [ref=e7916] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e7917]:
+                    - generic [ref=e7919]:
+                      - checkbox "By SWASTIK STEEL" [ref=e7920]
+                      - text: By SWASTIK STEEL
+                    - generic [ref=e7922]:
+                      - generic [ref=e7923]:
+                        - heading "SWASTIK STEEL" [level=4] [ref=e7924]:
+                          - generic [ref=e7926]: SWASTIK STEEL
+                        - generic [ref=e7927]:
+                          - paragraph [ref=e7928]: "Location : Bargarh, Odisha"
+                          - paragraph [ref=e7929]: "About : Swastik Steel was involved in the manufacturing and trading of various steel products."
+                      - generic [ref=e7930]:
+                        - link "> View Details" [ref=e7931] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3751
+                        - link "> Contact Info" [ref=e7932] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e7933]:
+                    - generic [ref=e7935]:
+                      - checkbox "By METAL FORGING PVT. LIMITED" [ref=e7936]
+                      - text: By METAL FORGING PVT. LIMITED
+                    - generic [ref=e7938]:
+                      - generic [ref=e7939]:
+                        - heading "METAL FORGING PVT. LIMITED" [level=4] [ref=e7940]:
+                          - generic [ref=e7942]: METAL FORGING PVT. LIMITED
+                        - generic [ref=e7943]:
+                          - paragraph [ref=e7944]: "Location : New Delhi, Delhi"
+                          - paragraph [ref=e7945]: "About : Metal Forgings is a leading manufacturer of light to heavy forged components in India with more than 61 years of experience.They provide superior forging services by merging latest technology, automation and professional expertise."
+                      - generic [ref=e7946]:
+                        - link "> View Details" [ref=e7947] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=778
+                        - link "> Contact Info" [ref=e7948] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e7949]:
+                    - generic [ref=e7951]:
+                      - checkbox "By P. Chordia & Company (DISTRIBUTOR OF JSW STEEL LIMITED)" [ref=e7952]
+                      - text: By P. Chordia & Company (DISTRIBUTOR OF JSW STEEL LIMITED)
+                    - generic [ref=e7954]:
+                      - generic [ref=e7955]:
+                        - heading "P. Chordia & Company (DISTRIBUTOR OF JSW STEEL LIMITED)" [level=4] [ref=e7956]:
+                          - generic [ref=e7958]: P. Chordia & Company (DISTRIBUTOR OF JSW STEEL LIMITED)
+                        - generic [ref=e7959]:
+                          - paragraph [ref=e7960]: "Location : Ratlam, Madhya Pradesh"
+                          - paragraph [ref=e7961]: "About : P. Chordia & Company are engaged in trading of all kind of steel products but majorly catering to Hot Rolled material (Coils, Sheets, Plates) and structural steel (Angle, Channel, Beam)."
+                      - generic [ref=e7962]:
+                        - link "> View Details" [ref=e7963] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3940
+                        - link "> Contact Info" [ref=e7964] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e7965]:
+                    - generic [ref=e7967]:
+                      - checkbox "By TRIVENI ENTERPRISES" [ref=e7968]
+                      - text: By TRIVENI ENTERPRISES
+                    - generic [ref=e7970]:
+                      - generic [ref=e7971]:
+                        - heading "TRIVENI ENTERPRISES" [level=4] [ref=e7972]:
+                          - generic [ref=e7974]: TRIVENI ENTERPRISES
+                        - generic [ref=e7975]:
+                          - paragraph [ref=e7976]: "Location : Bengaluru, Karnataka"
+                          - paragraph [ref=e7977]: "About : Triveni Steels is a leading supplier of high-quality steel products in India.They offer a wide range of steel products including GI coils and sheets, CR coils and sheets, HR coils and sheets, and structural steel products."
+                      - generic [ref=e7978]:
+                        - link "> View Details" [ref=e7979] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3951
+                        - link "> Contact Info" [ref=e7980] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e7981]:
+                    - generic [ref=e7983]:
+                      - checkbox "By Lakshmi Steel Shopee (LSS)" [ref=e7984]
+                      - text: By Lakshmi Steel Shopee (LSS)
+                    - generic [ref=e7986]:
+                      - generic [ref=e7987]:
+                        - heading "Lakshmi Steel Shopee (LSS)" [level=4] [ref=e7988]:
+                          - generic [ref=e7990]: Lakshmi Steel Shopee (LSS)
+                        - generic [ref=e7991]:
+                          - paragraph [ref=e7992]: "Location : Bengaluru, Karnataka"
+                          - paragraph [ref=e7993]: "About : Lakshmi Steel Shopee (LSS) is a leading supplier of building materials in Karnataka, specializing in the engineering and construction industry. They provide a comprehensive range of high-quality steel products."
+                      - generic [ref=e7994]:
+                        - link "> View Details" [ref=e7995] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3715
+                        - link "> Contact Info" [ref=e7996] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e7997]:
+                    - generic [ref=e7999]:
+                      - checkbox "By Azad Steels" [ref=e8000]
+                      - text: By Azad Steels
+                    - generic [ref=e8002]:
+                      - generic [ref=e8003]:
+                        - heading "Azad Steels" [level=4] [ref=e8004]:
+                          - generic [ref=e8006]: Azad Steels
+                        - generic [ref=e8007]:
+                          - paragraph [ref=e8008]: "Location : Bengaluru, Karnataka"
+                          - paragraph [ref=e8009]: "About : Azad Steels, a major supplier of hardware, building supplies, cement, steel, and much more, has an unmatched product range. Established by Haji M.K. Miqdad in 1987, the company began with roof sheets, iron, and steel."
+                      - generic [ref=e8010]:
+                        - link "> View Details" [ref=e8011] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3961
+                        - link "> Contact Info" [ref=e8012] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e8013]:
+                    - generic [ref=e8015]:
+                      - checkbox "By BlueSky Analytics LLC" [ref=e8016]
+                      - text: By BlueSky Analytics LLC
+                    - generic [ref=e8018]:
+                      - generic [ref=e8019]:
+                        - heading "BlueSky Analytics LLC" [level=4] [ref=e8020]:
+                          - generic [ref=e8022]: BlueSky Analytics LLC
+                        - paragraph [ref=e8024]: No information available
+                      - generic [ref=e8025]:
+                        - link "> View Details" [ref=e8026] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=984
+                        - link "> Contact Info" [ref=e8027] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e8028]:
+                    - generic [ref=e8030]:
+                      - checkbox "By TAEWOONG CO. LTD" [ref=e8031]
+                      - text: By TAEWOONG CO. LTD
+                    - generic [ref=e8033]:
+                      - generic [ref=e8034]:
+                        - heading "TAEWOONG CO. LTD" [level=4] [ref=e8035]:
+                          - generic [ref=e8037]: TAEWOONG CO. LTD
+                        - paragraph [ref=e8039]: "About : Established in 1981, Taewoong is one of the leading global comprehensive steel manufacturers in Korea.Taewoong has built an integrated production system from raw material to forging & machining and is now leading Korean steel industry."
+                      - generic [ref=e8040]:
+                        - link "> View Details" [ref=e8041] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=1845
+                        - link "> Contact Info" [ref=e8042] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e8043]:
+                    - generic [ref=e8045]:
+                      - checkbox "By HEBEI PIPE FITTINGS" [ref=e8046]
+                      - text: By HEBEI PIPE FITTINGS
+                    - generic [ref=e8048]:
+                      - generic [ref=e8049]:
+                        - heading "HEBEI PIPE FITTINGS" [level=4] [ref=e8050]:
+                          - generic [ref=e8052]: HEBEI PIPE FITTINGS
+                        - generic [ref=e8053]:
+                          - paragraph [ref=e8054]: "Location : Chennai, Tamil Nadu"
+                          - paragraph [ref=e8055]: "About : Hebei Pipe Fittings is one of the leading names in the engineering industry. The organization has pioneered its operations in 2012, to produce Flanges & Pipe Fittings. Also have experience in this field for past 20 Years"
+                      - generic [ref=e8056]:
+                        - link "> View Details" [ref=e8057] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=673
+                        - link "> Contact Info" [ref=e8058] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e8059]:
+                    - generic [ref=e8061]:
+                      - checkbox "By MITTALTECH STEEL & CEMENT PVT LTD" [ref=e8062]
+                      - text: By MITTALTECH STEEL & CEMENT PVT LTD
+                    - generic [ref=e8064]:
+                      - generic [ref=e8065]:
+                        - heading "MITTALTECH STEEL & CEMENT PVT LTD" [level=4] [ref=e8066]:
+                          - generic [ref=e8068]: MITTALTECH STEEL & CEMENT PVT LTD
+                        - generic [ref=e8069]:
+                          - paragraph [ref=e8070]: "Location : Patna, Bihar"
+                          - paragraph [ref=e8071]: "About : Mittaltech Steel & Cement Pvt Ltd is a part of the Mittal Groups.Mittaltech Steel & Cement operates state-of-the-art, fully automatic, and technologically advanced semi-integrated cement manufacturing plants in Bihar and West Bengal."
+                      - generic [ref=e8072]:
+                        - link "> View Details" [ref=e8073] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4043
+                        - link "> Contact Info" [ref=e8074] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e8075]:
+                    - generic [ref=e8077]:
+                      - checkbox "By POWERJAC SYSTEMS PVT.LTD" [ref=e8078]
+                      - text: By POWERJAC SYSTEMS PVT.LTD
+                    - generic [ref=e8080]:
+                      - generic [ref=e8081]:
+                        - heading "POWERJAC SYSTEMS PVT.LTD" [level=4] [ref=e8082]:
+                          - generic [ref=e8084]: POWERJAC SYSTEMS PVT.LTD
+                        - generic [ref=e8085]:
+                          - paragraph [ref=e8086]: "Location : Belgaum, Karnataka"
+                          - paragraph [ref=e8087]: "About : Powerjac Systems Pvt. Ltd., based in Belagavi, Karnataka, specializes in designing and manufacturing hydraulic jacks, cylinders, and tools, offering innovative solutions for industrial and engineering applications."
+                      - generic [ref=e8088]:
+                        - link "> View Details" [ref=e8089] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=5823
+                        - link "> Contact Info" [ref=e8090] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e8091]:
+                    - generic [ref=e8093]:
+                      - checkbox "By JINDAL STEEL & POWER LTD.(JSPL)" [ref=e8094]
+                      - text: By JINDAL STEEL & POWER LTD.(JSPL)
+                    - generic [ref=e8096]:
+                      - generic [ref=e8097]:
+                        - heading "JINDAL STEEL & POWER LTD.(JSPL)" [level=4] [ref=e8098]:
+                          - generic [ref=e8100]: JINDAL STEEL & POWER LTD.(JSPL)
+                        - generic [ref=e8101]:
+                          - paragraph [ref=e8102]: "Location : New Delhi, Delhi"
+                          - paragraph [ref=e8103]: "About : Jindal Steel & Power Limited (JSPL) produces a wide range of steel products including sponge iron, mild steel slabs, ferro chrome, iron ore, and has significant mining operations, particularly in coal and iron ore."
+                      - generic [ref=e8104]:
+                        - link "> View Details" [ref=e8105] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=1302
+                        - link "> Contact Info" [ref=e8106] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e8107]:
+                    - generic [ref=e8109]:
+                      - checkbox "By METCORE STEEL & ALLOYS" [ref=e8110]
+                      - text: By METCORE STEEL & ALLOYS
+                    - generic [ref=e8112]:
+                      - generic [ref=e8113]:
+                        - heading "METCORE STEEL & ALLOYS" [level=4] [ref=e8114]:
+                          - generic [ref=e8116]: METCORE STEEL & ALLOYS
+                        - generic [ref=e8117]:
+                          - paragraph [ref=e8118]: "Location : Mumbai, Maharashtra"
+                          - paragraph [ref=e8119]: "About : Metcore Steel & Alloys is a manufacturer, supplier, stockist, and exporter of pipes, tubes, sheets, plates, coils, round bars, fittings, fasteners, flanges, anchors, and tubesheets in various ferrous and non-ferrous metals."
+                      - generic [ref=e8120]:
+                        - link "> View Details" [ref=e8121] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=10626
+                        - link "> Contact Info" [ref=e8122] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e8123]:
+                    - generic [ref=e8125]:
+                      - checkbox "By HARI DEV AND BROS" [ref=e8126]
+                      - text: By HARI DEV AND BROS
+                    - generic [ref=e8128]:
+                      - generic [ref=e8129]:
+                        - heading "HARI DEV AND BROS" [level=4] [ref=e8130]:
+                          - generic [ref=e8132]: HARI DEV AND BROS
+                        - generic [ref=e8133]:
+                          - paragraph [ref=e8134]: "Location : Sunam, Punjab"
+                          - paragraph [ref=e8135]: "About : Hari Dev & Bros is a business based in Sunam, Punjab, India. They are registered as a proprietorship and are involved in trading and distribution."
+                      - generic [ref=e8136]:
+                        - link "> View Details" [ref=e8137] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4266
+                        - link "> Contact Info" [ref=e8138] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e8139]:
+                    - generic [ref=e8141]:
+                      - checkbox "By Bhagwandas & Co." [ref=e8142]
+                      - text: By Bhagwandas & Co.
+                    - generic [ref=e8144]:
+                      - generic [ref=e8145]:
+                        - heading "Bhagwandas & Co." [level=4] [ref=e8146]:
+                          - generic [ref=e8148]: Bhagwandas & Co.
+                        - generic [ref=e8149]:
+                          - paragraph [ref=e8150]: "Location : Chennai, Tamil Nadu"
+                          - paragraph [ref=e8151]: "About : Bhagwandas & Co., is one of the leading dealers of Steel Materials in Tamilnadu. They cater to all requirements of Steel products namely TMT BARS, CTD BARS, M.S. ROUNDS CHANNELS, ANGLES, SHEETS, AND PLATES ETC."
+                      - generic [ref=e8152]:
+                        - link "> View Details" [ref=e8153] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3993
+                        - link "> Contact Info" [ref=e8154] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e8155]:
+                    - generic [ref=e8157]:
+                      - checkbox "By GUJARAT INFRA PIPES" [ref=e8158]
+                      - text: By GUJARAT INFRA PIPES
+                    - generic [ref=e8160]:
+                      - generic [ref=e8161]:
+                        - heading "GUJARAT INFRA PIPES" [level=4] [ref=e8162]:
+                          - generic [ref=e8164]: GUJARAT INFRA PIPES
+                        - generic [ref=e8165]:
+                          - paragraph [ref=e8166]: "Location : Vadodara, Gujarat"
+                          - paragraph [ref=e8167]: "About : Gujarat Infrapipes Pvt. Ltd., also known as (GiPL) was established in 1991. They are manufacturer of pipe fittings and piping spools."
+                          - listitem [ref=e8168]: "Quote Recevied : 1"
+                      - generic [ref=e8169]:
+                        - link "> View Details" [ref=e8170] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=840
+                        - link "> Contact Info" [ref=e8171] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e8172]:
+                    - generic [ref=e8174]:
+                      - checkbox "By HARYANA STEEL" [ref=e8175]
+                      - text: By HARYANA STEEL
+                    - generic [ref=e8177]:
+                      - generic [ref=e8178]:
+                        - heading "HARYANA STEEL" [level=4] [ref=e8179]:
+                          - generic [ref=e8181]: HARYANA STEEL
+                        - generic [ref=e8182]:
+                          - paragraph [ref=e8183]: "Location : Rewari, Haryana"
+                          - paragraph [ref=e8184]: "About : HARYANA STEEL is the wholesale of scaffolding accessories, shuttering plates, TMT bars, and other construction materials."
+                      - generic [ref=e8185]:
+                        - link "> View Details" [ref=e8186] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4318
+                        - link "> Contact Info" [ref=e8187] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e8188]:
+                    - generic [ref=e8190]:
+                      - checkbox "By MARU RAM AJAY KUMAR" [ref=e8191]
+                      - text: By MARU RAM AJAY KUMAR
+                    - generic [ref=e8193]:
+                      - generic [ref=e8194]:
+                        - heading "MARU RAM AJAY KUMAR" [level=4] [ref=e8195]:
+                          - generic [ref=e8197]: MARU RAM AJAY KUMAR
+                        - generic [ref=e8198]:
+                          - paragraph [ref=e8199]: "Location : Mahendragarh, Haryana"
+                          - paragraph [ref=e8200]: "About : MARU RAM AJAY KUMAR trader of Jindal Panther TMT Rebars."
+                      - generic [ref=e8201]:
+                        - link "> View Details" [ref=e8202] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4344
+                        - link "> Contact Info" [ref=e8203] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e8204]:
+                    - generic [ref=e8206]:
+                      - checkbox "By Bombay Hardware Pvt Ltd" [ref=e8207]
+                      - text: By Bombay Hardware Pvt Ltd
+                    - generic [ref=e8209]:
+                      - generic [ref=e8210]:
+                        - heading "Bombay Hardware Pvt Ltd" [level=4] [ref=e8211]:
+                          - generic [ref=e8213]: Bombay Hardware Pvt Ltd
+                        - generic [ref=e8214]:
+                          - paragraph [ref=e8215]: "Location : Chennai, Tamil Nadu"
+                          - paragraph [ref=e8216]: "About : BOMBAY HARDWARE - India’s Premier Traders of quality steel tubes, pipes, Steel structurals and fittings. They take great pride in remaining one of the key players as Traders and Manufactures in India."
+                      - generic [ref=e8217]:
+                        - link "> View Details" [ref=e8218] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3635
+                        - link "> Contact Info" [ref=e8219] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e8220]:
+                    - generic [ref=e8222]:
+                      - checkbox "By SUBZERO TUBE TOOLS PVT LTD (THANE)" [ref=e8223]
+                      - text: By SUBZERO TUBE TOOLS PVT LTD (THANE)
+                    - generic [ref=e8225]:
+                      - generic [ref=e8226]:
+                        - heading "SUBZERO TUBE TOOLS PVT LTD (THANE)" [level=4] [ref=e8227]:
+                          - generic [ref=e8229]: SUBZERO TUBE TOOLS PVT LTD (THANE)
+                        - generic [ref=e8230]:
+                          - paragraph [ref=e8231]: "Location : Thane, Maharashtra"
+                          - paragraph [ref=e8232]: "About : SUBZERO, founded in 2009, delivers quality tools and services for heat exchanger, boiler, and re-tubing industries, serving global markets with innovative, customized solutions, advanced technology, and timely deliveries."
+                          - paragraph [ref=e8233]: "Website : www.subzerosolution.com"
+                      - generic [ref=e8234]:
+                        - link "> View Details" [ref=e8235] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=14370
+                        - link "> Contact Info" [ref=e8236] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e8237]:
+                    - generic [ref=e8239]:
+                      - checkbox "By Sambhav Steels And Infra Solution" [ref=e8240]
+                      - text: By Sambhav Steels And Infra Solution
+                    - generic [ref=e8242]:
+                      - generic [ref=e8243]:
+                        - heading "Sambhav Steels And Infra Solution" [level=4] [ref=e8244]:
+                          - generic [ref=e8246]: Sambhav Steels And Infra Solution
+                        - generic [ref=e8247]:
+                          - paragraph [ref=e8248]: "Location : Bengaluru, Karnataka"
+                          - paragraph [ref=e8249]: "About : JSW Shoppe - Sambhav Steels and Infra Solution is an authorized retailer of JSW Steel products the store offers a wide range of steel products."
+                      - generic [ref=e8250]:
+                        - link "> View Details" [ref=e8251] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3946
+                        - link "> Contact Info" [ref=e8252] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e8253]:
+                    - generic [ref=e8255]:
+                      - checkbox "By Ferrobend" [ref=e8256]
+                      - text: By Ferrobend
+                    - generic [ref=e8258]:
+                      - generic [ref=e8259]:
+                        - heading "Ferrobend" [level=4] [ref=e8260]:
+                          - generic [ref=e8262]: Ferrobend
+                        - generic [ref=e8263]:
+                          - paragraph [ref=e8264]: "Location : Mumbai, Maharashtra"
+                          - paragraph [ref=e8265]: "About : Ferrobend operates across several connected product / service lines, largely in the field of industrial piping, fasteners, custom alloy components including Fasteners & Machined Components, Pipe Fittings, Flanges & Valves, Forgings & Alloy / Special Grade Products, Coatings, surface treatments (galvanizing, passivation, zinc plating etc.), customized heat treatment etc."
+                          - paragraph [ref=e8266]: "Website : www.ferrobend.com"
+                      - generic [ref=e8267]:
+                        - link "> View Details" [ref=e8268] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=15076
+                        - link "> Contact Info" [ref=e8269] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e8270]:
+                    - generic [ref=e8272]:
+                      - checkbox "By Pearls Metals" [ref=e8273]
+                      - text: By Pearls Metals
+                    - generic [ref=e8275]:
+                      - generic [ref=e8276]:
+                        - heading "Pearls Metals" [level=4] [ref=e8277]:
+                          - generic [ref=e8279]: Pearls Metals
+                        - generic [ref=e8280]:
+                          - paragraph [ref=e8281]: "Location : Mumbai, Maharashtra"
+                          - paragraph [ref=e8282]: "About : Established in 1990, Pearls Metals is one of the most prominent & trusted suppliers, exporters, and stockists of Industrial ferrous and non-ferrous products"
+                      - generic [ref=e8283]:
+                        - link "> View Details" [ref=e8284] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3627
+                        - link "> Contact Info" [ref=e8285] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e8286]:
+                    - generic [ref=e8288]:
+                      - checkbox "By Mercury Steels (DISTRIBUTOR OF JSW STEEL LIMITED)" [ref=e8289]
+                      - text: By Mercury Steels (DISTRIBUTOR OF JSW STEEL LIMITED)
+                    - generic [ref=e8291]:
+                      - generic [ref=e8292]:
+                        - heading "Mercury Steels (DISTRIBUTOR OF JSW STEEL LIMITED)" [level=4] [ref=e8293]:
+                          - generic [ref=e8295]: Mercury Steels (DISTRIBUTOR OF JSW STEEL LIMITED)
+                        - generic [ref=e8296]:
+                          - paragraph [ref=e8297]: "Location : Salem, Tamil Nadu"
+                          - paragraph [ref=e8298]: "About : Mercury Steels is a leading JSW steel distributor, offering quality JSW Neo Steel products with expert service, strong partnerships, and efficient distribution across India, catering to diverse industries since 2015."
+                      - generic [ref=e8299]:
+                        - link "> View Details" [ref=e8300] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4050
+                        - link "> Contact Info" [ref=e8301] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e8302]:
+                    - generic [ref=e8304]:
+                      - checkbox "By Aeroboom Corporation" [ref=e8305]
+                      - text: By Aeroboom Corporation
+                    - generic [ref=e8307]:
+                      - generic [ref=e8308]:
+                        - heading "Aeroboom Corporation" [level=4] [ref=e8309]:
+                          - generic [ref=e8311]: Aeroboom Corporation
+                        - generic [ref=e8312]:
+                          - paragraph [ref=e8313]: "Location : Mumbai, Maharashtra"
+                          - paragraph [ref=e8314]: "About : Aeroboom Corporation, based in Mumbai, India, specializes in manufacturing hydraulic tools and equipment, offering innovative solutions for industrial applications with a focus on quality and global collaboration."
+                      - generic [ref=e8315]:
+                        - link "> View Details" [ref=e8316] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=5830
+                        - link "> Contact Info" [ref=e8317] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e8318]:
+                    - generic [ref=e8320]:
+                      - checkbox "By Behari Lal Amrit Lal" [ref=e8321]
+                      - text: By Behari Lal Amrit Lal
+                    - generic [ref=e8323]:
+                      - generic [ref=e8324]:
+                        - heading "Behari Lal Amrit Lal" [level=4] [ref=e8325]:
+                          - generic [ref=e8327]: Behari Lal Amrit Lal
+                        - generic [ref=e8328]:
+                          - paragraph [ref=e8329]: "Location : Kanpur, Uttar Pradesh"
+                          - paragraph [ref=e8330]: "About : Behari Lal Amrit Lal is a well-recognized wholesale trader and retailer based in Kanpur, Uttar Pradesh, India.the company specializes in a variety of mild steel products, including: Chequered Plates, Mild Steel Channels, Mild Steel Angles, TMT Bars."
+                      - generic [ref=e8331]:
+                        - link "> View Details" [ref=e8332] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3750
+                        - link "> Contact Info" [ref=e8333] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e8334]:
+                    - generic [ref=e8336]:
+                      - checkbox "By B.M Agarwal Trading Pvt. Ltd." [ref=e8337]
+                      - text: By B.M Agarwal Trading Pvt. Ltd.
+                    - generic [ref=e8339]:
+                      - generic [ref=e8340]:
+                        - heading "B.M Agarwal Trading Pvt. Ltd." [level=4] [ref=e8341]:
+                          - generic [ref=e8343]: B.M Agarwal Trading Pvt. Ltd.
+                        - generic [ref=e8344]:
+                          - paragraph [ref=e8345]: "Location : Balotra, Rajasthan"
+                          - paragraph [ref=e8346]: "About : B.M Agarwal Pvt. Ltd. is the leading dealers and distributors of Iron & Steel Products across western Rajasthan. Since its inception 1981, the company has played on instrumental role in distribution & supplying of Iron materials in introducing groundbreaking infrastructural products & technology into the construction & building industry -expanding the existing horizons of the Western Indian market."
+                      - generic [ref=e8347]:
+                        - link "> View Details" [ref=e8348] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3706
+                        - link "> Contact Info" [ref=e8349] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e8350]:
+                    - generic [ref=e8352]:
+                      - checkbox "By Jaihind Group" [ref=e8353]
+                      - text: By Jaihind Group
+                    - generic [ref=e8355]:
+                      - generic [ref=e8356]:
+                        - heading "Jaihind Group" [level=4] [ref=e8357]:
+                          - generic [ref=e8359]: Jaihind Group
+                        - generic [ref=e8360]:
+                          - paragraph [ref=e8361]: "Location : Ernakulam, Kerala"
+                          - paragraph [ref=e8362]: "About : Founded in 1978 by Mr. Mahendra Kumar Jain, Jaihind Group is a versatile business conglomerate with a robust global presence across industries like steel, aluminium, PVC, plywood, agriculture, and software/IT."
+                      - generic [ref=e8363]:
+                        - link "> View Details" [ref=e8364] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4173
+                        - link "> Contact Info" [ref=e8365] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e8366]:
+                    - generic [ref=e8368]:
+                      - checkbox "By BrightBuild Supplies" [ref=e8369]
+                      - text: By BrightBuild Supplies
+                    - generic [ref=e8371]:
+                      - generic [ref=e8372]:
+                        - heading "BrightBuild Supplies" [level=4] [ref=e8373]:
+                          - generic [ref=e8375]: BrightBuild Supplies
+                        - generic [ref=e8376]:
+                          - paragraph [ref=e8377]: "Location : Mumbai, Maharashtra"
+                          - paragraph [ref=e8378]: No information available
+                      - generic [ref=e8379]:
+                        - link "> View Details" [ref=e8380] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=15089
+                        - link "> Contact Info" [ref=e8381] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e8382]:
+                    - generic [ref=e8384]:
+                      - checkbox "By Sri Kanya Iron & Steel Private Limited" [ref=e8385]
+                      - text: By Sri Kanya Iron & Steel Private Limited
+                    - generic [ref=e8387]:
+                      - generic [ref=e8388]:
+                        - heading "Sri Kanya Iron & Steel Private Limited" [level=4] [ref=e8389]:
+                          - generic [ref=e8391]: Sri Kanya Iron & Steel Private Limited
+                        - generic [ref=e8392]:
+                          - paragraph [ref=e8393]: "Location : Visakhapatnam, Andhra Pradesh"
+                          - paragraph [ref=e8394]: "About : Established in 1996 , Sri Kanya Iron & Steel Private Limited (Formerly Sri Kanya Corporation) is an established building materials distributor, supplying an extensive range of high quality steel and cement for the residential, commercial, industrial, building and construction industries."
+                      - generic [ref=e8395]:
+                        - link "> View Details" [ref=e8396] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4159
+                        - link "> Contact Info" [ref=e8397] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e8398]:
+                    - generic [ref=e8400]:
+                      - checkbox "By F M Traders ,GANDHI NAGAR,MUMBAI" [ref=e8401]
+                      - text: By F M Traders ,GANDHI NAGAR,MUMBAI
+                    - generic [ref=e8403]:
+                      - generic [ref=e8404]:
+                        - heading "F M Traders ,GANDHI NAGAR,MUMBAI" [level=4] [ref=e8405]:
+                          - generic [ref=e8407]: F M Traders ,GANDHI NAGAR,MUMBAI
+                        - generic [ref=e8408]:
+                          - paragraph [ref=e8409]: "Location : Mumbai, Maharashtra"
+                          - paragraph [ref=e8410]: "About : F M Traders is a one stop solution for your entire requirement to avail a huge assortment of pipes, elbow, valves, carbon steel, alloy steel,Stainless Steel Pipe Fittings, Forge Fittings, Flanges, HVAC and FIRE products."
+                      - generic [ref=e8411]:
+                        - link "> View Details" [ref=e8412] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=10393
+                        - link "> Contact Info" [ref=e8413] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e8414]:
+                    - generic [ref=e8416]:
+                      - checkbox "By Khandelwal Steel" [ref=e8417]
+                      - text: By Khandelwal Steel
+                    - generic [ref=e8419]:
+                      - generic [ref=e8420]:
+                        - heading "Khandelwal Steel" [level=4] [ref=e8421]:
+                          - generic [ref=e8423]: Khandelwal Steel
+                        - generic [ref=e8424]:
+                          - paragraph [ref=e8425]: "Location : Jaipur, Rajasthan"
+                          - paragraph [ref=e8426]: "About : Khandelwal Steel are known for their competitive pricing and wide selection of steel products, catering to the construction needs of customers in and around Jaipur ."
+                      - generic [ref=e8427]:
+                        - link "> View Details" [ref=e8428] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3703
+                        - link "> Contact Info" [ref=e8429] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e8430]:
+                    - generic [ref=e8432]:
+                      - checkbox "By RiverBend Materials Corp." [ref=e8433]
+                      - text: By RiverBend Materials Corp.
+                    - generic [ref=e8435]:
+                      - generic [ref=e8436]:
+                        - heading "RiverBend Materials Corp." [level=4] [ref=e8437]:
+                          - generic [ref=e8439]: RiverBend Materials Corp.
+                        - paragraph [ref=e8441]: No information available
+                      - generic [ref=e8442]:
+                        - link "> View Details" [ref=e8443] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=998
+                        - link "> Contact Info" [ref=e8444] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e8445]:
+                    - generic [ref=e8447]:
+                      - checkbox "By VAISHNAVI TRADERS" [ref=e8448]
+                      - text: By VAISHNAVI TRADERS
+                    - generic [ref=e8450]:
+                      - generic [ref=e8451]:
+                        - heading "VAISHNAVI TRADERS" [level=4] [ref=e8452]:
+                          - generic [ref=e8454]: VAISHNAVI TRADERS
+                        - generic [ref=e8455]:
+                          - paragraph [ref=e8456]: "Location : Uttar Pradesh"
+                          - paragraph [ref=e8457]: "About : VAISHNAVI TRADERS, dealer of the Jindal Panther, known for its high-strength, superior quality TMT bars."
+                      - generic [ref=e8458]:
+                        - link "> View Details" [ref=e8459] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3653
+                        - link "> Contact Info" [ref=e8460] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e8461]:
+                    - generic [ref=e8463]:
+                      - checkbox "By Bhatu Ispat Private Limited" [ref=e8464]
+                      - text: By Bhatu Ispat Private Limited
+                    - generic [ref=e8466]:
+                      - generic [ref=e8467]:
+                        - heading "Bhatu Ispat Private Limited" [level=4] [ref=e8468]:
+                          - generic [ref=e8470]: Bhatu Ispat Private Limited
+                        - generic [ref=e8471]:
+                          - paragraph [ref=e8472]: "Location : Kanpur, Uttar Pradesh"
+                          - paragraph [ref=e8473]: "About : Distributors and Traders of TMT bar and GP/GC Sheets. Bhatu Ispat Private Limited specializes in the manufacture of basic metals."
+                      - generic [ref=e8474]:
+                        - link "> View Details" [ref=e8475] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3708
+                        - link "> Contact Info" [ref=e8476] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e8477]:
+                    - generic [ref=e8479]:
+                      - checkbox "By Dinesh Enterprises" [ref=e8480]
+                      - text: By Dinesh Enterprises
+                    - generic [ref=e8482]:
+                      - generic [ref=e8483]:
+                        - heading "Dinesh Enterprises" [level=4] [ref=e8484]:
+                          - generic [ref=e8486]: Dinesh Enterprises
+                        - generic [ref=e8487]:
+                          - paragraph [ref=e8488]: "Location : Bengaluru, Karnataka"
+                          - paragraph [ref=e8489]: "About : Dinesh Enterprises is an authorized retailer of JSW Steel products, located in Nagarabhavi, Bengaluru. They offer a wide range of steel products catering to both individual customers and small to medium enterprises."
+                      - generic [ref=e8490]:
+                        - link "> View Details" [ref=e8491] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3941
+                        - link "> Contact Info" [ref=e8492] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e8493]:
+                    - generic [ref=e8495]:
+                      - checkbox "By KAVALAKAT AGENCIES" [ref=e8496]
+                      - text: By KAVALAKAT AGENCIES
+                    - generic [ref=e8498]:
+                      - generic [ref=e8499]:
+                        - heading "KAVALAKAT AGENCIES" [level=4] [ref=e8500]:
+                          - generic [ref=e8502]: KAVALAKAT AGENCIES
+                        - generic [ref=e8503]:
+                          - paragraph [ref=e8504]: "Location : Thrissur, Kerala"
+                          - paragraph [ref=e8505]: "About : Kavalakat Agencies, a leading cement and steel dealer in Kerala, distributes top brands across multiple districts."
+                      - generic [ref=e8506]:
+                        - link "> View Details" [ref=e8507] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4196
+                        - link "> Contact Info" [ref=e8508] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e8509]:
+                    - generic [ref=e8511]:
+                      - checkbox "By RAJ STEEL ENTERPRISE" [ref=e8512]
+                      - text: By RAJ STEEL ENTERPRISE
+                    - generic [ref=e8514]:
+                      - generic [ref=e8515]:
+                        - heading "RAJ STEEL ENTERPRISE" [level=4] [ref=e8516]:
+                          - generic [ref=e8518]: RAJ STEEL ENTERPRISE
+                        - generic [ref=e8519]:
+                          - paragraph [ref=e8520]: "Location : Jamnagar, Gujarat"
+                          - paragraph [ref=e8521]: "About : RSE plays a pivotal role in the steel industry.Company services span every step in the steel supply chain on the strength of core competencies: steel trading, distribution & logistics and stockholding."
+                      - generic [ref=e8522]:
+                        - link "> View Details" [ref=e8523] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3705
+                        - link "> Contact Info" [ref=e8524] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e8525]:
+                    - generic [ref=e8527]:
+                      - checkbox "By Srinivasa Steel Traders" [ref=e8528]
+                      - text: By Srinivasa Steel Traders
+                    - generic [ref=e8530]:
+                      - generic [ref=e8531]:
+                        - heading "Srinivasa Steel Traders" [level=4] [ref=e8532]:
+                          - generic [ref=e8534]: Srinivasa Steel Traders
+                        - generic [ref=e8535]:
+                          - paragraph [ref=e8536]: "Location : Bengaluru, Karnataka"
+                          - paragraph [ref=e8537]: "About : Established in the year 1985 at Bengaluru, Karnataka,“Srinivasa Steel Traders” are a Partnership based company, involved as the prominent trader of TMT Bar and Fencing Wire."
+                      - generic [ref=e8538]:
+                        - link "> View Details" [ref=e8539] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3744
+                        - link "> Contact Info" [ref=e8540] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e8541]:
+                    - generic [ref=e8543]:
+                      - checkbox "By TorcUP Inc" [ref=e8544]
+                      - text: By TorcUP Inc
+                    - generic [ref=e8546]:
+                      - generic [ref=e8547]:
+                        - heading "TorcUP Inc" [level=4] [ref=e8548]:
+                          - generic [ref=e8550]: TorcUP Inc
+                        - paragraph [ref=e8552]: "About : TorcUP Inc. is a leading manufacturer of \"Made in USA\" industrial bolting tools, specializing in hydraulic, pneumatic, and electric torque wrenches, as well as related bolting tool accessories, serving customers worldwide."
+                      - generic [ref=e8553]:
+                        - link "> View Details" [ref=e8554] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=5765
+                        - link "> Contact Info" [ref=e8555] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e8556]:
+                    - generic [ref=e8558]:
+                      - checkbox "By Rajendra Kumar Kundanmal Kanthed" [ref=e8559]
+                      - text: By Rajendra Kumar Kundanmal Kanthed
+                    - generic [ref=e8561]:
+                      - generic [ref=e8562]:
+                        - heading "Rajendra Kumar Kundanmal Kanthed" [level=4] [ref=e8563]:
+                          - generic [ref=e8565]: Rajendra Kumar Kundanmal Kanthed
+                        - generic [ref=e8566]:
+                          - paragraph [ref=e8567]: "Location : Nagda, Madhya Pradesh"
+                          - paragraph [ref=e8568]: "About : Rajendra Kumar Kundanmal Kanthed are involved in the steel construction sector. The business is known for its commitment to quality and customer satisfaction."
+                      - generic [ref=e8569]:
+                        - link "> View Details" [ref=e8570] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3948
+                        - link "> Contact Info" [ref=e8571] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e8572]:
+                    - generic [ref=e8574]:
+                      - checkbox "By SAINADH INDUSTRIES" [ref=e8575]
+                      - text: By SAINADH INDUSTRIES
+                    - generic [ref=e8577]:
+                      - generic [ref=e8578]:
+                        - heading "SAINADH INDUSTRIES" [level=4] [ref=e8579]:
+                          - generic [ref=e8581]: SAINADH INDUSTRIES
+                        - generic [ref=e8582]:
+                          - paragraph [ref=e8583]: "Location : Visakhapatnam, Andhra Pradesh"
+                          - paragraph [ref=e8584]: "About : SAINADH INDUSTRIES is a leading construction steel supplier, offering high-quality steel products, reliable deliveries, expert consultation, and competitive pricing to support commercial, residential, industrial, and infrastructure projects."
+                      - generic [ref=e8585]:
+                        - link "> View Details" [ref=e8586] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4070
+                        - link "> Contact Info" [ref=e8587] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e8588]:
+                    - generic [ref=e8590]:
+                      - checkbox "By ARPAN INDUSTRIAL SYNDICATE" [ref=e8591]
+                      - text: By ARPAN INDUSTRIAL SYNDICATE
+                    - generic [ref=e8593]:
+                      - generic [ref=e8594]:
+                        - heading "ARPAN INDUSTRIAL SYNDICATE" [level=4] [ref=e8595]:
+                          - generic [ref=e8597]: ARPAN INDUSTRIAL SYNDICATE
+                        - generic [ref=e8598]:
+                          - paragraph [ref=e8599]: "Location : Ankleshwar, Gujarat"
+                          - paragraph [ref=e8600]: "About : ARPAN INDUSTRIAL SYNDICATE is a dealer of Lakshya Powertech Limited."
+                      - generic [ref=e8601]:
+                        - link "> View Details" [ref=e8602] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=11046
+                        - link "> Contact Info" [ref=e8603] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e8604]:
+                    - generic [ref=e8606]:
+                      - checkbox "By Pipefit Engineers Pvt. Ltd. (GUJARAT)" [ref=e8607]
+                      - text: By Pipefit Engineers Pvt. Ltd. (GUJARAT)
+                    - generic [ref=e8609]:
+                      - generic [ref=e8610]:
+                        - heading "Pipefit Engineers Pvt. Ltd. (GUJARAT)" [level=4] [ref=e8611]:
+                          - generic [ref=e8613]: Pipefit Engineers Pvt. Ltd. (GUJARAT)
+                        - generic [ref=e8614]:
+                          - paragraph [ref=e8615]: "Location : Vadodara, Gujarat"
+                          - paragraph [ref=e8616]: "About : Pipefit Engineers Private Limited, established on 15 Dec 2004, is a manufacturer specializing in the production of general-purpose machinery. The company is not a dealer or trader but focuses on the manufacture of various industrial products, including pipe fittings and related machinery."
+                      - generic [ref=e8617]:
+                        - link "> View Details" [ref=e8618] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=8116
+                        - link "> Contact Info" [ref=e8619] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e8620]:
+                    - generic [ref=e8622]:
+                      - checkbox "By SRIRAM KESHRIMAL STEELS PRIVATE LIMITED" [ref=e8623]
+                      - text: By SRIRAM KESHRIMAL STEELS PRIVATE LIMITED
+                    - generic [ref=e8625]:
+                      - generic [ref=e8626]:
+                        - heading "SRIRAM KESHRIMAL STEELS PRIVATE LIMITED" [level=4] [ref=e8627]:
+                          - generic [ref=e8629]: SRIRAM KESHRIMAL STEELS PRIVATE LIMITED
+                        - generic [ref=e8630]:
+                          - paragraph [ref=e8631]: "Location : Kolkata, West Bengal"
+                          - paragraph [ref=e8632]: "About : Sriram Keshrimal Steels Private Limited engaged in the manufacturing of metals and chemicals."
+                      - generic [ref=e8633]:
+                        - link "> View Details" [ref=e8634] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3991
+                        - link "> Contact Info" [ref=e8635] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e8636]:
+                    - generic [ref=e8638]:
+                      - checkbox "By PARAMOUNT FORGE (PANVEL)" [ref=e8639]
+                      - text: By PARAMOUNT FORGE (PANVEL)
+                    - generic [ref=e8641]:
+                      - generic [ref=e8642]:
+                        - heading "PARAMOUNT FORGE (PANVEL)" [level=4] [ref=e8643]:
+                          - generic [ref=e8645]: PARAMOUNT FORGE (PANVEL)
+                        - generic [ref=e8646]:
+                          - paragraph [ref=e8647]: "Location : Panvel, Maharashtra"
+                          - paragraph [ref=e8648]: "About : Paramount Forge was established in 1996. Their offerings cater to the needs of various sectors, including Petrochemicals, Oil & Gas, Nuclear, Power, and Heavy Engineering."
+                      - generic [ref=e8649]:
+                        - link "> View Details" [ref=e8650] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=7511
+                        - link "> Contact Info" [ref=e8651] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e8652]:
+                    - generic [ref=e8654]:
+                      - checkbox "By H.L.FITTINGS AND FLANGES" [ref=e8655]
+                      - text: By H.L.FITTINGS AND FLANGES
+                    - generic [ref=e8657]:
+                      - generic [ref=e8658]:
+                        - heading "H.L.FITTINGS AND FLANGES" [level=4] [ref=e8659]:
+                          - generic [ref=e8661]: H.L.FITTINGS AND FLANGES
+                        - generic [ref=e8662]:
+                          - paragraph [ref=e8663]: "Location : Rajkot, Gujarat"
+                          - paragraph [ref=e8664]: "About : Dealer of LAKSHYA POWERTECH LTD"
+                      - generic [ref=e8665]:
+                        - link "> View Details" [ref=e8666] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=10808
+                        - link "> Contact Info" [ref=e8667] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e8668]:
+                    - generic [ref=e8670]:
+                      - checkbox "By Taher Brothers" [ref=e8671]
+                      - text: By Taher Brothers
+                    - generic [ref=e8673]:
+                      - generic [ref=e8674]:
+                        - heading "Taher Brothers" [level=4] [ref=e8675]:
+                          - generic [ref=e8677]: Taher Brothers
+                        - generic [ref=e8678]:
+                          - paragraph [ref=e8679]: "Location : Kolkata, West Bengal"
+                          - paragraph [ref=e8680]: "About : Taher Brothers, a trusted name in ferrous and non-ferrous products, ensures quality through rigorous testing, delivering durable, affordable solutions worldwide with a vision of 100% client satisfaction and trust."
+                          - paragraph [ref=e8681]: "Website : www.taherbrothers.co.in"
+                      - generic [ref=e8682]:
+                        - link "> View Details" [ref=e8683] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=14381
+                        - link "> Contact Info" [ref=e8684] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e8685]:
+                    - generic [ref=e8687]:
+                      - checkbox "By Surabhi Steel" [ref=e8688]
+                      - text: By Surabhi Steel
+                    - generic [ref=e8690]:
+                      - generic [ref=e8691]:
+                        - heading "Surabhi Steel" [level=4] [ref=e8692]:
+                          - generic [ref=e8694]: Surabhi Steel
+                        - generic [ref=e8695]:
+                          - paragraph [ref=e8696]: "Location : Mysore, Karnataka"
+                          - paragraph [ref=e8697]: "About : Surabhi Steel is an authorized retailer of JSW Steel products.Surabhi Steel offers a comprehensive range of steel products."
+                      - generic [ref=e8698]:
+                        - link "> View Details" [ref=e8699] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3943
+                        - link "> Contact Info" [ref=e8700] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e8701]:
+                    - generic [ref=e8703]:
+                      - checkbox "By DHANI RAM AND SONS" [ref=e8704]
+                      - text: By DHANI RAM AND SONS
+                    - generic [ref=e8706]:
+                      - generic [ref=e8707]:
+                        - heading "DHANI RAM AND SONS" [level=4] [ref=e8708]:
+                          - generic [ref=e8710]: DHANI RAM AND SONS
+                        - generic [ref=e8711]:
+                          - paragraph [ref=e8712]: "Location : Jammu and Kashmir"
+                          - paragraph [ref=e8713]: "About : Dhani Ram & Sons is a well-established business based in Kathua, Jammu and Kashmir, India. They have been in operation for over 27 years, specializing in services related to buildings and landscape activities."
+                      - generic [ref=e8714]:
+                        - link "> View Details" [ref=e8715] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4283
+                        - link "> Contact Info" [ref=e8716] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e8717]:
+                    - generic [ref=e8719]:
+                      - checkbox "By Agrasen Ispat Private Limited" [ref=e8720]
+                      - text: By Agrasen Ispat Private Limited
+                    - generic [ref=e8722]:
+                      - generic [ref=e8723]:
+                        - heading "Agrasen Ispat Private Limited" [level=4] [ref=e8724]:
+                          - generic [ref=e8726]: Agrasen Ispat Private Limited
+                        - generic [ref=e8727]:
+                          - paragraph [ref=e8728]: "Location : Mumbai, Maharashtra"
+                          - paragraph [ref=e8729]: "About : Agrasen Ispat Private Limited was established in the year 2007. Company supplier of Iron and Steel products, capable of distributing in excess of 100,000 tonnes per annum."
+                      - generic [ref=e8730]:
+                        - link "> View Details" [ref=e8731] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3722
+                        - link "> Contact Info" [ref=e8732] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e8733]:
+                    - generic [ref=e8735]:
+                      - checkbox "By Vasco Steel Traders" [ref=e8736]
+                      - text: By Vasco Steel Traders
+                    - generic [ref=e8738]:
+                      - generic [ref=e8739]:
+                        - heading "Vasco Steel Traders" [level=4] [ref=e8740]:
+                          - generic [ref=e8742]: Vasco Steel Traders
+                        - generic [ref=e8743]:
+                          - paragraph [ref=e8744]: "Location : Vasco Da Gama, Goa"
+                          - paragraph [ref=e8745]: "About : Vasco Steel Traders authorized wholesale dealers of steel beams, steel pipes, steel plates, rectangular tubes, steel sheets, roofing sheets, and more."
+                      - generic [ref=e8746]:
+                        - link "> View Details" [ref=e8747] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3934
+                        - link "> Contact Info" [ref=e8748] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e8749]:
+                    - generic [ref=e8751]:
+                      - checkbox "By Hindusthan Works" [ref=e8752]
+                      - text: By Hindusthan Works
+                    - generic [ref=e8754]:
+                      - generic [ref=e8755]:
+                        - heading "Hindusthan Works" [level=4] [ref=e8756]:
+                          - generic [ref=e8758]: Hindusthan Works
+                        - generic [ref=e8759]:
+                          - paragraph [ref=e8760]: "Location : West Bengal"
+                          - paragraph [ref=e8761]: "About : Hindusthan Works supply mild steel products, including mild steel tees, serving various industrial applications."
+                      - generic [ref=e8762]:
+                        - link "> View Details" [ref=e8763] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=956
+                        - link "> Contact Info" [ref=e8764] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e8765]:
+                    - generic [ref=e8767]:
+                      - checkbox "By Agarwal Steel Corporation" [ref=e8768]
+                      - text: By Agarwal Steel Corporation
+                    - generic [ref=e8770]:
+                      - generic [ref=e8771]:
+                        - heading "Agarwal Steel Corporation" [level=4] [ref=e8772]:
+                          - generic [ref=e8774]: Agarwal Steel Corporation
+                        - generic [ref=e8775]:
+                          - paragraph [ref=e8776]: "Location : Thane, Maharashtra"
+                          - paragraph [ref=e8777]: "About : Agarwal Steel Corporation was started by Mr. Vishnu Agarwal in the year 1987 with a view to provide quality product & service to industrial projects in India. Their firm is engaged in trading of Iron & Steel products. From a very humble beginning Agarwal Steel Corporation is now serving over 100 clients all over India in Sugar, Textile, Engineering & many more Industries"
+                      - generic [ref=e8778]:
+                        - link "> View Details" [ref=e8779] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=2508
+                        - link "> Contact Info" [ref=e8780] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e8781]:
+                    - generic [ref=e8783]:
+                      - checkbox "By K.D. GUPTA & CO" [ref=e8784]
+                      - text: By K.D. GUPTA & CO
+                    - generic [ref=e8786]:
+                      - generic [ref=e8787]:
+                        - heading "K.D. GUPTA & CO" [level=4] [ref=e8788]:
+                          - generic [ref=e8790]: K.D. GUPTA & CO
+                        - generic [ref=e8791]:
+                          - paragraph [ref=e8792]: "Location : Kolkata, West Bengal"
+                          - paragraph [ref=e8793]: "About : The KDG Group Introduce their Organization as one of the trusted stockiest and suppliers of Iron & Steel materials in and around Kolkata and West Bengal as well as nearby States since our inception on 1975."
+                      - generic [ref=e8794]:
+                        - link "> View Details" [ref=e8795] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=1955
+                        - link "> Contact Info" [ref=e8796] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e8797]:
+                    - generic [ref=e8799]:
+                      - checkbox "By GUPTA STEEL TRADERS" [ref=e8800]
+                      - text: By GUPTA STEEL TRADERS
+                    - generic [ref=e8802]:
+                      - generic [ref=e8803]:
+                        - heading "GUPTA STEEL TRADERS" [level=4] [ref=e8804]:
+                          - generic [ref=e8806]: GUPTA STEEL TRADERS
+                        - generic [ref=e8807]:
+                          - paragraph [ref=e8808]: "Location : Howrah, West Bengal"
+                          - paragraph [ref=e8809]: "About : Gupta Steel Traders has been catering excellence since 1989. Our company has been regularly embarking new heights and is successfully built on the foundation of commitment and trust. We provide unmatched quality of Iron and Steel products all over India."
+                      - generic [ref=e8810]:
+                        - link "> View Details" [ref=e8811] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3457
+                        - link "> Contact Info" [ref=e8812] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e8813]:
+                    - generic [ref=e8815]:
+                      - checkbox "By Elite Steels" [ref=e8816]
+                      - text: By Elite Steels
+                    - generic [ref=e8818]:
+                      - generic [ref=e8819]:
+                        - heading "Elite Steels" [level=4] [ref=e8820]:
+                          - generic [ref=e8822]: Elite Steels
+                        - generic [ref=e8823]:
+                          - paragraph [ref=e8824]: "Location : Erode, Tamil Nadu"
+                          - paragraph [ref=e8825]: "About : Elite Steels, established in 2015, is a leading distributor of premium TMT steel bars, offering top brands, competitive pricing, and reliable service for residential, commercial, and infrastructure construction needs."
+                      - generic [ref=e8826]:
+                        - link "> View Details" [ref=e8827] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4142
+                        - link "> Contact Info" [ref=e8828] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e8829]:
+                    - generic [ref=e8831]:
+                      - checkbox "By Phoenix Structural and Engineering (P) Limited (PSEPL)" [ref=e8832]
+                      - text: By Phoenix Structural and Engineering (P) Limited (PSEPL)
+                    - generic [ref=e8834]:
+                      - generic [ref=e8835]:
+                        - heading "Phoenix Structural and Engineering (P) Limited (PSEPL)" [level=4] [ref=e8836]:
+                          - generic [ref=e8838]: Phoenix Structural and Engineering (P) Limited (PSEPL)
+                        - generic [ref=e8839]:
+                          - paragraph [ref=e8840]: "Location : Nagpur, Maharashtra"
+                          - paragraph [ref=e8841]: "About : Phoenix Structural and Engineering (P) Limited (PSEPL) is a young and dynamic Structural Engineering company in the Power sector catering to design, manufacturing & supply of Transmission Line Towers, Sub-Stations, Portals, Masts and other galvanized steel structures."
+                      - generic [ref=e8842]:
+                        - link "> View Details" [ref=e8843] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=2585
+                        - link "> Contact Info" [ref=e8844] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e8845]:
+                    - generic [ref=e8847]:
+                      - checkbox "By INRADA O.G.R.S. B.V." [ref=e8848]
+                      - text: By INRADA O.G.R.S. B.V.
+                    - generic [ref=e8850]:
+                      - generic [ref=e8851]:
+                        - heading "INRADA O.G.R.S. B.V." [level=4] [ref=e8852]:
+                          - generic [ref=e8854]: INRADA O.G.R.S. B.V.
+                        - paragraph [ref=e8856]: "About : INRADA O.G.R.S. B.V. , Specialized in supply of engineered modular systems and piping packages to process,oil & gas and marine industry."
+                      - generic [ref=e8857]:
+                        - link "> View Details" [ref=e8858] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=5366
+                        - link "> Contact Info" [ref=e8859] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e8860]:
+                    - generic [ref=e8862]:
+                      - checkbox "By Kanodia Alloy Steel Corporation" [ref=e8863]
+                      - text: By Kanodia Alloy Steel Corporation
+                    - generic [ref=e8865]:
+                      - generic [ref=e8866]:
+                        - heading "Kanodia Alloy Steel Corporation" [level=4] [ref=e8867]:
+                          - generic [ref=e8869]: Kanodia Alloy Steel Corporation
+                        - generic [ref=e8870]:
+                          - paragraph [ref=e8871]: "Location : Bengaluru, Karnataka"
+                          - paragraph [ref=e8872]: "About : KANODIA basically deals in Steel Rounds, Squares, Wire Rods, TMT Rebars, Angles, Channels, Beams, Blooms, Billets, Sheets & plates and long products in different Grades, Sizes and Sections."
+                      - generic [ref=e8873]:
+                        - link "> View Details" [ref=e8874] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3702
+                        - link "> Contact Info" [ref=e8875] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e8876]:
+                    - generic [ref=e8878]:
+                      - checkbox "By Kanti Steel" [ref=e8879]
+                      - text: By Kanti Steel
+                    - generic [ref=e8881]:
+                      - generic [ref=e8882]:
+                        - heading "Kanti Steel" [level=4] [ref=e8883]:
+                          - generic [ref=e8885]: Kanti Steel
+                        - generic [ref=e8886]:
+                          - paragraph [ref=e8887]: "Location : Meerut, Uttar Pradesh"
+                          - paragraph [ref=e8888]: "About : Kanti Steel is a reputable company based in Meerut, Uttar Pradesh, India. They specialize in providing high-quality steel products for various construction and industrial applications. Their product range includes: Reinforcement Bars, Structural Steel, Steel Sheets and Plates, Steel Pipes."
+                      - generic [ref=e8889]:
+                        - link "> View Details" [ref=e8890] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4160
+                        - link "> Contact Info" [ref=e8891] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e8892]:
+                    - generic [ref=e8894]:
+                      - checkbox "By JAY MANEK IRON LLP" [ref=e8895]
+                      - text: By JAY MANEK IRON LLP
+                    - generic [ref=e8897]:
+                      - generic [ref=e8898]:
+                        - heading "JAY MANEK IRON LLP" [level=4] [ref=e8899]:
+                          - generic [ref=e8901]: JAY MANEK IRON LLP
+                        - generic [ref=e8902]:
+                          - paragraph [ref=e8903]: "Location : Vadodara, Gujarat"
+                          - paragraph [ref=e8904]: "About : Jay Manek Iron LLP is a well-established wholesaler in the steel business, operating since 1990.they are known for supplying a wide range of steel materials, including TMT bars, angles, channels, and CR sheets. They are authorized dealers and distributors for reputed brands like TATA Steel, SAIL, Jindal Steel and Power, JSW Steel, and more."
+                      - generic [ref=e8905]:
+                        - link "> View Details" [ref=e8906] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3911
+                        - link "> Contact Info" [ref=e8907] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e8908]:
+                    - generic [ref=e8910]:
+                      - checkbox "By KAV ENTERPRISES" [ref=e8911]
+                      - text: By KAV ENTERPRISES
+                    - generic [ref=e8913]:
+                      - generic [ref=e8914]:
+                        - heading "KAV ENTERPRISES" [level=4] [ref=e8915]:
+                          - generic [ref=e8917]: KAV ENTERPRISES
+                        - generic [ref=e8918]:
+                          - paragraph [ref=e8919]: "Location : Bengaluru, Karnataka"
+                          - paragraph [ref=e8920]: "About : KAV ENTERPRISES is one of the very well known & established stockist / dealers in Bangalore for Iron & Steel. We are dealing/ trading in products manufactured by Primary producers such as SAIL, VSP, TATA, JSW (formerly JVSL) etc as well as a whole bunch of secondary producers."
+                      - generic [ref=e8921]:
+                        - link "> View Details" [ref=e8922] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3699
+                        - link "> Contact Info" [ref=e8923] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e8924]:
+                    - generic [ref=e8926]:
+                      - checkbox "By Amerikan Steel Pvt Ltd." [ref=e8927]
+                      - text: By Amerikan Steel Pvt Ltd.
+                    - generic [ref=e8929]:
+                      - generic [ref=e8930]:
+                        - heading "Amerikan Steel Pvt Ltd." [level=4] [ref=e8931]:
+                          - generic [ref=e8933]: Amerikan Steel Pvt Ltd.
+                        - generic [ref=e8934]:
+                          - paragraph [ref=e8935]: "Location : Vadodara, Gujarat"
+                          - paragraph [ref=e8936]: "About : Amerikan Steels Pvt. Ltd. is one of the few business houses in Gujarat to be dealing in the entire range of steel products and cement with a core competence including M.S. Plates and Structural Steel, TMT Bars, SS Sheets, Plates and other Non-Ferrous Metals."
+                      - generic [ref=e8937]:
+                        - link "> View Details" [ref=e8938] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3906
+                        - link "> Contact Info" [ref=e8939] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e8940]:
+                    - generic [ref=e8942]:
+                      - checkbox "By PetroSphere Solutions" [ref=e8943]
+                      - text: By PetroSphere Solutions
+                    - generic [ref=e8945]:
+                      - generic [ref=e8946]:
+                        - heading "PetroSphere Solutions" [level=4] [ref=e8947]:
+                          - generic [ref=e8949]: PetroSphere Solutions
+                        - generic [ref=e8950]:
+                          - paragraph [ref=e8951]: "Location : Mumbai, Maharashtra"
+                          - paragraph [ref=e8952]: "About : PetroSphere Solutions is a manufacturer of fittings."
+                          - listitem [ref=e8953]: "Quotes Recevied : 7"
+                      - generic [ref=e8954]:
+                        - link "> View Details" [ref=e8955] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=2925
+                        - link "> Contact Info" [ref=e8956] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e8957]:
+                    - generic [ref=e8959]:
+                      - checkbox "By REFLEX ENGINEERING (BHARUCH)" [ref=e8960]
+                      - text: By REFLEX ENGINEERING (BHARUCH)
+                    - generic [ref=e8962]:
+                      - generic [ref=e8963]:
+                        - heading "REFLEX ENGINEERING (BHARUCH)" [level=4] [ref=e8964]:
+                          - generic [ref=e8966]: REFLEX ENGINEERING (BHARUCH)
+                        - generic [ref=e8967]:
+                          - paragraph [ref=e8968]: "Location : Kolkata, West Bengal | Bengaluru, Karnataka"
+                          - paragraph [ref=e8969]: "About : REFLEX ENGINEERING is a dealer of LAKSHYA POWERTECH LTD."
+                          - listitem [ref=e8970]: "Quotes Recevied : 3"
+                      - generic [ref=e8971]:
+                        - link "> View Details" [ref=e8972] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=11159
+                        - link "> Contact Info" [ref=e8973] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e8974]:
+                    - generic [ref=e8976]:
+                      - checkbox "By Apollo pipes & steels" [ref=e8977]
+                      - text: By Apollo pipes & steels
+                    - generic [ref=e8979]:
+                      - generic [ref=e8980]:
+                        - heading "Apollo pipes & steels" [level=4] [ref=e8981]:
+                          - generic [ref=e8983]: Apollo pipes & steels
+                        - generic [ref=e8984]:
+                          - paragraph [ref=e8985]: "Location : Chennai, Tamil Nadu"
+                          - paragraph [ref=e8986]: "About : Apollo pipes & steels was established In the year 2017 with an aim to supply and stock steel product from leading brands like – Apollo, Sail, Vizag, Jindal, Medpro etc."
+                      - generic [ref=e8987]:
+                        - link "> View Details" [ref=e8988] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4011
+                        - link "> Contact Info" [ref=e8989] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e8990]:
+                    - generic [ref=e8992]:
+                      - checkbox "By Dharam Chand Dwarka Das Agarwal (DISTRIBUTOR OF JSW STEEL LIMITED)" [ref=e8993]
+                      - text: By Dharam Chand Dwarka Das Agarwal (DISTRIBUTOR OF JSW STEEL LIMITED)
+                    - generic [ref=e8995]:
+                      - generic [ref=e8996]:
+                        - heading "Dharam Chand Dwarka Das Agarwal (DISTRIBUTOR OF JSW STEEL LIMITED)" [level=4] [ref=e8997]:
+                          - generic [ref=e8999]: Dharam Chand Dwarka Das Agarwal (DISTRIBUTOR OF JSW STEEL LIMITED)
+                        - generic [ref=e9000]:
+                          - paragraph [ref=e9001]: "Location : Kanpur, Uttar Pradesh"
+                          - paragraph [ref=e9002]: "About : Dharam Chand Dwarka Das is a company based in Kanpur, Uttar Pradesh, India. They specialize in the manufacturing and trading of iron and steel products."
+                      - generic [ref=e9003]:
+                        - link "> View Details" [ref=e9004] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3738
+                        - link "> Contact Info" [ref=e9005] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e9006]:
+                    - generic [ref=e9008]:
+                      - checkbox "By Raaj Sagar Steels (MUMBAI)" [ref=e9009]
+                      - text: By Raaj Sagar Steels (MUMBAI)
+                    - generic [ref=e9011]:
+                      - generic [ref=e9012]:
+                        - heading "Raaj Sagar Steels (MUMBAI)" [level=4] [ref=e9013]:
+                          - generic [ref=e9015]: Raaj Sagar Steels (MUMBAI)
+                        - generic [ref=e9016]:
+                          - paragraph [ref=e9017]: "Location : Mumbai, Maharashtra"
+                          - paragraph [ref=e9018]: "About : Raaj Sagar Steels, with 20+ years of expertise, manufactures, supplies, and exports premium stainless steel, duplex, super duplex, and high nickel alloy products, including flanges, fittings, and fasteners, serving global industrial needs."
+                          - paragraph [ref=e9019]: "Website : www.raajfittings.com"
+                      - generic [ref=e9020]:
+                        - link "> View Details" [ref=e9021] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=14637
+                        - link "> Contact Info" [ref=e9022] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e9023]:
+                    - generic [ref=e9025]:
+                      - checkbox "By DURGA DUTT PAWAN KUMAR" [ref=e9026]
+                      - text: By DURGA DUTT PAWAN KUMAR
+                    - generic [ref=e9028]:
+                      - generic [ref=e9029]:
+                        - heading "DURGA DUTT PAWAN KUMAR" [level=4] [ref=e9030]:
+                          - generic [ref=e9032]: DURGA DUTT PAWAN KUMAR
+                        - generic [ref=e9033]:
+                          - paragraph [ref=e9034]: "Location : Rajgarh (Churu), Rajasthan"
+                          - paragraph [ref=e9035]: "About : Durga Dutt Pawan Kumar is a well-known business located near Dadawadi, Pankha Road, Churu, Rajasthan. They are reputed dealers of Sail TMT bars and are known for offering competitive rates."
+                      - generic [ref=e9036]:
+                        - link "> View Details" [ref=e9037] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4349
+                        - link "> Contact Info" [ref=e9038] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e9039]:
+                    - generic [ref=e9041]:
+                      - checkbox "By Montex Forge Industries Pvt Ltd" [ref=e9042]
+                      - text: By Montex Forge Industries Pvt Ltd
+                    - generic [ref=e9044]:
+                      - generic [ref=e9045]:
+                        - heading "Montex Forge Industries Pvt Ltd" [level=4] [ref=e9046]:
+                          - generic [ref=e9048]: Montex Forge Industries Pvt Ltd
+                        - generic [ref=e9049]:
+                          - paragraph [ref=e9050]: "Location : Hyderabad, Telangana"
+                          - paragraph [ref=e9051]: "About : Montex Forge Industries Pvt. Ltd. is a leading manufacturer and stockholder of piping products for industries like oil, gas, petrochemical, and nuclear."
+                      - generic [ref=e9052]:
+                        - link "> View Details" [ref=e9053] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=10674
+                        - link "> Contact Info" [ref=e9054] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e9055]:
+                    - generic [ref=e9057]:
+                      - checkbox "By JAIN ELECTRIC & HARDWARE" [ref=e9058]
+                      - text: By JAIN ELECTRIC & HARDWARE
+                    - generic [ref=e9060]:
+                      - generic [ref=e9061]:
+                        - heading "JAIN ELECTRIC & HARDWARE" [level=4] [ref=e9062]:
+                          - generic [ref=e9064]: JAIN ELECTRIC & HARDWARE
+                        - generic [ref=e9065]:
+                          - paragraph [ref=e9066]: "Location : Navi Mumbai, Maharashtra"
+                          - paragraph [ref=e9067]: "About : Dealer of LAKSHYA POWERTECH LTD"
+                      - generic [ref=e9068]:
+                        - link "> View Details" [ref=e9069] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=11242
+                        - link "> Contact Info" [ref=e9070] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e9071]:
+                    - generic [ref=e9073]:
+                      - checkbox "By Sun Rays Global" [ref=e9074]
+                      - text: By Sun Rays Global
+                    - generic [ref=e9076]:
+                      - generic [ref=e9077]:
+                        - heading "Sun Rays Global" [level=4] [ref=e9078]:
+                          - generic [ref=e9080]: Sun Rays Global
+                        - generic [ref=e9081]:
+                          - paragraph [ref=e9082]: "Location : Jaipur, Rajasthan"
+                          - paragraph [ref=e9083]: "About : Sun Rays Global, is one of the leading consultants and EPC contractors in the field of Energy & water Management which helps any infra facility to take new and creative steps that put the rising energy costs in check, both for regulatory compliance and sustainable business goals."
+                      - generic [ref=e9084]:
+                        - link "> View Details" [ref=e9085] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3717
+                        - link "> Contact Info" [ref=e9086] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e9087]:
+                    - generic [ref=e9089]:
+                      - checkbox "By Pattech Fitwell Tube Components Limited" [ref=e9090]
+                      - text: By Pattech Fitwell Tube Components Limited
+                    - generic [ref=e9092]:
+                      - generic [ref=e9093]:
+                        - heading "Pattech Fitwell Tube Components Limited" [level=4] [ref=e9094]:
+                          - generic [ref=e9096]: Pattech Fitwell Tube Components Limited
+                        - generic [ref=e9097]:
+                          - paragraph [ref=e9098]: "Location : Vadodara, Gujarat"
+                          - paragraph [ref=e9099]: "About : Established in 2012,Pattech Fitwell Tube Components Limited is a leading manufacturer of pipe and tube fittings based in Vadodara, Gujarat, India."
+                      - generic [ref=e9100]:
+                        - link "> View Details" [ref=e9101] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3644
+                        - link "> Contact Info" [ref=e9102] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e9103]:
+                    - generic [ref=e9105]:
+                      - checkbox "By Jagdish Traders" [ref=e9106]
+                      - text: By Jagdish Traders
+                    - generic [ref=e9108]:
+                      - generic [ref=e9109]:
+                        - heading "Jagdish Traders" [level=4] [ref=e9110]:
+                          - generic [ref=e9112]: Jagdish Traders
+                        - generic [ref=e9113]:
+                          - paragraph [ref=e9114]: "Location : Chandigarh, Chandigarh"
+                          - paragraph [ref=e9115]: "About : Founded in 1984 by Mr. Rajinder Pal Bansal, Jagdish Traders has been a cornerstone in the steel industry for nearly 40 years. Located in Chandigarh, India, they are suppliers of TMT bars, structural steel, flat steel products, MS pipes, MS wire, and cover blocks in the Northern region."
+                      - generic [ref=e9116]:
+                        - link "> View Details" [ref=e9117] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4289
+                        - link "> Contact Info" [ref=e9118] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e9119]:
+                    - generic [ref=e9121]:
+                      - checkbox "By Fortran Steel Pvt. Ltd." [ref=e9122]
+                      - text: By Fortran Steel Pvt. Ltd.
+                    - generic [ref=e9124]:
+                      - generic [ref=e9125]:
+                        - heading "Fortran Steel Pvt. Ltd." [level=4] [ref=e9126]:
+                          - generic [ref=e9128]: Fortran Steel Pvt. Ltd.
+                        - generic [ref=e9129]:
+                          - paragraph [ref=e9130]: "Location : Mumbai, Maharashtra"
+                          - paragraph [ref=e9131]: "About : Fortran Steel Pvt. Ltd. is a leading steel manufacturer and supplier in India, established in 1991.Company specializes in a wide range of high-quality hot rolled and structural steel products, including stainless steel"
+                      - generic [ref=e9132]:
+                        - link "> View Details" [ref=e9133] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3772
+                        - link "> Contact Info" [ref=e9134] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e9135]:
+                    - generic [ref=e9137]:
+                      - checkbox "By Srinivasaka Enterprises" [ref=e9138]
+                      - text: By Srinivasaka Enterprises
+                    - generic [ref=e9140]:
+                      - generic [ref=e9141]:
+                        - heading "Srinivasaka Enterprises" [level=4] [ref=e9142]:
+                          - generic [ref=e9144]: Srinivasaka Enterprises
+                        - generic [ref=e9145]:
+                          - paragraph [ref=e9146]: "Location : Chennai, Tamil Nadu"
+                          - paragraph [ref=e9147]: "About : Srinivasaka Enterprises is a trusted dealer in Chennai, offering high-quality Jaquar sanitaryware, Tata Tiscon steel, JSW Neo Steel, Sintex Tanks, and Somany Tiles."
+                      - generic [ref=e9148]:
+                        - link "> View Details" [ref=e9149] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4031
+                        - link "> Contact Info" [ref=e9150] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e9151]:
+                    - generic [ref=e9153]:
+                      - checkbox "By Tambi Steels" [ref=e9154]
+                      - text: By Tambi Steels
+                    - generic [ref=e9156]:
+                      - generic [ref=e9157]:
+                        - heading "Tambi Steels" [level=4] [ref=e9158]:
+                          - generic [ref=e9160]: Tambi Steels
+                        - generic [ref=e9161]:
+                          - paragraph [ref=e9162]: "Location : Jaipur, Rajasthan"
+                          - paragraph [ref=e9163]: "About : Tambi Steels is a company based in Jaipur, Rajasthan. They are involved in the equipment and machinery sector . The company is known for its expertise in steel products and related services."
+                      - generic [ref=e9164]:
+                        - link "> View Details" [ref=e9165] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3696
+                        - link "> Contact Info" [ref=e9166] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e9167]:
+                    - generic [ref=e9169]:
+                      - checkbox "By Shankara Building Products Ltd" [ref=e9170]
+                      - text: By Shankara Building Products Ltd
+                    - generic [ref=e9172]:
+                      - generic [ref=e9173]:
+                        - heading "Shankara Building Products Ltd" [level=4] [ref=e9174]:
+                          - generic [ref=e9176]: Shankara Building Products Ltd
+                        - generic [ref=e9177]:
+                          - paragraph [ref=e9178]: "Location : Bengaluru, Karnataka"
+                          - paragraph [ref=e9179]: "About : Shankara Building Products Ltd is a leading name in India for all your building and home improvement needs. Their Mission is to lead the industry in retailing and value-added services for building materials and infrastructure products in the organized sector."
+                      - generic [ref=e9180]:
+                        - link "> View Details" [ref=e9181] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3682
+                        - link "> Contact Info" [ref=e9182] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e9183]:
+                    - generic [ref=e9185]:
+                      - checkbox "By Gemini Power Hydraulics Private Limited (CP OF Hi-Force Hydraulic Tools)" [ref=e9186]
+                      - text: By Gemini Power Hydraulics Private Limited (CP OF Hi-Force Hydraulic Tools)
+                    - generic [ref=e9188]:
+                      - generic [ref=e9189]:
+                        - heading "Gemini Power Hydraulics Private Limited (CP OF Hi-Force Hydraulic Tools)" [level=4] [ref=e9190]:
+                          - generic [ref=e9192]: Gemini Power Hydraulics Private Limited (CP OF Hi-Force Hydraulic Tools)
+                        - generic [ref=e9193]:
+                          - paragraph [ref=e9194]: "Location : Mumbai, Maharashtra"
+                          - paragraph [ref=e9195]: "About : Company specialize in manufacturing and supplying a wide range of hydraulic tools and equipment.Their product portfolio includes aerial work platforms, hydraulic cylinders, fuel bowsers, cutting and crimping tools, and more."
+                      - generic [ref=e9196]:
+                        - link "> View Details" [ref=e9197] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3583
+                        - link "> Contact Info" [ref=e9198] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e9199]:
+                    - generic [ref=e9201]:
+                      - checkbox "By Sri Sastha Associates" [ref=e9202]
+                      - text: By Sri Sastha Associates
+                    - generic [ref=e9204]:
+                      - generic [ref=e9205]:
+                        - heading "Sri Sastha Associates" [level=4] [ref=e9206]:
+                          - generic [ref=e9208]: Sri Sastha Associates
+                        - generic [ref=e9209]:
+                          - paragraph [ref=e9210]: "Location : Coimbatore, Tamil Nadu"
+                          - paragraph [ref=e9211]: "About : Sri Sastha Associates cover wide range of Structural System Categories. They offer quality Structural Steel Fabrication, Supply and Erection Work."
+                      - generic [ref=e9212]:
+                        - link "> View Details" [ref=e9213] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3982
+                        - link "> Contact Info" [ref=e9214] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e9215]:
+                    - generic [ref=e9217]:
+                      - checkbox "By TUBE AND STEEL CO." [ref=e9218]
+                      - text: By TUBE AND STEEL CO.
+                    - generic [ref=e9220]:
+                      - generic [ref=e9221]:
+                        - heading "TUBE AND STEEL CO." [level=4] [ref=e9222]:
+                          - generic [ref=e9224]: TUBE AND STEEL CO.
+                        - generic [ref=e9225]:
+                          - paragraph [ref=e9226]: "Location : Bengaluru, Karnataka"
+                          - paragraph [ref=e9227]: "About : TUBE AND STEEL CO., Iron and Steel Dealers in Bangalore Established in 1969 they are dealers and stockist of all iron and steel products of reputed brands."
+                      - generic [ref=e9228]:
+                        - link "> View Details" [ref=e9229] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3768
+                        - link "> Contact Info" [ref=e9230] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e9231]:
+                    - generic [ref=e9233]:
+                      - checkbox "By Agrasen Steel" [ref=e9234]
+                      - text: By Agrasen Steel
+                    - generic [ref=e9236]:
+                      - generic [ref=e9237]:
+                        - heading "Agrasen Steel" [level=4] [ref=e9238]:
+                          - generic [ref=e9240]: Agrasen Steel
+                        - generic [ref=e9241]:
+                          - paragraph [ref=e9242]: "Location : New Delhi, Delhi"
+                          - paragraph [ref=e9243]: "About : Agrasen Steel is a well-established steel trading company based in New Delhi, India. They specialize in the distribution of various steel products, catering to the needs of different industries. Their product range includes: TMT Bars, Steel Sheets, Steel Coils, Steel Plates, Steel Pipes."
+                      - generic [ref=e9244]:
+                        - link "> View Details" [ref=e9245] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4052
+                        - link "> Contact Info" [ref=e9246] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e9247]:
+                    - generic [ref=e9249]:
+                      - checkbox "By BRIDGE & ROOF CO. (I) LTD." [ref=e9250]
+                      - text: By BRIDGE & ROOF CO. (I) LTD.
+                    - generic [ref=e9252]:
+                      - generic [ref=e9253]:
+                        - heading "BRIDGE & ROOF CO. (I) LTD." [level=4] [ref=e9254]:
+                          - generic [ref=e9256]: BRIDGE & ROOF CO. (I) LTD.
+                        - generic [ref=e9257]:
+                          - paragraph [ref=e9258]: "Location : Kolkata, West Bengal"
+                          - paragraph [ref=e9259]: "About : Bridge And Roof Company (India) Limited was incorporated on 1920. It provides design, engineering, and construction services through various contract modes, including EPC (Engineering, Procurement, and Construction), PMC (Project Management Consultancy), Unit Rate Contract, and Open Book Estimate (OBE)."
+                      - generic [ref=e9260]:
+                        - link "> View Details" [ref=e9261] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=2741
+                        - link "> Contact Info" [ref=e9262] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e9263]:
+                    - generic [ref=e9265]:
+                      - checkbox "By Vivial Forge Pvt Ltd" [ref=e9266]
+                      - text: By Vivial Forge Pvt Ltd
+                    - generic [ref=e9268]:
+                      - generic [ref=e9269]:
+                        - heading "Vivial Forge Pvt Ltd" [level=4] [ref=e9270]:
+                          - generic [ref=e9272]: Vivial Forge Pvt Ltd
+                        - generic [ref=e9273]:
+                          - paragraph [ref=e9274]: "Location : Vadodara, Gujarat"
+                          - paragraph [ref=e9275]: "About : Vivial Forge Private Limited is a manufacturer and supplier based in Makarpura, Vadodara, Gujarat, India. They specialize in producing a wide range of pipe fittings, flanges, valves, and fasteners."
+                      - generic [ref=e9276]:
+                        - link "> View Details" [ref=e9277] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=2423
+                        - link "> Contact Info" [ref=e9278] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e9279]:
+                    - generic [ref=e9281]:
+                      - checkbox "By PK Vaduvammal - India" [ref=e9282]
+                      - text: By PK Vaduvammal - India
+                    - generic [ref=e9284]:
+                      - generic [ref=e9285]:
+                        - heading "PK Vaduvammal - India" [level=4] [ref=e9286]:
+                          - generic [ref=e9288]: PK Vaduvammal - India
+                        - generic [ref=e9289]:
+                          - paragraph [ref=e9290]: "Location : Chennai, Tamil Nadu"
+                          - paragraph [ref=e9291]: "About : PK Vaduvammal - India established in 1938,they specialize in Scrap Metal Recycling, Aluminium Alloys, Silicon Metal, Bituminous Products, and Building Material Solutions, integrating backward, forward, and downstream operations."
+                      - generic [ref=e9292]:
+                        - link "> View Details" [ref=e9293] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3990
+                        - link "> Contact Info" [ref=e9294] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e9295]:
+                    - generic [ref=e9297]:
+                      - checkbox "By SHREE GARODI STEELS (DISTRIBUTOR OF JSW STEEL LIMITED)" [ref=e9298]
+                      - text: By SHREE GARODI STEELS (DISTRIBUTOR OF JSW STEEL LIMITED)
+                    - generic [ref=e9300]:
+                      - generic [ref=e9301]:
+                        - heading "SHREE GARODI STEELS (DISTRIBUTOR OF JSW STEEL LIMITED)" [level=4] [ref=e9302]:
+                          - generic [ref=e9304]: SHREE GARODI STEELS (DISTRIBUTOR OF JSW STEEL LIMITED)
+                        - generic [ref=e9305]:
+                          - paragraph [ref=e9306]: "Location : Mangaluru, Karnataka"
+                          - paragraph [ref=e9307]: "About : Since 2012, the Garodi Group has been instrumental in supplying quality steel products for the construction industry."
+                      - generic [ref=e9308]:
+                        - link "> View Details" [ref=e9309] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=2653
+                        - link "> Contact Info" [ref=e9310] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e9311]:
+                    - generic [ref=e9313]:
+                      - checkbox "By Echjay Industries Pvt Ltd. (CORPORATE OFFICE, MUMBAI)" [ref=e9314]
+                      - text: By Echjay Industries Pvt Ltd. (CORPORATE OFFICE, MUMBAI)
+                    - generic [ref=e9316]:
+                      - generic [ref=e9317]:
+                        - heading "Echjay Industries Pvt Ltd. (CORPORATE OFFICE, MUMBAI)" [level=4] [ref=e9318]:
+                          - generic [ref=e9320]: Echjay Industries Pvt Ltd. (CORPORATE OFFICE, MUMBAI)
+                        - generic [ref=e9321]:
+                          - paragraph [ref=e9322]: "Location : Mumbai, Maharashtra"
+                          - paragraph [ref=e9323]: "About : Echjay Industries Private Limited has systematically grown into a large-scale manufacturer of steel forgings. Using state-of the Art equipment and advanced technology, the craftsmanship of forging metal is a tradition at Echjay where each customer's specification is carefully transformed into a cost-efficient reality."
+                      - generic [ref=e9324]:
+                        - link "> View Details" [ref=e9325] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=7836
+                        - link "> Contact Info" [ref=e9326] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e9327]:
+                    - generic [ref=e9329]:
+                      - checkbox "By PREMIER PRODUCTS (MUMBAI)" [ref=e9330]
+                      - text: By PREMIER PRODUCTS (MUMBAI)
+                    - generic [ref=e9332]:
+                      - generic [ref=e9333]:
+                        - heading "PREMIER PRODUCTS (MUMBAI)" [level=4] [ref=e9334]:
+                          - generic [ref=e9336]: PREMIER PRODUCTS (MUMBAI)
+                        - generic [ref=e9337]:
+                          - paragraph [ref=e9338]: "Location : Mumbai, Maharashtra"
+                          - paragraph [ref=e9339]: "About : PREMIER PRODUCTS is a dealer of LAKSHYA POWERTECH LTD"
+                      - generic [ref=e9340]:
+                        - link "> View Details" [ref=e9341] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=10758
+                        - link "> Contact Info" [ref=e9342] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e9343]:
+                    - generic [ref=e9345]:
+                      - checkbox "By Trichy Steel Company" [ref=e9346]
+                      - text: By Trichy Steel Company
+                    - generic [ref=e9348]:
+                      - generic [ref=e9349]:
+                        - heading "Trichy Steel Company" [level=4] [ref=e9350]:
+                          - generic [ref=e9352]: Trichy Steel Company
+                        - generic [ref=e9353]:
+                          - paragraph [ref=e9354]: "Location : Bengaluru, Tamil Nadu"
+                          - paragraph [ref=e9355]: "About : Trichy Steel Company are the leading merchants in Steel(Iron) and Cement business around Dharmapuri District.They are selling all the things related to Building."
+                      - generic [ref=e9356]:
+                        - link "> View Details" [ref=e9357] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3769
+                        - link "> Contact Info" [ref=e9358] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e9359]:
+                    - generic [ref=e9361]:
+                      - checkbox "By MIGFITT ENGINEERING WORKS (MUMBAI)" [ref=e9362]
+                      - text: By MIGFITT ENGINEERING WORKS (MUMBAI)
+                    - generic [ref=e9364]:
+                      - generic [ref=e9365]:
+                        - heading "MIGFITT ENGINEERING WORKS (MUMBAI)" [level=4] [ref=e9366]:
+                          - generic [ref=e9368]: MIGFITT ENGINEERING WORKS (MUMBAI)
+                        - generic [ref=e9369]:
+                          - paragraph [ref=e9370]: "Location : Mumbai, Maharashtra"
+                          - paragraph [ref=e9371]: "About : MIGFITT Engineering Works, established in 1982 by Mr. Abdul Samad Shaikh, manufactures precision tube fittings, valves, and gas purification systems, serving pharmaceuticals and petrochemicals with reliable quality, customization, technical support, and customer satisfaction."
+                          - paragraph [ref=e9372]: "Website : www.migfitt.in"
+                      - generic [ref=e9373]:
+                        - link "> View Details" [ref=e9374] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=14649
+                        - link "> Contact Info" [ref=e9375] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e9376]:
+                    - generic [ref=e9378]:
+                      - checkbox "By White & Brown Alloy Castings" [ref=e9379]
+                      - text: By White & Brown Alloy Castings
+                    - generic [ref=e9381]:
+                      - generic [ref=e9382]:
+                        - heading "White & Brown Alloy Castings" [level=4] [ref=e9383]:
+                          - generic [ref=e9385]: White & Brown Alloy Castings
+                        - generic [ref=e9386]:
+                          - paragraph [ref=e9387]: "Location : Kolkata, West Bengal"
+                          - paragraph [ref=e9388]: "About : White & Brown Alloy Castings haa made a name as a dependable manufacturer of Non-Ferrous Castings, Forgings & Valves to the highest quality. They have developed, various quality and critical Non-Ferrous Cast, Forged products & Valves for Marine & High pressure Gas application for their Customers including Import Substitute items."
+                      - generic [ref=e9389]:
+                        - link "> View Details" [ref=e9390] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3314
+                        - link "> Contact Info" [ref=e9391] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e9392]:
+                    - generic [ref=e9394]:
+                      - checkbox "By DM Steels Pvt. Ltd." [ref=e9395]
+                      - text: By DM Steels Pvt. Ltd.
+                    - generic [ref=e9397]:
+                      - generic [ref=e9398]:
+                        - heading "DM Steels Pvt. Ltd." [level=4] [ref=e9399]:
+                          - generic [ref=e9401]: DM Steels Pvt. Ltd.
+                        - generic [ref=e9402]:
+                          - paragraph [ref=e9403]: "Location : Mumbai, Maharashtra"
+                          - paragraph [ref=e9404]: "About : Founded in 2011,the company specializes in a wide range of steel products, including TMT bars, MS steel angles, channels, beams, and plates."
+                      - generic [ref=e9405]:
+                        - link "> View Details" [ref=e9406] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3765
+                        - link "> Contact Info" [ref=e9407] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e9408]:
+                    - generic [ref=e9410]:
+                      - checkbox "By Jai Auto Pvt. Ltd." [ref=e9411]
+                      - text: By Jai Auto Pvt. Ltd.
+                    - generic [ref=e9413]:
+                      - generic [ref=e9414]:
+                        - heading "Jai Auto Pvt. Ltd." [level=4] [ref=e9415]:
+                          - generic [ref=e9417]: Jai Auto Pvt. Ltd.
+                        - generic [ref=e9418]:
+                          - paragraph [ref=e9419]: "Location : Ghaziabad, Uttar Pradesh"
+                          - paragraph [ref=e9420]: "About : Jai Auto Pvt. Ltd. is a leading manufacturer and exporter of Forged Flanges as per ANSI and ASME specifications."
+                      - generic [ref=e9421]:
+                        - link "> View Details" [ref=e9422] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3344
+                        - link "> Contact Info" [ref=e9423] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e9424]:
+                    - generic [ref=e9426]:
+                      - checkbox "By HHYS INFRAMART" [ref=e9427]
+                      - text: By HHYS INFRAMART
+                    - generic [ref=e9429]:
+                      - generic [ref=e9430]:
+                        - heading "HHYS INFRAMART" [level=4] [ref=e9431]:
+                          - generic [ref=e9433]: HHYS INFRAMART
+                        - generic [ref=e9434]:
+                          - paragraph [ref=e9435]: "Location : Kayamkulam, Kerala"
+                          - paragraph [ref=e9436]: "About : HHYS Inframart provides the full range of construction and infrastructure solutions, under a single roof. The group mainly deals with all constructional and infrastructural products like cement, steel, electrical accessories, hardware, flooring, sanitary ware, paints and so on."
+                      - generic [ref=e9437]:
+                        - link "> View Details" [ref=e9438] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4207
+                        - link "> Contact Info" [ref=e9439] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e9440]:
+                    - generic [ref=e9442]:
+                      - checkbox "By SSS Loha Marketing Pvt. Ltd." [ref=e9443]
+                      - text: By SSS Loha Marketing Pvt. Ltd.
+                    - generic [ref=e9445]:
+                      - generic [ref=e9446]:
+                        - heading "SSS Loha Marketing Pvt. Ltd." [level=4] [ref=e9447]:
+                          - generic [ref=e9449]: SSS Loha Marketing Pvt. Ltd.
+                        - generic [ref=e9450]:
+                          - paragraph [ref=e9451]: "Location : Kolkata, West Bengal"
+                          - paragraph [ref=e9452]: "About : SSS Loha Marketing Private Limited is involved in the manufacture of basic iron and steel."
+                      - generic [ref=e9453]:
+                        - link "> View Details" [ref=e9454] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3978
+                        - link "> Contact Info" [ref=e9455] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e9456]:
+                    - generic [ref=e9458]:
+                      - checkbox "By DEEPAK ISPAT" [ref=e9459]
+                      - text: By DEEPAK ISPAT
+                    - generic [ref=e9461]:
+                      - generic [ref=e9462]:
+                        - heading "DEEPAK ISPAT" [level=4] [ref=e9463]:
+                          - generic [ref=e9465]: DEEPAK ISPAT
+                        - generic [ref=e9466]:
+                          - paragraph [ref=e9467]: "Location : Hyderabad, Telangana"
+                          - paragraph [ref=e9468]: "About : DEEPAK ISPAT are supply steel to various Companies around Telangana & all over India. This gives more sense of responsibility than pleasure to continue to serve its customer with satisfaction from various fields like Builders, Developer of larger Real Estate Projects, SEZ Projects, IT Park Makers, Construction Company, Highway Makers, Power Plants, Cement Plants, Sponge Iron Plants, Engineering Industry, Pharmaceutical and Bulk Drug Industries, Biotech Plants and many Steel Plants."
+                      - generic [ref=e9469]:
+                        - link "> View Details" [ref=e9470] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4021
+                        - link "> Contact Info" [ref=e9471] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e9472]:
+                    - generic [ref=e9474]:
+                      - checkbox "By Rishabh Steel Industries" [ref=e9475]
+                      - text: By Rishabh Steel Industries
+                    - generic [ref=e9477]:
+                      - generic [ref=e9478]:
+                        - heading "Rishabh Steel Industries" [level=4] [ref=e9479]:
+                          - generic [ref=e9481]: Rishabh Steel Industries
+                        - generic [ref=e9482]:
+                          - paragraph [ref=e9483]: "Location : Mumbai, Maharashtra"
+                          - paragraph [ref=e9484]: "About : Rishabh Steel Industries is an India-based company that manufactures and supplies flanges, pipe fittings, fasteners, pipes, tubes, sheets, plates, and round bars. The company was established in 1975."
+                      - generic [ref=e9485]:
+                        - link "> View Details" [ref=e9486] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=1850
+                        - link "> Contact Info" [ref=e9487] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e9488]:
+                    - generic [ref=e9490]:
+                      - checkbox "By SHRIDHAN AUTOMATION PVT. LTD." [ref=e9491]
+                      - text: By SHRIDHAN AUTOMATION PVT. LTD.
+                    - generic [ref=e9493]:
+                      - generic [ref=e9494]:
+                        - heading "SHRIDHAN AUTOMATION PVT. LTD." [level=4] [ref=e9495]:
+                          - generic [ref=e9497]: SHRIDHAN AUTOMATION PVT. LTD.
+                        - generic [ref=e9498]:
+                          - paragraph [ref=e9499]: "Location : Bengaluru, Karnataka"
+                          - paragraph [ref=e9500]: "About : SHRIDHAN AUTOMATION PVT. LTD is a dealer of LAKSHYA POWERTECH LTD."
+                      - generic [ref=e9501]:
+                        - link "> View Details" [ref=e9502] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=11055
+                        - link "> Contact Info" [ref=e9503] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e9504]:
+                    - generic [ref=e9506]:
+                      - checkbox "By Master Business Enterprise" [ref=e9507]
+                      - text: By Master Business Enterprise
+                    - generic [ref=e9509]:
+                      - generic [ref=e9510]:
+                        - heading "Master Business Enterprise" [level=4] [ref=e9511]:
+                          - generic [ref=e9513]: Master Business Enterprise
+                        - generic [ref=e9514]:
+                          - paragraph [ref=e9515]: "Location : Visakhapatnam, Andhra Pradesh"
+                          - paragraph [ref=e9516]: "About : Master Business Enterprises, established in 1989, operates in Iron & Steel, Hardware, Surgical Equipment (Orthopedic Implants), and Agro-exports (Rice). With decades of expertise, it has a dedicated senior management team."
+                      - generic [ref=e9517]:
+                        - link "> View Details" [ref=e9518] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4066
+                        - link "> Contact Info" [ref=e9519] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e9520]:
+                    - generic [ref=e9522]:
+                      - checkbox "By Golden Iron & Steel Works" [ref=e9523]
+                      - text: By Golden Iron & Steel Works
+                    - generic [ref=e9525]:
+                      - generic [ref=e9526]:
+                        - heading "Golden Iron & Steel Works" [level=4] [ref=e9527]:
+                          - generic [ref=e9529]: Golden Iron & Steel Works
+                        - generic [ref=e9530]:
+                          - paragraph [ref=e9531]: "Location : New Delhi, Delhi"
+                          - paragraph [ref=e9532]: "About : Retailer of steel transformer radiators, steel weighbridge & steel wire straightening machine in New Delhi, Delhi."
+                      - generic [ref=e9533]:
+                        - link "> View Details" [ref=e9534] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=2569
+                        - link "> Contact Info" [ref=e9535] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e9536]:
+                    - generic [ref=e9538]:
+                      - checkbox "By Om Enterprises" [ref=e9539]
+                      - text: By Om Enterprises
+                    - generic [ref=e9541]:
+                      - generic [ref=e9542]:
+                        - heading "Om Enterprises" [level=4] [ref=e9543]:
+                          - generic [ref=e9545]: Om Enterprises
+                        - generic [ref=e9546]:
+                          - paragraph [ref=e9547]: "Location : Pune, Maharashtra"
+                          - paragraph [ref=e9548]: "About : Established in the year 2008,They are the trustworthy organization, successfully engaged in manufacturing and supplying a commendable assortment of PP Hollow Sheet, Air Bubble Sheet & Roll, Polyethylene Foam, Stretch Film, PP Box etc."
+                      - generic [ref=e9549]:
+                        - link "> View Details" [ref=e9550] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3986
+                        - link "> Contact Info" [ref=e9551] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e9552]:
+                    - generic [ref=e9554]:
+                      - checkbox "By SIVA TRADERS & SONS (J)" [ref=e9555]
+                      - text: By SIVA TRADERS & SONS (J)
+                    - generic [ref=e9557]:
+                      - generic [ref=e9558]:
+                        - heading "SIVA TRADERS & SONS (J)" [level=4] [ref=e9559]:
+                          - generic [ref=e9561]: SIVA TRADERS & SONS (J)
+                        - generic [ref=e9562]:
+                          - paragraph [ref=e9563]: "Location : Dharamsala, Odisha"
+                          - paragraph [ref=e9564]: "About : SIVA TRADERS & SONS (J) operates in the retail sector, offering a variety of products."
+                      - generic [ref=e9565]:
+                        - link "> View Details" [ref=e9566] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3773
+                        - link "> Contact Info" [ref=e9567] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e9568]:
+                    - generic [ref=e9570]:
+                      - checkbox "By DEWAN STEELS" [ref=e9571]
+                      - text: By DEWAN STEELS
+                    - generic [ref=e9573]:
+                      - generic [ref=e9574]:
+                        - heading "DEWAN STEELS" [level=4] [ref=e9575]:
+                          - generic [ref=e9577]: DEWAN STEELS
+                        - generic [ref=e9578]:
+                          - paragraph [ref=e9579]: "Location : New Delhi, Delhi"
+                          - paragraph [ref=e9580]: "About : Dewan Steels is a well-established wholesale trading company based in New Delhi, India. They specialize in the distribution of various steel products, including: Mild Steel Angles, Mild Steel Channels, Mild Steel Beams, TMT Bars, Steel Plates."
+                      - generic [ref=e9581]:
+                        - link "> View Details" [ref=e9582] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4032
+                        - link "> Contact Info" [ref=e9583] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e9584]:
+                    - generic [ref=e9586]:
+                      - checkbox "By Peringhat Agencies" [ref=e9587]
+                      - text: By Peringhat Agencies
+                    - generic [ref=e9589]:
+                      - generic [ref=e9590]:
+                        - heading "Peringhat Agencies" [level=4] [ref=e9591]:
+                          - generic [ref=e9593]: Peringhat Agencies
+                        - generic [ref=e9594]:
+                          - paragraph [ref=e9595]: "Location : Ernakulam, Kerala"
+                          - paragraph [ref=e9596]: "About : Peringhat Agencies is a wholesale dealer and stockist of almost all major Building Material brands since 1980."
+                      - generic [ref=e9597]:
+                        - link "> View Details" [ref=e9598] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=4209
+                        - link "> Contact Info" [ref=e9599] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e9600]:
+                    - generic [ref=e9602]:
+                      - checkbox "By HILTON METAL FORGING LIMITED" [ref=e9603]
+                      - text: By HILTON METAL FORGING LIMITED
+                    - generic [ref=e9605]:
+                      - generic [ref=e9606]:
+                        - heading "HILTON METAL FORGING LIMITED" [level=4] [ref=e9607]:
+                          - generic [ref=e9609]: HILTON METAL FORGING LIMITED
+                        - generic [ref=e9610]:
+                          - paragraph [ref=e9611]: "Location : Mumbai, Maharashtra"
+                          - paragraph [ref=e9612]: "About : Hilton Metal Forging Limited (HMF) is a steel forging company that manufactures and distributes flanges, fittings, and oilfield and marine products for domestic and international markets. The company was founded in 2005."
+                      - generic [ref=e9613]:
+                        - link "> View Details" [ref=e9614] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=502
+                        - link "> Contact Info" [ref=e9615] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+                  - generic [ref=e9616]:
+                    - generic [ref=e9618]:
+                      - checkbox "By Abhay Steels" [ref=e9619]
+                      - text: By Abhay Steels
+                    - generic [ref=e9621]:
+                      - generic [ref=e9622]:
+                        - heading "Abhay Steels" [level=4] [ref=e9623]:
+                          - generic [ref=e9625]: Abhay Steels
+                        - generic [ref=e9626]:
+                          - paragraph [ref=e9627]: "Location : Mumbai, Maharashtra"
+                          - paragraph [ref=e9628]: "About : Abhay Steels is a prominent supplier and exporter of stainless steel products based in Mumbai, India. Established in 1983, they specialize in providing high-quality stainless steel sheets, plates, coils, and other related products."
+                      - generic [ref=e9629]:
+                        - link "> View Details" [ref=e9630] [cursor=pointer]:
+                          - /url: /vendor/vendor-profile?id=3713
+                        - link "> Contact Info" [ref=e9631] [cursor=pointer]:
+                          - /url: /vendor/flanges#
+        - generic [ref=e9632]:
+          - heading "You may also be interested in" [level=3] [ref=e9633]
+          - generic [ref=e9634]:
+            - button "Previous" [ref=e9635] [cursor=pointer]
+            - generic [ref=e9637]:
+              - link [ref=e9642] [cursor=pointer]:
+                - /url: /vendor/power-management-system
+                - heading [level=6] [ref=e9644]: POWER MANAGEMENT SYSTEM
+              - link [ref=e9649] [cursor=pointer]:
+                - /url: /vendor/hdpe-membrane
+                - heading [level=6] [ref=e9651]: HDPE MEMBRANE
+              - link [ref=e9656] [cursor=pointer]:
+                - /url: /vendor/prelaminated-shutters
+                - heading [level=6] [ref=e9658]: PRELAMINATED SHUTTERS
+              - link [ref=e9663] [cursor=pointer]:
+                - /url: /vendor/stormwater-pump
+                - heading [level=6] [ref=e9665]: STORMWATER PUMP
+              - link "GAS DETECTION SYSTEMS" [ref=e9670] [cursor=pointer]:
+                - /url: /vendor/gas-detection-systems
+                - heading "GAS DETECTION SYSTEMS" [level=6] [ref=e9672]
+              - link "PERSONAL PROTECTIVE EQUIPMENT(PPE)" [ref=e9677] [cursor=pointer]:
+                - /url: /vendor/personal-protective-equipmentppe
+                - heading "PERSONAL PROTECTIVE EQUIPMENT(PPE)" [level=6] [ref=e9679]
+              - link "POWER MANAGEMENT SYSTEM" [ref=e9684] [cursor=pointer]:
+                - /url: /vendor/power-management-system
+                - heading "POWER MANAGEMENT SYSTEM" [level=6] [ref=e9686]
+              - link "HDPE MEMBRANE" [ref=e9691] [cursor=pointer]:
+                - /url: /vendor/hdpe-membrane
+                - heading "HDPE MEMBRANE" [level=6] [ref=e9693]
+              - link [ref=e9698] [cursor=pointer]:
+                - /url: /vendor/prelaminated-shutters
+                - heading [level=6] [ref=e9700]: PRELAMINATED SHUTTERS
+              - link [ref=e9705] [cursor=pointer]:
+                - /url: /vendor/stormwater-pump
+                - heading [level=6] [ref=e9707]: STORMWATER PUMP
+              - link [ref=e9712] [cursor=pointer]:
+                - /url: /vendor/gas-detection-systems
+                - heading [level=6] [ref=e9714]: GAS DETECTION SYSTEMS
+              - link [ref=e9719] [cursor=pointer]:
+                - /url: /vendor/personal-protective-equipmentppe
+                - heading [level=6] [ref=e9721]: PERSONAL PROTECTIVE EQUIPMENT(PPE)
+              - link [ref=e9726] [cursor=pointer]:
+                - /url: /vendor/power-management-system
+                - heading [level=6] [ref=e9728]: POWER MANAGEMENT SYSTEM
+              - link [ref=e9733] [cursor=pointer]:
+                - /url: /vendor/hdpe-membrane
+                - heading [level=6] [ref=e9735]: HDPE MEMBRANE
+              - link [ref=e9740] [cursor=pointer]:
+                - /url: /vendor/prelaminated-shutters
+                - heading [level=6] [ref=e9742]: PRELAMINATED SHUTTERS
+              - link [ref=e9747] [cursor=pointer]:
+                - /url: /vendor/stormwater-pump
+                - heading [level=6] [ref=e9749]: STORMWATER PUMP
+            - button "Next" [ref=e9750] [cursor=pointer]
+        - generic [ref=e9751]:
+          - heading "FLANGES Vendors by City" [level=3] [ref=e9752]
+          - generic [ref=e9753]:
+            - button "> Agra" [ref=e9755] [cursor=pointer]
+            - button "> Ahmedabad" [ref=e9757] [cursor=pointer]
+            - button "> Ajmer" [ref=e9759] [cursor=pointer]
+            - button "> Ambala" [ref=e9761] [cursor=pointer]
+            - button "> Amravati" [ref=e9763] [cursor=pointer]
+            - button "> Angul" [ref=e9765] [cursor=pointer]
+            - button "> Ankleshwar" [ref=e9767] [cursor=pointer]
+            - button "> Aurangabad" [ref=e9769] [cursor=pointer]
+            - button "> Balaghat" [ref=e9771] [cursor=pointer]
+            - button "> Baleshwar Town" [ref=e9773] [cursor=pointer]
+            - button "> Balotra" [ref=e9775] [cursor=pointer]
+            - button "> Banswara" [ref=e9777] [cursor=pointer]
+            - button "> Bareilly" [ref=e9779] [cursor=pointer]
+            - button "> Bargarh" [ref=e9781] [cursor=pointer]
+            - button "> Baripada Town" [ref=e9783] [cursor=pointer]
+            - button "> Belgaum" [ref=e9785] [cursor=pointer]
+            - button "> Bengaluru" [ref=e9787] [cursor=pointer]
+            - button "> Bengaluru" [ref=e9789] [cursor=pointer]
+            - button "> Bhadrak" [ref=e9791] [cursor=pointer]
+            - button "> Bharuch" [ref=e9793] [cursor=pointer]
+            - button "> Bhavnagar" [ref=e9795] [cursor=pointer]
+            - button "> Bhilai" [ref=e9797] [cursor=pointer]
+            - button "> Bhilwara" [ref=e9799] [cursor=pointer]
+            - button "> Bhimavaram" [ref=e9801] [cursor=pointer]
+            - button "> Bhubaneswar" [ref=e9803] [cursor=pointer]
+            - button "> Bilaspur" [ref=e9805] [cursor=pointer]
+            - button "> Bokaro Steel City" [ref=e9807] [cursor=pointer]
+            - button "> Brisbane" [ref=e9809] [cursor=pointer]
+            - button "> Bulandshahr" [ref=e9811] [cursor=pointer]
+            - button "> Chandigarh" [ref=e9813] [cursor=pointer]
+            - button "> Changanassery" [ref=e9815] [cursor=pointer]
+            - button "> Chennai" [ref=e9817] [cursor=pointer]
+            - button "> Coimbatore" [ref=e9819] [cursor=pointer]
+            - button "> Cuttack" [ref=e9821] [cursor=pointer]
+            - button "> Dehradun" [ref=e9823] [cursor=pointer]
+            - button "> Delhi" [ref=e9825] [cursor=pointer]
+            - button "> Dewas" [ref=e9827] [cursor=pointer]
+            - button "> Dharamsala" [ref=e9829] [cursor=pointer]
+            - button "> Dumka" [ref=e9831] [cursor=pointer]
+            - button "> East Godavari" [ref=e9833] [cursor=pointer]
+            - button "> Ernakulam" [ref=e9835] [cursor=pointer]
+            - button "> Erode" [ref=e9837] [cursor=pointer]
+            - button "> Etawah" [ref=e9839] [cursor=pointer]
+            - button "> Faridabad" [ref=e9841] [cursor=pointer]
+            - button "> Firozpur" [ref=e9843] [cursor=pointer]
+            - button "> Gandhidham" [ref=e9845] [cursor=pointer]
+            - button "> Gandhinagar" [ref=e9847] [cursor=pointer]
+            - button "> Ghaziabad" [ref=e9849] [cursor=pointer]
+            - button "> Greater-Noida" [ref=e9851] [cursor=pointer]
+            - button "> Gurgaon" [ref=e9853] [cursor=pointer]
+            - button "> Guwahati" [ref=e9855] [cursor=pointer]
+            - button "> Gwalior" [ref=e9857] [cursor=pointer]
+            - button "> Halol" [ref=e9859] [cursor=pointer]
+            - button "> Haridwar" [ref=e9861] [cursor=pointer]
+            - button "> Hisar" [ref=e9863] [cursor=pointer]
+            - button "> Hosur" [ref=e9865] [cursor=pointer]
+            - button "> Howrah" [ref=e9867] [cursor=pointer]
+            - button "> Hubli-Dharwad" [ref=e9869] [cursor=pointer]
+            - button "> Hyderabad" [ref=e9871] [cursor=pointer]
+            - button "> Indore" [ref=e9873] [cursor=pointer]
+            - button "> Jagraon" [ref=e9875] [cursor=pointer]
+            - button "> Jagraon" [ref=e9877] [cursor=pointer]
+            - button "> Jaipur" [ref=e9879] [cursor=pointer]
+            - button "> Jammu" [ref=e9881] [cursor=pointer]
+            - button "> Jamnagar" [ref=e9883] [cursor=pointer]
+            - button "> Jamshedpur" [ref=e9885] [cursor=pointer]
+            - button "> Jind" [ref=e9887] [cursor=pointer]
+            - button "> Jodhpur" [ref=e9889] [cursor=pointer]
+            - button "> Kalol" [ref=e9891] [cursor=pointer]
+            - button "> Kanpur" [ref=e9893] [cursor=pointer]
+            - button "> Karnal" [ref=e9895] [cursor=pointer]
+            - button "> Kayamkulam" [ref=e9897] [cursor=pointer]
+            - button "> Kochi" [ref=e9899] [cursor=pointer]
+            - button "> Kolkata" [ref=e9901] [cursor=pointer]
+            - button "> Kollam" [ref=e9903] [cursor=pointer]
+            - button "> Kota" [ref=e9905] [cursor=pointer]
+            - button "> Lucknow" [ref=e9907] [cursor=pointer]
+            - button "> Ludhiana" [ref=e9909] [cursor=pointer]
+            - button "> Madurai" [ref=e9911] [cursor=pointer]
+            - button "> Mahendragarh" [ref=e9913] [cursor=pointer]
+            - button "> Malerkotla" [ref=e9915] [cursor=pointer]
+            - button "> Mangaluru" [ref=e9917] [cursor=pointer]
+            - button "> Margao" [ref=e9919] [cursor=pointer]
+            - button "> Mathura" [ref=e9921] [cursor=pointer]
+            - button "> Meerut" [ref=e9923] [cursor=pointer]
+            - button "> Mumbai" [ref=e9925] [cursor=pointer]
+            - button "> Muvattupuzha" [ref=e9927] [cursor=pointer]
+            - button "> Mysore" [ref=e9929] [cursor=pointer]
+            - button "> Nagda" [ref=e9931] [cursor=pointer]
+            - button "> Nagpur" [ref=e9933] [cursor=pointer]
+            - button "> Nashik" [ref=e9935] [cursor=pointer]
+            - button "> Navi Mumbai" [ref=e9937] [cursor=pointer]
+            - button "> New Delhi" [ref=e9939] [cursor=pointer]
+            - button "> Noida" [ref=e9941] [cursor=pointer]
+            - button "> Palghar" [ref=e9943] [cursor=pointer]
+            - button "> Palwal" [ref=e9945] [cursor=pointer]
+            - button "> Panchkula" [ref=e9947] [cursor=pointer]
+            - button "> Panipat" [ref=e9949] [cursor=pointer]
+            - button "> Panvel" [ref=e9951] [cursor=pointer]
+            - button "> Patiala" [ref=e9953] [cursor=pointer]
+            - button "> Patna" [ref=e9955] [cursor=pointer]
+            - button "> Piacenza" [ref=e9957] [cursor=pointer]
+            - button "> Pilibhit" [ref=e9959] [cursor=pointer]
+            - button "> Pilkhuwa" [ref=e9961] [cursor=pointer]
+            - button "> Pudukkottai" [ref=e9963] [cursor=pointer]
+            - button "> Pune" [ref=e9965] [cursor=pointer]
+            - button "> Raipur" [ref=e9967] [cursor=pointer]
+            - button "> Rajgarh (Churu)" [ref=e9969] [cursor=pointer]
+            - button "> Rajkot" [ref=e9971] [cursor=pointer]
+            - button "> Ramanathapuram" [ref=e9973] [cursor=pointer]
+            - button "> Ramgarh" [ref=e9975] [cursor=pointer]
+            - button "> Ranchi" [ref=e9977] [cursor=pointer]
+            - button "> Ratlam" [ref=e9979] [cursor=pointer]
+            - button "> Rawatbhata" [ref=e9981] [cursor=pointer]
+            - button "> Rewari" [ref=e9983] [cursor=pointer]
+            - button "> Rudrapur" [ref=e9985] [cursor=pointer]
+            - button "> Salem" [ref=e9987] [cursor=pointer]
+            - button "> Secunderabad" [ref=e9989] [cursor=pointer]
+            - button "> Seoul" [ref=e9991] [cursor=pointer]
+            - button "> Shivamogga" [ref=e9993] [cursor=pointer]
+            - button "> Siliguri" [ref=e9995] [cursor=pointer]
+            - button "> Stockholm" [ref=e9997] [cursor=pointer]
+            - button "> Sumirago" [ref=e9999] [cursor=pointer]
+            - button "> Sunam" [ref=e10001] [cursor=pointer]
+            - button "> Suratgarh" [ref=e10003] [cursor=pointer]
+            - button "> Thane" [ref=e10005] [cursor=pointer]
+            - button "> Thiruvananthapuram" [ref=e10007] [cursor=pointer]
+            - button "> Thrissur" [ref=e10009] [cursor=pointer]
+            - button "> Tiruchirappalli" [ref=e10011] [cursor=pointer]
+            - button "> Tirupathur" [ref=e10013] [cursor=pointer]
+            - button "> Tiruppur" [ref=e10015] [cursor=pointer]
+            - button "> Tiruvannamalai" [ref=e10017] [cursor=pointer]
+            - button "> Udaipur" [ref=e10019] [cursor=pointer]
+            - button "> Udupi" [ref=e10021] [cursor=pointer]
+            - button "> Vadodara" [ref=e10023] [cursor=pointer]
+            - button "> Vapi" [ref=e10025] [cursor=pointer]
+            - button "> Vasco Da Gama" [ref=e10027] [cursor=pointer]
+            - button "> Viluppuram" [ref=e10029] [cursor=pointer]
+            - button "> Virudhunagar" [ref=e10031] [cursor=pointer]
+            - button "> Visakhapatnam" [ref=e10033] [cursor=pointer]
+            - button "> Washim" [ref=e10035] [cursor=pointer]
+            - button "> Yamunanagar" [ref=e10037] [cursor=pointer]
+      - contentinfo [ref=e45]:
+        - generic [ref=e46]:
+          - generic [ref=e47]:
+            - img "Workwise" [ref=e49]
+            - generic [ref=e51]:
+              - link [ref=e52] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/workwise11/
+                - img [ref=e53]
+              - link [ref=e55] [cursor=pointer]:
+                - /url: https://www.youtube.com/@Workwise_Official
+                - img [ref=e56]
+          - generic [ref=e58]:
+            - generic [ref=e59]:
+              - heading "About Us" [level=6] [ref=e60]
+              - list [ref=e61]:
+                - listitem [ref=e62]:
+                  - link "Our Story" [ref=e63] [cursor=pointer]:
+                    - /url: /why-workwise/our-story
+                - listitem [ref=e64]:
+                  - link "Careers" [ref=e65] [cursor=pointer]:
+                    - /url: /work-with-us/careers
+                - listitem [ref=e66]:
+                  - link "Contact" [ref=e67] [cursor=pointer]:
+                    - /url: /contactus
+                - listitem [ref=e68]:
+                  - link "Team" [ref=e69] [cursor=pointer]:
+                    - /url: /work-with-us/TeamTimeline
+            - generic [ref=e70]:
+              - heading "Solutions" [level=6] [ref=e71]
+              - list [ref=e72]:
+                - listitem [ref=e73]:
+                  - link "BOQ Simplification" [ref=e74] [cursor=pointer]:
+                    - /url: /modules/boq
+                - listitem [ref=e75]:
+                  - link "RFQ Management" [ref=e76] [cursor=pointer]:
+                    - /url: /modules/rfq
+                - listitem [ref=e77]:
+                  - link "Vendor Discovery" [ref=e78] [cursor=pointer]:
+                    - /url: /modules/vendors
+                - listitem [ref=e79]:
+                  - link "Evaluation" [ref=e80] [cursor=pointer]:
+                    - /url: /modules/evaluation
+                - listitem [ref=e81]:
+                  - link "Negotiation" [ref=e82] [cursor=pointer]:
+                    - /url: /modules/negotiation
+                - listitem [ref=e83]:
+                  - link "PO & Payment Tracking" [ref=e84] [cursor=pointer]:
+                    - /url: /modules/payments
+            - generic [ref=e85]:
+              - heading "Tools" [level=6] [ref=e86]
+              - list [ref=e87]:
+                - listitem [ref=e88]:
+                  - link "Project Estimator" [ref=e89] [cursor=pointer]:
+                    - /url: /ai-tools/cost-estimation
+                - listitem [ref=e90]:
+                  - link "BOQ Simplifier" [ref=e91] [cursor=pointer]:
+                    - /url: /ai-tools/boq-simplification
+                - listitem [ref=e92]:
+                  - link "Tender Summary" [ref=e93] [cursor=pointer]:
+                    - /url: /ai-tools/tender-summary
+                - listitem [ref=e94]:
+                  - link "Tech Doc Summary" [ref=e95] [cursor=pointer]:
+                    - /url: /ai-tools/technical-summary
+            - generic [ref=e96]:
+              - heading "Resources" [level=6] [ref=e97]
+              - list [ref=e98]:
+                - listitem [ref=e99]:
+                  - link "Blog" [ref=e100] [cursor=pointer]:
+                    - /url: https://letsworkwise.com/blog/
+                - listitem [ref=e101]:
+                  - link "Events" [ref=e102] [cursor=pointer]:
+                    - /url: /insights/events
+                - listitem [ref=e103]:
+                  - link "News" [ref=e104] [cursor=pointer]:
+                    - /url: /insights/news
+          - generic [ref=e106]:
+            - heading "Find Suppliers by Location" [level=6] [ref=e107]
+            - generic [ref=e108]:
+              - link "ERW Pipe Line Pipes in Ahmedabad" [ref=e110] [cursor=pointer]:
+                - /url: https://letsworkwise.com/vendor/erw-pipe-line-pipes-erw-Ahmedabad
+              - link "Line Pipes ERW in Kolkata" [ref=e112] [cursor=pointer]:
+                - /url: https://letsworkwise.com/vendor/line-pipes-erw-Kolkata
+              - link "GI Pipe in Delhi" [ref=e114] [cursor=pointer]:
+                - /url: https://letsworkwise.com/vendor/gi-pipe-delhi
+              - link "Flanges in Mumbai" [ref=e116] [cursor=pointer]:
+                - /url: https://letsworkwise.com/vendor/flanges-mumbai
+              - link "View all supplier locations →" [ref=e118] [cursor=pointer]:
+                - /url: /vendor/all
+          - generic [ref=e119]:
+            - generic [ref=e120]:
+              - heading "Trust & Security" [level=6] [ref=e121]
+              - generic [ref=e122]:
+                - generic [ref=e123]: ISO Certified
+                - generic [ref=e124]: AWS Hosted
+                - generic [ref=e125]: Data Encrypted
+            - generic [ref=e126]:
+              - heading "Legal" [level=6] [ref=e127]
+              - generic [ref=e128]:
+                - link "Data Security Policy" [ref=e129] [cursor=pointer]:
+                  - /url: /why-workwise/TrustSecurity
+                - link "Privacy Policy" [ref=e130] [cursor=pointer]:
+                  - /url: /privacypolicy
+                - link "Terms of Use" [ref=e131] [cursor=pointer]:
+                  - /url: /terms-of-use
+          - generic [ref=e132]:
+            - generic [ref=e133]: 🇮🇳 Made proudly in India
+            - generic [ref=e134]: © 2025 Beshbesh Infotech Limited. All rights reserved.
+  - alert [ref=e135]
+  - iframe [ref=e10039]:
+    - generic [active]:
+      - generic:
+        - text:   
+        - button "Open chat" [ref=f9e1] [cursor=pointer]
